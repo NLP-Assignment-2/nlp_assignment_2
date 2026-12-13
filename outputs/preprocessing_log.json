@@ -1,0 +1,65 @@
+{
+  "log": {
+    "invalid_utf8_bytes_replaced": 8,
+    "raw_lines": 204822,
+    "markup_lines": 4260,
+    "kept_multiword_token": 5439,
+    "tag_fix_punct_V_to_PUNC": 3,
+    "kept_PUNC_tag_on_non_punct_token": 58,
+    "tag_fix_punct_N_to_PUNC": 3,
+    "fixed_missing_tag_to_PUNC": 1,
+    "dropped_wordspace_token": 6,
+    "word_control_or_space_chars_cleaned": 8,
+    "dropped_empty_token_tag_V": 2,
+    "dropped_empty_token_tag_PUNC": 28,
+    "fixed_missing_tag_to_NUMCR": 15,
+    "tag_fix_digit_PUNC_to_NUMCR": 1,
+    "tag_fix_punct_CONJ_to_PUNC": 1,
+    "tag_fix_punct_NPC_to_PUNC": 2,
+    "tag_fix_punct_PREP_to_PUNC": 2,
+    "tag_fix_punct_AUX_to_PUNC": 1,
+    "tag_fix_punct_NP_to_PUNC": 2,
+    "dropped_empty_token_tag_VN": 1,
+    "tag_fix_punct_VREL_to_PUNC": 1,
+    "tag_fix_punct_NUMC_to_PUNC": 1,
+    "blank_lines_skipped": 1
+  },
+  "summary": {
+    "train": {
+      "articles": 852,
+      "sentences": 6435,
+      "tokens": 159343,
+      "word_types": 29308,
+      "tags": 31,
+      "mean_sent_len": 24.76,
+      "max_sent_len": 214
+    },
+    "val": {
+      "articles": 106,
+      "sentences": 806,
+      "tokens": 19940,
+      "word_types": 7201,
+      "tags": 29,
+      "mean_sent_len": 24.74,
+      "max_sent_len": 74
+    },
+    "test": {
+      "articles": 107,
+      "sentences": 846,
+      "tokens": 21241,
+      "word_types": 7698,
+      "tags": 29,
+      "mean_sent_len": 25.11,
+      "max_sent_len": 65
+    },
+    "overall": {
+      "articles": 1065,
+      "sentences": 8087,
+      "tokens": 200524,
+      "word_types": 33910,
+      "tags": 31,
+      "mean_sent_len": 24.8,
+      "max_sent_len": 214
+    }
+  }
+}
