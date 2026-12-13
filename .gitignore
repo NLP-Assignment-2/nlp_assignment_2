@@ -1,0 +1,16 @@
+# Raw corpora: downloaded again by `python run_all.py` (src/download.py)
+data/raw/wic.vert.gz
+data/raw/gpac_chunks/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini

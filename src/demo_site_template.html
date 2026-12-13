@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amharic POS Tagger · HMM + Viterbi · Demo</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface: #ffffff; --surface-2: #f6f6f4; --surface-3: #ecebe8; --rule: #e2e1dd;
+  --text: #191919; --text-2: #5c5c5c; --text-3: #8a8a8a;
+  --accent: #257de0; --accent-ink: #1b64be;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --neutral: #a8a6a1;
+  --seq-hi: #0f4a96;
+  --good: #006c10; --bad: #c22a2b;
+  --hl: #fff2c2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface: #191919; --surface-2: #222221; --surface-3: #2c2c2b; --rule: #363635;
+    --text: #efefef; --text-2: #b0b0b0; --text-3: #858585;
+    --accent: #338ced; --accent-ink: #84b9f3;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+    --neutral: #6f6e6b; --seq-hi: #84b9f3; --good: #3fc457; --bad: #f07070; --hl: #4a3f12;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #191919; --surface-2: #222221; --surface-3: #2c2c2b; --rule: #363635;
+  --text: #efefef; --text-2: #b0b0b0; --text-3: #858585;
+  --accent: #338ced; --accent-ink: #84b9f3;
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+  --neutral: #6f6e6b; --seq-hi: #84b9f3; --good: #3fc457; --bad: #f07070; --hl: #4a3f12;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-snap-type: y proximity; }
+body {
+  margin: 0; background: var(--surface); color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, "Ebrima", "Nyala", "Abyssinica SIL", "Noto Sans Ethiopic", sans-serif;
+  font-size: 17px; line-height: 1.55;
+}
+.am { font-family: "Ebrima", "Nyala", "Abyssinica SIL", "Noto Sans Ethiopic", "Segoe UI", sans-serif; }
+code, .mono { font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: .88em; }
+
+header.bar {
+  position: fixed; inset: 0 0 auto 0; height: 52px; z-index: 20;
+  display: flex; align-items: center; gap: 16px; padding: 0 20px;
+  background: color-mix(in oklab, var(--surface) 88%, transparent); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+header.bar .brand { font-weight: 650; white-space: nowrap; }
+header.bar nav { display: flex; gap: 2px; overflow-x: auto; flex: 1; scrollbar-width: none; }
+header.bar nav a {
+  color: var(--text-2); text-decoration: none; font-size: 13.5px; padding: 5px 9px; border-radius: 6px; white-space: nowrap;
+}
+header.bar nav a:hover { background: var(--surface-2); color: var(--text); }
+header.bar nav a.on { background: var(--surface-3); color: var(--text); font-weight: 600; }
+header.bar .tools { display: flex; gap: 6px; }
+button, .btn {
+  font: inherit; font-size: 14px; cursor: pointer; border-radius: 7px; padding: 6px 12px;
+  border: 1px solid var(--rule); background: var(--surface); color: var(--text);
+}
+button:hover { background: var(--surface-2); }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+button.primary:hover { filter: brightness(1.07); background: var(--accent); }
+button[aria-pressed="true"] { background: var(--surface-3); font-weight: 600; }
+button:disabled { opacity: .45; cursor: default; }
+
+section.slide {
+  min-height: 100vh; padding: 84px max(24px, calc((100vw - 1180px) / 2)) 56px;
+  scroll-snap-align: start; border-bottom: 1px solid var(--rule);
+  display: flex; flex-direction: column; justify-content: center;
+}
+.kicker { color: var(--accent-ink); font-weight: 650; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+h1 { font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; margin: 10px 0 14px; letter-spacing: -.02em; }
+h2 { font-size: clamp(26px, 3vw, 36px); line-height: 1.15; margin: 6px 0 18px; letter-spacing: -.01em; }
+h3 { font-size: 17px; margin: 0 0 8px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 20px; color: var(--text-2); max-width: 760px; }
+.muted { color: var(--text-2); }
+.small { font-size: 14px; }
+.tiny { font-size: 12.5px; color: var(--text-3); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+@media (max-width: 900px) { .grid2, .grid3, .grid4 { grid-template-columns: 1fr; } }
+.card { background: var(--surface-2); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; }
+.tile .v { font-size: 34px; font-weight: 680; letter-spacing: -.02em; line-height: 1.1; }
+.tile .l { font-size: 14px; color: var(--text-2); }
+.tile .d { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.formula { font-family: "Cambria Math", "Latin Modern Math", Georgia, serif; font-size: 18px; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 8px 12px; margin: 8px 0; overflow-x: auto; }
+ul.clean { margin: 0; padding-left: 20px; } ul.clean li { margin: 4px 0; }
+table.t { border-collapse: collapse; font-size: 14.5px; width: 100%; }
+table.t th, table.t td { padding: 6px 10px; border-bottom: 1px solid var(--rule); text-align: right; font-variant-numeric: tabular-nums; }
+table.t th { color: var(--text-2); font-weight: 600; font-size: 13px; }
+table.t th:first-child, table.t td:first-child { text-align: left; }
+table.t tr.sel td { background: var(--hl); }
+
+.pipe { display: flex; gap: 0; flex-wrap: wrap; margin: 8px 0 22px; }
+.pipe div { flex: 1 1 120px; padding: 10px 12px; background: var(--surface-2); border: 1px solid var(--rule); margin-right: -1px; font-size: 14px; }
+.pipe div:first-child { border-radius: 10px 0 0 10px; } .pipe div:last-child { border-radius: 0 10px 10px 0; }
+.pipe b { display: block; font-size: 12px; color: var(--accent-ink); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.chip { display: inline-flex; flex-direction: column; align-items: center; border-radius: 9px; padding: 6px 10px 5px; min-width: 52px;
+  background: color-mix(in oklab, var(--fam) 14%, var(--surface)); border: 1px solid color-mix(in oklab, var(--fam) 45%, var(--surface)); }
+.chip .w { font-size: 20px; line-height: 1.3; }
+.chip .tg { font-size: 12.5px; font-weight: 700; letter-spacing: .03em; }
+.chip .unk { font-size: 10.5px; color: var(--text-2); margin-top: 1px; }
+.chip.isunk { border-style: dashed; border-width: 2px; }
+.chip .gold { font-size: 11px; margin-top: 2px; }
+.chip .gold.ok { color: var(--good); } .chip .gold.no { color: var(--bad); font-weight: 700; }
+.chip.wrong { outline: 2px solid var(--bad); outline-offset: 1px; }
+.chip.big .w { font-size: 26px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--text-2); }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+
+textarea { width: 100%; font: inherit; font-size: 22px; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--rule); background: var(--surface); color: var(--text); resize: vertical; min-height: 64px; }
+textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.examples button { font-size: 15px; }
+
+.trellis-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); }
+table.trellis { border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; }
+table.trellis th, table.trellis td { padding: 5px 10px; text-align: right; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+table.trellis thead th { position: sticky; top: 0; background: var(--surface-2); font-weight: 500; }
+table.trellis thead th .w { font-size: 19px; display: block; }
+table.trellis thead th .s { font-size: 11px; color: var(--text-3); }
+table.trellis tbody th { text-align: left; font-size: 13px; font-weight: 650; background: var(--surface-2); position: sticky; left: 0; }
+table.trellis td { cursor: pointer; font-size: 14px; min-width: 96px; }
+table.trellis td .bp { display: block; font-size: 11px; color: var(--text-3); }
+table.trellis td.hidden { color: transparent; cursor: default; } table.trellis td.hidden .bp { color: transparent; }
+table.trellis td.top { font-weight: 700; }
+table.trellis td.colbest { background: color-mix(in oklab, var(--accent) 16%, var(--surface)); }
+table.trellis td.path { background: color-mix(in oklab, var(--s6) 26%, var(--surface)); font-weight: 750; }
+table.trellis td.focus { outline: 2px solid var(--accent); outline-offset: -2px; }
+table.trellis td.cand { box-shadow: inset 3px 0 0 var(--s2); }
+table.trellis td.newcol { animation: pop .45s ease-out; }
+@keyframes pop { from { background: color-mix(in oklab, var(--s4) 40%, var(--surface)); } }
+.stepbox { min-height: 120px; }
+.stepbox .formula { font-size: 16px; }
+
+.chart { width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--text-2); font-size: 12px; }
+.chart .axis line, .chart .axis path { stroke: var(--rule); }
+.chart .grid line { stroke: var(--rule); stroke-dasharray: 2 3; }
+.chart .lbl { fill: var(--text); font-size: 12.5px; }
+.chart .val { fill: var(--text); font-size: 12px; font-variant-numeric: tabular-nums; }
+.heat { display: grid; gap: 1px; font-size: 10.5px; }
+.heat div { aspect-ratio: 1; }
+.heat .lab { aspect-ratio: auto; color: var(--text-2); display: flex; align-items: center; justify-content: flex-end; padding-right: 4px; white-space: nowrap; }
+.heat .labc { aspect-ratio: auto; writing-mode: vertical-rl; transform: rotate(180deg); color: var(--text-2); text-align: left; padding-top: 4px; white-space: nowrap; }
+.heat .c { border-radius: 2px; cursor: crosshair; }
+.heat .c:hover { outline: 2px solid var(--text); }
+#tip { position: fixed; z-index: 50; pointer-events: none; background: var(--text); color: var(--surface); padding: 6px 10px; border-radius: 7px; font-size: 13px; max-width: 320px; opacity: 0; transition: opacity .08s; }
+
+.err { border-left: 4px solid var(--s2); }
+.err .ex { font-size: 18px; margin: 6px 0; }
+.err .cause { font-size: 14px; color: var(--text-2); }
+.pill { display: inline-block; font-size: 12px; font-weight: 650; padding: 1px 8px; border-radius: 99px; background: var(--surface-3); color: var(--text-2); }
+.status-ok::before { content: "✔ "; color: var(--good); font-weight: 700; }
+.status-todo::before { content: "◻ "; color: var(--s2); font-weight: 700; }
+
+aside.notes { display: none; margin-top: 22px; border: 1px dashed var(--s4); background: color-mix(in oklab, var(--s4) 10%, var(--surface)); border-radius: 10px; padding: 12px 16px; font-size: 15px; }
+aside.notes::before { content: "Presenter notes"; display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--text-2); margin-bottom: 4px; }
+body.notes-on aside.notes { display: block; }
+.keys { position: fixed; right: 16px; bottom: 12px; font-size: 12px; color: var(--text-3); z-index: 10; }
+kbd { font-family: inherit; font-size: 11px; border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--surface-2); }
+</style>
+</head>
+<body>
+<div id="tip"></div>
+<header class="bar">
+  <div class="brand">Amharic POS Tagger</div>
+  <nav id="nav"></nav>
+  <div class="tools">
+    <button id="notesBtn" aria-pressed="false" title="Show presenter notes (N)">Notes</button>
+    <button id="themeBtn" title="Switch light / dark">◐</button>
+  </div>
+</header>
+<div class="keys"><kbd>←</kbd> <kbd>→</kbd> slides · <kbd>N</kbd> notes</div>
+
+<section class="slide" id="s-title" data-title="Start">
+  <div class="kicker">NLP Assignment 2 · Group project</div>
+  <h1>Tagging Amharic words with a<br>Hidden Markov Model and Viterbi</h1>
+  <p class="lead">We trained a first-order HMM on the hand-tagged WIC news corpus, wrote the Viterbi decoder from scratch in log space, and applied the tagger to the untagged GPAC corpus. Every number on this site comes from our pipeline, and the tagger below runs live in your browser.</p>
+  <div class="chips" id="heroChips" style="margin:18px 0 26px"></div>
+  <div class="grid4" id="heroTiles"></div>
+  <div class="row" style="margin-top:26px"><button class="primary" onclick="go('s-tagger')">Try the tagger →</button><button onclick="go('s-what')">Start the walkthrough</button></div>
+  <aside class="notes">Open with the example sentence: "The students started school." Every word gets one grammatical label. Then point to the four numbers: 84.9% test accuracy against 81.6% for a word-lookup baseline. The biggest gain is on unknown words (62% against 26%), because the HMM uses context. Tell them we will finish with a live demo.</aside>
+</section>
+
+<section class="slide" id="s-what" data-title="Problem">
+  <div class="kicker">1 · The problem</div>
+  <h2>What is POS tagging, and why is Amharic hard?</h2>
+  <div class="grid2">
+    <div>
+      <p><b>Part-of-speech tagging</b> gives every word in a sentence one grammatical category (noun, verb, adjective…) using the word <i>and its context</i>.</p>
+      <p class="muted">Parsing, named-entity recognition, machine translation, search and text-to-speech all use these tags. They are often the first step after tokenisation.</p>
+      <h3 style="margin-top:20px">Two sources of evidence</h3>
+      <ul class="clean">
+        <li><b>The word itself.</b> ትምህርት is almost always a noun.</li>
+        <li><b>The neighbouring tags.</b> After an adjective, a noun is very likely. The HMM learns both from data.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Amharic packs a phrase into one word</h3>
+      <p class="am" style="font-size:30px;margin:6px 0">በሚመረጡ</p>
+      <p class="small"><span class="am">በ</span>- "in" + <span class="am">የሚ</span>- "that which" + <span class="am">መረጥ</span> "select" + -ኡ plural<br><i>"in [those] that will be selected"</i></p>
+      <p class="small muted">Prepositions and conjunctions attach to the word. WIC therefore has tags such as <b>NP</b> (noun + preposition) and <b>VPC</b> (verb + preposition + conjunction). One root produces hundreds of surface forms, so many words in new text have never been seen. In our test set, <b id="whatUnk"></b> of tokens are unknown to the model.</p>
+    </div>
+  </div>
+  <aside class="notes">Define POS tagging in one sentence. Explain that a word alone is not enough: the same form can be a noun or a verb. Use በሚመረጡ to show why Amharic is hard: one written word is a whole English phrase. That leads to two problems we keep returning to, unknown words and tags that differ only by an attached prefix.</aside>
+</section>
+
+<section class="slide" id="s-hmm" data-title="HMM">
+  <div class="kicker">2 · The model</div>
+  <h2>A first-order Hidden Markov Model</h2>
+  <p class="muted" style="max-width:820px">The tags are hidden states and the words are observations. The tagger looks for the tag sequence <i>T</i> that maximises P(<i>W</i>, <i>T</i>). That is the same as maximising P(<i>T</i> | <i>W</i>), because P(<i>W</i>) does not depend on <i>T</i>.</p>
+  <div class="formula">P(W, T) = π(t₁) · B(t₁, w₁) · ∏<sub>i=2..n</sub> A(t<sub>i−1</sub> → t<sub>i</sub>) · B(t<sub>i</sub>, w<sub>i</sub>)</div>
+  <div class="grid3" style="margin-top:14px">
+    <div class="card"><h3>π · initial</h3><p class="small muted">How likely is a sentence to start with tag <i>t</i>?</p><div class="formula small">π(t) = C(sentences starting with t) / C(sentences)</div><p class="small" id="exPi"></p></div>
+    <div class="card"><h3>A · transition</h3><p class="small muted">How likely is tag <i>t</i> right after tag <i>t′</i>? Counted only inside sentences.</p><div class="formula small">A(t′→t) = C(t′, t) / C(t′, ·)</div><p class="small" id="exA"></p></div>
+    <div class="card"><h3>B · emission</h3><p class="small muted">Given tag <i>t</i>, how likely is word <i>w</i>?</p><div class="formula small">B(t, w) = C(t, w) / C(t)</div><p class="small" id="exB"></p></div>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+    <div><h3>Two assumptions</h3><ul class="clean small"><li><b>Markov:</b> a tag depends only on the previous tag.</li><li><b>Output independence:</b> a word depends only on its own tag.</li></ul></div>
+    <div><h3>Smoothing and unknown words</h3><p class="small">Add-α smoothing gives unseen events a small probability, so no path gets probability 0:<br><span class="formula small" style="display:inline-block">P(w | t) = (C(t, w) + α) / (C(t) + α(|V| + U))</span><br>Training words seen ≤ k times become <code>&lt;UNK&gt;</code> classes. We chose <b id="hmmSet"></b> on the validation set.</p></div>
+  </div>
+  <aside class="notes">Walk through the three tables using the live examples on the cards. Stress that the model is supervised: every number is a relative-frequency count from the tagged training set, with no Baum–Welch. Smoothing matters because a single zero probability kills a whole path. The UNK classes are our extension: an unknown word is mapped by its shape (punctuation, number, Latin) or by its first and last letter, which in Amharic carry the prefixes and suffixes.</aside>
+</section>
+
+<section class="slide" id="s-data" data-title="Data">
+  <div class="kicker">3 · Data and preprocessing</div>
+  <h2>From a vertical corpus file to sentence sequences</h2>
+  <div class="pipe">
+    <div><b>Task 1</b>Preprocess WIC</div><div><b>Task 2</b>Estimate π, A, B</div><div><b>Task 3</b>Viterbi</div>
+    <div><b>Task 4</b>Tagger tool</div><div><b>Task 5</b>Evaluate on test</div><div><b>Task 6</b>Apply to GPAC</div><div><b>Task 7</b>Error analysis</div>
+  </div>
+  <div class="grid2">
+    <div>
+      <table class="t" id="corpusTable"></table>
+      <p class="tiny" style="margin-top:6px" id="splitNote"></p>
+      <h3 style="margin-top:18px">Preprocessing decisions (each logged with its count)</h3>
+      <ul class="clean small" id="prepList"></ul>
+    </div>
+    <div>
+      <h3>Tag inventory: training + validation + test</h3>
+      <div class="chart" id="tagInvChart"></div>
+    </div>
+  </div>
+  <aside class="notes">WIC is in vertical format: one token per line, with document and title markup. There are no sentence tags, so we end a sentence at ።, ! or ?, or at a headline or article boundary. We split by article, not by sentence, 80/10/10 with seed 42, so no article leaks between train and test. We kept the original 31 tags. We only fixed tags that are impossible for the form, such as a full stop tagged V, and logged every change. N and NP alone make up more than half of all tokens.</aside>
+</section>
+
+<section class="slide" id="s-params" data-title="Parameters">
+  <div class="kicker">4 · What the model learned (Task 2)</div>
+  <h2>The learned π, A and B</h2>
+  <div class="grid2">
+    <div>
+      <h3>π: how sentences start (top 10)</h3>
+      <div class="chart" id="piChart"></div>
+      <h3 style="margin-top:22px">B: top words per tag</h3>
+      <div class="row" style="margin-bottom:8px"><select id="bTag" style="font:inherit;font-size:14px;padding:5px 8px;border-radius:7px;border:1px solid var(--rule);background:var(--surface);color:var(--text)"></select><span class="small muted" id="bTagInfo"></span></div>
+      <table class="t" id="bTable"></table>
+    </div>
+    <div>
+      <h3>A: transition matrix, previous tag (row) → next tag (column)</h3>
+      <div id="aHeat"></div>
+      <p class="tiny" style="margin-top:6px">Darker = more likely. Hover over a cell to see A(t′→t). Rows sum to 1.</p>
+    </div>
+  </div>
+  <aside class="notes">Most sentences start with NP, a noun with a preposition such as "In the region…". In the A heatmap, point out the strong cells: ADJ→N, NP→N, and V→PUNC (verbs end Amharic sentences, because Amharic is verb-final). In the B table, choose PUNC, then V, to show that the emission is a word list per tag.</aside>
+</section>
+
+<section class="slide" id="s-tagger" data-title="Live tagger">
+  <div class="kicker">5 · Live demo (Task 4)</div>
+  <h2>Type an Amharic sentence</h2>
+  <p class="muted small">The browser runs the same model as <code>python -m src.tagger</code>: the same tokenisation, the same <code>&lt;UNK&gt;</code> mapping, the same smoothed parameters and Viterbi. Nothing is retrained.</p>
+  <textarea id="inp" class="am" rows="2" spellcheck="false"></textarea>
+  <div class="row" style="margin:10px 0 4px"><button class="primary" id="tagBtn">Tag it</button><button id="randBtn">Random WIC test sentence (with gold tags)</button><span class="tiny">Ctrl+Enter also tags</span></div>
+  <div class="row examples" id="exBtns" style="margin:6px 0 16px"></div>
+  <div id="tagOut"></div>
+  <div class="legend" id="famLegend" style="margin-top:14px"></div>
+  <div class="row" style="margin-top:14px"><button onclick="go('s-viterbi')">See how Viterbi decided ↓</button></div>
+  <aside class="notes">First run the worked example, then one of the "not in WIC" sentences. Dashed chips are unknown words; the small label shows which UNK class each was mapped to. Then press "Random WIC test sentence" a few times: red outlines are errors against the gold annotation. Invite the audience to suggest a sentence. Then go to the Viterbi slide, which decodes whatever is in the box.</aside>
+</section>
+
+<section class="slide" id="s-viterbi" data-title="Viterbi">
+  <div class="kicker">6 · Viterbi decoding, step by step (Task 3)</div>
+  <h2>Finding the best path through the trellis</h2>
+  <div class="row" style="margin-bottom:10px">
+    <button id="vFirst">⏮</button><button id="vPrev">◀ Prev</button><button class="primary" id="vNext">Next ▶</button><button id="vPlay">Play</button>
+    <span class="small muted" id="vStepLbl" style="margin-left:6px"></span>
+    <span style="flex:1"></span>
+    <label class="small"><input type="checkbox" id="vAll"> show all tags</label>
+  </div>
+  <div class="grid2" style="grid-template-columns: 1.55fr 1fr">
+    <div class="trellis-wrap"><table class="trellis" id="trellis"></table></div>
+    <div>
+      <div class="card stepbox" id="vStep"></div>
+      <div class="card stepbox" id="vCell" style="margin-top:12px"></div>
+    </div>
+  </div>
+  <p class="tiny" style="margin-top:8px">Cell = V<sub>i</sub>(t), the log probability of the best path that ends in tag t at word i. "← X" is the backpointer. Blue: best cell in the column. Green: the final path. Click any cell to see its computation. Time O(n·|T|²), memory O(n·|T|).</p>
+  <aside class="notes">Step through the four phases. (1) Initialisation: log π plus log B for the first word. (2) Recursion: for each tag, try every previous tag, keep the best, and remember it as the backpointer. Click a cell to show the max over t′. (3) Termination: take the best cell in the last column. (4) Backtracking: follow the arrows back. For the worked sentence this table matches the hand trace in outputs/viterbi_worked_example.md exactly. Mention the complexity: 31 × 31 comparisons per word.</aside>
+</section>
+
+<section class="slide" id="s-log" data-title="Log space">
+  <div class="kicker">7 · Why log space</div>
+  <h2>Multiplying probabilities underflows to 0.0</h2>
+  <div class="grid2">
+    <div>
+      <p>Each factor in P(W, T) is small, so the product shrinks quickly. A float64 cannot represent anything below about 10<sup>−308</sup>, and below about 4.9·10<sup>−324</sup> it becomes exactly <b>0.0</b>. Then every path scores 0 and the argmax is meaningless. Adding logs keeps the score in a safe range.</p>
+      <div class="card" id="logLive"></div>
+      <div class="card" style="margin-top:12px" id="logLong"></div>
+    </div>
+    <div>
+      <h3 id="ufTitle"></h3>
+      <div class="chart" id="ufChart"></div>
+      <p class="tiny" id="ufNote"></p>
+    </div>
+  </div>
+  <aside class="notes">The left card uses whatever sentence is in the tagger box. The chart decodes one whole test article as a single sequence. The raw product (orange) follows the log score exactly until about token 98, then it hits 0.0 and disappears. The log score (blue) keeps going. That is why every computation in viterbi.py is a sum of logs.</aside>
+</section>
+
+<section class="slide" id="s-tune" data-title="Tuning">
+  <div class="kicker">8 · Choosing settings on validation only</div>
+  <h2>Smoothing α, rare-word threshold k, and UNK model</h2>
+  <div class="grid2">
+    <div>
+      <h3>Validation accuracy vs α (single &lt;UNK&gt;, as in the specification)</h3>
+      <div class="chart" id="alphaChart"></div>
+      <p class="small muted" id="alphaNote"></p>
+    </div>
+    <div>
+      <h3>Best configurations (full grid of <span id="gridN"></span>)</h3>
+      <table class="t" id="gridTable"></table>
+      <p class="small" style="margin-top:10px">The largest gain comes from the <b>&lt;UNK&gt; classes</b>: about +4.7 points over a single <code>&lt;UNK&gt;</code>. Smaller α helps rare tags most, because α(|V|+U) pseudo-counts are added to every tag's denominator. That dilutes small tags far more than N.</p>
+      <p class="tiny">The test set was not used for any of these choices.</p>
+    </div>
+  </div>
+  <aside class="notes">We tried four α values, two k values, two UNK models and optional homophone spelling folding: 32 combinations, all scored on validation. α = 1 is clearly too strong; at 0.01 and below the curve is flat. k = 1 beats k = 2 because we lose fewer real words. The UNK classes are the single biggest improvement. Say clearly that the test set was used once, at the end.</aside>
+</section>
+
+<section class="slide" id="s-results" data-title="Results">
+  <div class="kicker">9 · Evaluation on the WIC test set (Task 5)</div>
+  <h2>HMM vs most-frequent-tag baseline</h2>
+  <div class="grid4" id="resTiles" style="margin-bottom:22px"></div>
+  <div class="grid2">
+    <div>
+      <h3>Overall metrics</h3>
+      <div class="chart" id="cmpChart"></div>
+      <h3 style="margin-top:22px">Five most frequent confusions</h3>
+      <table class="t" id="confTable"></table>
+    </div>
+    <div>
+      <h3>F1 per tag (sorted by test frequency)</h3>
+      <div class="chart" id="tagF1Chart"></div>
+    </div>
+  </div>
+  <div style="margin-top:26px">
+    <h3>Confusion matrix (row-normalised: gold tag → predicted tag)</h3>
+    <div id="confHeat" style="max-width:720px"></div>
+  </div>
+  <aside class="notes">The baseline gives each known word its most frequent training tag. On known words it is as good as the HMM, at 90%. The whole gain comes from unknown words: 62% against 26%. There, the transitions and the UNK classes do the work. Best tags: PUNC, N, NUMCR, PREP. Worst: the rare "C" variants (ADJPC, PRONC…) with only a handful of training examples, which is why macro F1 is far below weighted F1. The top confusions are N/NP and VP/NP/VREL, tags that differ only by a fused prefix.</aside>
+</section>
+
+<section class="slide" id="s-gpac" data-title="GPAC">
+  <div class="kicker">10 · Applying the tagger to GPAC (Task 6)</div>
+  <h2>Out-of-domain text: no gold tags, more unknown words</h2>
+  <div class="grid4" id="gpacTiles" style="margin-bottom:20px"></div>
+  <div class="grid2">
+    <div>
+      <h3>Sample of automatically tagged GPAC sentences</h3>
+      <div id="gpacSamples"></div>
+    </div>
+    <div>
+      <h3>Predicted tag distribution: GPAC vs WIC training</h3>
+      <div class="chart" id="gpacDist"></div>
+      <h3 style="margin-top:18px">Most frequent unknown GPAC words</h3>
+      <div class="chips" id="gpacUnk"></div>
+    </div>
+  </div>
+  <aside class="notes">GPAC is general-purpose: fiction, religion, opinion. We sampled 600 sentences from five slices of the 1 GB file and tokenised them with the same rules. 36% of tokens are unknown, double the WIC test rate. The predicted distribution has more PRON and AUX, because of first-person and conversational text. The manual evaluation of 25 sentences is reported separately from this automatic application.</aside>
+</section>
+
+<section class="slide" id="s-errors" data-title="Errors">
+  <div class="kicker">11 · Error analysis (Task 7)</div>
+  <h2>Why the tagger makes mistakes</h2>
+  <div class="grid2">
+    <div>
+      <h3>Causes among the <span id="errN"></span> test errors (categories overlap)</h3>
+      <div class="chart" id="errChart"></div>
+      <p class="small muted" style="margin-top:8px">Unknown words are <span id="errUnkShare"></span> of test tokens but cause almost half of the errors.</p>
+    </div>
+    <div id="errCards" style="display:flex;flex-direction:column;gap:10px"></div>
+  </div>
+  <aside class="notes">Pick two or three cards. ምክትል ("deputy") is a true ambiguity: training has it as ADJ 69 times and N 62 times. ሲሆን shows the first-order limit: the model cannot tell ፤ (which continues the sentence) from ። (which ends it), because both are PUNC. ዘነበ ("it rained") is domain shift: in news it is only ever the name Zenebe. Then say which improvement would fix each one.</aside>
+</section>
+
+<section class="slide" id="s-end" data-title="Conclusion">
+  <div class="kicker">12 · Conclusion</div>
+  <h2>What we found and what we would do next</h2>
+  <div class="grid3">
+    <div class="card"><h3>Findings</h3><ul class="clean small" id="findings"></ul></div>
+    <div class="card"><h3>Limitations</h3><ul class="clean small">
+      <li>The first-order model sees only the previous tag.</li>
+      <li>Unknown words are modelled only by their first and last letter.</li>
+      <li>Tags that differ by a fused prefix (N/NP, VP/VREL) get confused.</li>
+      <li>WIC's multi-word tokens cannot be produced from raw text.</li>
+      <li>News training data → domain shift on GPAC.</li></ul></div>
+    <div class="card"><h3>Next steps</h3><ul class="clean small">
+      <li>Suffix-based unknown-word model (TnT-style, n = 1…4).</li>
+      <li>Morphological segmentation before tagging.</li>
+      <li>Second-order (trigram) HMM with interpolation.</li>
+      <li>Discriminative taggers: CRF, perceptron, BiLSTM-CRF.</li>
+      <li>A small amount of annotated non-news text for GPAC.</li></ul></div>
+  </div>
+  <p class="muted small" style="margin-top:24px">Reproduce every number with <code>python run_all.py</code> (seed 42). Rebuild this site with <code>python -m src.demo_site</code>.</p>
+  <aside class="notes">Summarise in three sentences: a from-scratch HMM reaches about 85% on WIC test, three points above the baseline, and the gain comes from context on unknown words. The main limit is Amharic morphology. The next step with the biggest payoff is a suffix-based unknown-word model or morphological segmentation. Then take questions, and offer to tag a sentence from the audience.</aside>
+</section>
+
+<script id="data" type="application/json">__DATA__</script>
+
+<script id="core">
+const C1_TO_ASCII = {"\u0093": '"', "\u0094": '"', "\u0091": "'", "\u0092": "'"};
+const C1_RE = /[\u0080-\u009f​-‏﻿�]/g;
+const SPLIT_PUNCT = "።፣፤፥፦፧!?\"“”«»(),;";
+const PUNCT_CHARS = new Set([...SPLIT_PUNCT, ..."፡/.-:'$%"]);
+const HOMOPHONE = (() => {
+  const m = new Map();
+  const series = [[0x1210, 0x1200], [0x1280, 0x1200], [0x1220, 0x1230], [0x12D0, 0x12A0], [0x1340, 0x1338]];
+  for (const [s, d] of series) for (let o = 0; o < 7; o++) m.set(s + o, d + o);
+  for (const [s, d] of [[0x1203, 0x1200], [0x1213, 0x1200], [0x1283, 0x1200], [0x12A3, 0x12A0], [0x12D3, 0x12A0]]) m.set(s, d);
+  return m;
+})();
+const DIGIT_RE = /[\p{Nd}፩-፱²³¹]/u;
+
+function cleanChars(t) {
+  t = t.normalize("NFC");
+  if (Object.prototype.hasOwnProperty.call(C1_TO_ASCII, t)) return C1_TO_ASCII[t];
+  return t.replace(C1_RE, "");
+}
+function normalisePunct(t) {
+  return t.replace(/፡\s*፡/g, "።").split("::").join("።").split("፡").join(" ");
+}
+function tokenise(text) {
+  text = normalisePunct(cleanChars(text));
+  const out = [];
+  for (const chunk of text.split(/\s+/)) {
+    let cur = "";
+    for (const ch of chunk) {
+      if (SPLIT_PUNCT.includes(ch)) { if (cur) out.push(cur); out.push(ch); cur = ""; }
+      else cur += ch;
+    }
+    if (cur) out.push(cur);
+  }
+  return out;
+}
+function splitSentences(tokens, ends) {
+  const sents = []; let cur = [];
+  for (const t of tokens) { cur.push(t); if (ends.has(t)) { sents.push(cur); cur = []; } }
+  if (cur.length) sents.push(cur);
+  return sents;
+}
+const isPunct = w => w.length > 0 && [...w].every(c => PUNCT_CHARS.has(c));
+function surfaceClass(w) {
+  if (isPunct(w)) return "<UNK-PUNCT>";
+  if (w.includes(" ")) return "<UNK-MULTI>";
+  const chars = [...w];
+  if (chars.some(c => DIGIT_RE.test(c))) return DIGIT_RE.test(chars[0]) ? "<UNK-NUM>" : "<UNK-NUM-AFFIX>";
+  if (/[a-z]/i.test(w)) return "<UNK-LATIN>";
+  return null;
+}
+function fineClasses(w) {
+  const c = [...w], f = c[0], l = c[c.length - 1];
+  return [`<UNK-P${f}-S${l}>`, `<UNK-S${l}>`, `<UNK-P${f}>`];
+}
+
+function buildModel(M) {
+  const T = M.tags.length, a = M.alpha, V = M.n_vocab, U = M.columns.length - V;
+  const sum = xs => xs.reduce((s, x) => s + x, 0);
+  const piTot = sum(M.pi);
+  const model = {
+    M, T, V, U, a, tags: M.tags, ends: new Set(M.sent_end),
+    logPi: M.pi.map(c => Math.log((c + a) / (piTot + a * T))),
+    logA: M.A.map(row => { const s = sum(row); return row.map(c => Math.log((c + a) / (s + a * T))); }),
+    denB: M.Btot.map(s => s + a * (V + U)),
+    col: new Map(M.columns.map((w, i) => [w, i])),
+  };
+  return model;
+}
+function key(model, w) {
+  if (model.M.norm !== "homophone") return w;
+  let out = "";
+  for (const ch of w) { const cp = ch.codePointAt(0); out += HOMOPHONE.has(cp) ? String.fromCodePoint(HOMOPHONE.get(cp)) : ch; }
+  return out;
+}
+function unkSymbol(model, w) {
+  if (model.M.unk_mode === "single") return "<UNK>";
+  const k = key(model, w), c = surfaceClass(k);
+  const has = s => { const j = model.col.get(s); return j !== undefined && j >= model.V; };
+  if (c !== null) return has(c) ? c : "<UNK>";
+  for (const cand of fineClasses(k)) if (has(cand)) return cand;
+  return "<UNK>";
+}
+function mapWord(model, w) {
+  const k = key(model, w), j = model.col.get(k);
+  if (j !== undefined && j < model.V) return { col: j, unk: false, sym: k };
+  const sym = unkSymbol(model, w);
+  return { col: model.col.get(sym), unk: true, sym };
+}
+function logBColumn(model, j) {
+  const e = model.denB.map(d => Math.log(model.a / d));
+  for (const [t, c] of model.M.em[j]) e[t] = Math.log((c + model.a) / model.denB[t]);
+  return e;
+}
+function vInitialise(logPi, e1) { return logPi.map((p, t) => p + e1[t]); }
+function vRecursion(Vprev, logA, ei) {
+  const T = ei.length, Vi = new Array(T), bp = new Array(T);
+  for (let t = 0; t < T; t++) {
+    let best = -Infinity, arg = 0;
+    for (let tp = 0; tp < T; tp++) { const s = Vprev[tp] + logA[tp][t]; if (s > best) { best = s; arg = tp; } }
+    Vi[t] = best + ei[t]; bp[t] = arg;
+  }
+  return [Vi, bp];
+}
+function vTerminate(Vn) { let b = 0; for (let t = 1; t < Vn.length; t++) if (Vn[t] > Vn[b]) b = t; return [b, Vn[b]]; }
+function vBacktrack(BP, last) { const p = [last]; for (let i = BP.length - 1; i > 0; i--) p.push(BP[i][p[p.length - 1]]); return p.reverse(); }
+function tagWords(model, words) {
+  const mapped = words.map(w => mapWord(model, w));
+  const em = mapped.map(m => logBColumn(model, m.col));
+  const V = [vInitialise(model.logPi, em[0])], BP = [new Array(model.T).fill(0)];
+  for (let i = 1; i < words.length; i++) { const [Vi, bp] = vRecursion(V[i - 1], model.logA, em[i]); V.push(Vi); BP.push(bp); }
+  const [last, score] = vTerminate(V[V.length - 1]);
+  const path = vBacktrack(BP, last);
+  return { words, mapped, em, V, BP, path, score, tags: path.map(t => model.tags[t]) };
+}
+function tagText(model, text) { return splitSentences(tokenise(text), model.ends).map(s => tagWords(model, s)); }
+if (typeof module !== "undefined") module.exports = { buildModel, tokenise, tagWords, tagText, mapWord };
+</script>
+
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const MODEL = buildModel(D.model);
+const TAGS = D.model.tags, TI = Object.fromEntries(TAGS.map((t, i) => [t, i]));
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const pct = (x, d = 1) => (x * 100).toFixed(d) + "%";
+const nf = x => x.toLocaleString("en-US");
+
+const FAM = [
+  ["Nouns", "--s1", ["N", "NP", "NC", "NPC"]],
+  ["Verbs", "--s2", ["V", "VP", "VC", "VPC", "VN", "VREL", "AUX"]],
+  ["Adjectives / adverbs", "--s3", ["ADJ", "ADJP", "ADJC", "ADJPC", "ADV"]],
+  ["Numbers", "--s4", ["NUMCR", "NUMOR", "NUMP", "NUMC", "NUMPC"]],
+  ["Pronouns", "--s5", ["PRON", "PRONP", "PRONC", "PRONPC"]],
+  ["Function words", "--s7", ["PREP", "PREPC", "CONJ", "INT"]],
+  ["Punctuation / other", "--neutral", ["PUNC", "UNC"]],
+];
+const famOf = {}; FAM.forEach(([n, v, ts]) => ts.forEach(t => famOf[t] = v));
+const tagTitle = t => `${t}: ${D.tag_info[t] || t}`;
+
+function chip(word, tag, opt = {}) {
+  const fam = famOf[tag] || "--neutral";
+  const cls = ["chip", opt.unk ? "isunk" : "", opt.gold && opt.gold !== tag ? "wrong" : "", opt.big ? "big" : ""].join(" ");
+  let tip = tagTitle(tag) + (opt.unk ? ` · unknown word → ${opt.sym}` : "") + (opt.gold ? ` · gold: ${opt.gold}` : "");
+  let h = `<span class="${cls}" style="--fam:var(${fam})" data-tip="${esc(tip)}"><span class="w am">${esc(word)}</span><span class="tg">${esc(tag)}</span>`;
+  if (opt.unk) h += `<span class="unk">${esc(opt.sym || "<UNK>")}</span>`;
+  if (opt.gold) h += `<span class="gold ${opt.gold === tag ? "ok" : "no"}">${opt.gold === tag ? "✓" : "gold " + esc(opt.gold)}</span>`;
+  return h + "</span>";
+}
+
+const tipEl = $("tip");
+document.addEventListener("mousemove", e => {
+  const el = e.target.closest && e.target.closest("[data-tip]");
+  if (!el) { tipEl.style.opacity = 0; return; }
+  tipEl.innerHTML = el.getAttribute("data-tip");
+  const x = Math.min(e.clientX + 14, innerWidth - tipEl.offsetWidth - 8);
+  tipEl.style.left = x + "px"; tipEl.style.top = (e.clientY + 16) + "px"; tipEl.style.opacity = 1;
+});
+
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+function hbars(el, rows, series, opt = {}) {
+  const W = 560, lw = opt.labelW || 120, rw = 46, bh = opt.barH || (series.length > 1 ? 9 : 14), gap = 2;
+  const rowH = series.length * bh + (series.length - 1) * gap + (opt.rowGap || 10);
+  const H = rows.length * rowH + 24, max = opt.max || Math.max(...rows.flatMap(r => r.values));
+  const x = v => lw + (W - lw - rw) * (v / max);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  const ticks = opt.ticks || [0, max / 2, max];
+  s += `<g class="grid">` + ticks.map(t => `<line x1="${x(t)}" x2="${x(t)}" y1="0" y2="${H - 20}"/>`).join("") + `</g>`;
+  s += ticks.map(t => `<text x="${x(t)}" y="${H - 4}" text-anchor="middle">${opt.tickFmt ? opt.tickFmt(t) : t}</text>`).join("");
+  rows.forEach((r, i) => {
+    const y0 = i * rowH + 4;
+    s += `<text class="lbl" x="${lw - 8}" y="${y0 + (series.length * (bh + gap)) / 2 + 3}" text-anchor="end">${esc(r.label)}</text>`;
+    r.values.forEach((v, k) => {
+      const y = y0 + k * (bh + gap), w = Math.max(0, x(v) - lw);
+      const tip = esc(r.tips ? r.tips[k] : `${r.label} · ${series[k].name}: ${opt.fmt ? opt.fmt(v) : v}`);
+      s += `<g data-tip="${tip}"><rect x="${lw - 2}" y="${y - 1}" width="${W - lw - rw + 4}" height="${bh + 2}" fill="transparent"/>`;
+      if (w > 0) s += `<path d="M${lw},${y} h${Math.max(0, w - 3)} a3,3 0 0 1 3,3 v${bh - 6} a3,3 0 0 1 -3,3 h${-Math.max(0, w - 3)} z" fill="var(${series[k].color})"/>`;
+      if (opt.showVal !== false && (series.length === 1 || opt.showVal)) s += `<text class="val" x="${lw + w + 5}" y="${y + bh - 1}">${opt.fmt ? opt.fmt(v) : v}</text>`;
+      s += `</g>`;
+    });
+  });
+  s += `<line x1="${lw}" x2="${lw}" y1="0" y2="${H - 20}" stroke="var(--rule)"/></svg>`;
+  let leg = "";
+  if (series.length > 1) leg = `<div class="legend" style="margin-bottom:6px">` + series.map(se => `<span><i style="background:var(${se.color})"></i>${esc(se.name)}</span>`).join("") + `</div>`;
+  el.innerHTML = leg + s;
+}
+function lineChart(el, series, opt) {
+  const W = 560, H = opt.H || 280, L = 56, R = 16, Tp = 12, B = 36;
+  const xs = series.flatMap(s => s.pts.map(p => p[0])), ys = series.flatMap(s => s.pts.filter(p => p[1] !== null).map(p => p[1]));
+  const fx = opt.xlog ? Math.log10 : (v => v);
+  const x0 = fx(opt.xmin ?? Math.min(...xs)), x1 = fx(opt.xmax ?? Math.max(...xs));
+  const y0 = opt.ymin ?? Math.min(...ys), y1 = opt.ymax ?? Math.max(...ys);
+  const X = v => L + (W - L - R) * (fx(v) - x0) / (x1 - x0), Y = v => Tp + (H - Tp - B) * (1 - (v - y0) / (y1 - y0));
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img"><g class="grid">`;
+  for (const t of opt.yticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}"/>`;
+  s += `</g>`;
+  for (const t of opt.yticks) s += `<text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end">${opt.yfmt ? opt.yfmt(t) : t}</text>`;
+  for (const t of opt.xticks) s += `<text x="${X(t)}" y="${H - B + 16}" text-anchor="middle">${opt.xfmt ? opt.xfmt(t) : t}</text>`;
+  if (opt.xlabel) s += `<text x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle">${opt.xlabel}</text>`;
+  for (const r of opt.refs || []) s += `<line x1="${L}" x2="${W - R}" y1="${Y(r.y)}" y2="${Y(r.y)}" stroke="var(--text-3)" stroke-dasharray="5 4"/><text x="${W - R}" y="${Y(r.y) - 5}" text-anchor="end">${r.label}</text>`;
+  for (const se of series) {
+    let d = "", pen = false;
+    for (const [px, py] of se.pts) { if (py === null) { pen = false; continue; } d += (pen ? "L" : "M") + X(px).toFixed(1) + "," + Y(py).toFixed(1); pen = true; }
+    s += `<path d="${d}" fill="none" stroke="var(${se.color})" stroke-width="2" stroke-linejoin="round"/>`;
+    if (se.dots) for (const [px, py] of se.pts) if (py !== null) s += `<circle cx="${X(px)}" cy="${Y(py)}" r="4.5" fill="var(${se.color})" stroke="var(--surface)" stroke-width="2" data-tip="${esc(se.name)} · ${opt.xfmt ? opt.xfmt(px) : px}: ${opt.tfmt ? opt.tfmt(py) : py}"/>`;
+    const lastPt = [...se.pts].reverse().find(p => p[1] !== null);
+    if (se.endLabel && lastPt) s += `<text class="lbl" x="${X(lastPt[0]) + (se.endDx || 6)}" y="${Y(lastPt[1]) + (se.endDy || 4)}" text-anchor="${se.endAnchor || "start"}">${esc(se.name)}</text>`;
+  }
+  if (opt.hover) {
+    s += `<g>`; const n = opt.hover.length;
+    opt.hover.forEach((h, i) => { const xa = X(h.x), w = (W - L - R) / n + 1; s += `<rect x="${xa - w / 2}" y="${Tp}" width="${w}" height="${H - Tp - B}" fill="transparent" data-tip="${esc(h.tip)}"/>`; });
+    s += `</g>`;
+  }
+  s += `<line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}" stroke="var(--rule)"/></svg>`;
+  el.innerHTML = (series.length > 1 ? `<div class="legend" style="margin-bottom:6px">` + series.map(se => `<span><i style="background:var(${se.color})"></i>${esc(se.name)}</span>`).join("") + `</div>` : "") + s;
+}
+function heatmap(el, rows, cols, M, tipFn, opt = {}) {
+  const n = cols.length, cell = opt.cell || 16;
+  let h = `<div class="heat" style="grid-template-columns: ${opt.labW || 52}px repeat(${n}, minmax(0, ${cell}px))">`;
+  h += `<div></div>` + cols.map(c => `<div class="labc">${esc(c)}</div>`).join("");
+  rows.forEach((r, i) => {
+    h += `<div class="lab">${esc(r)}</div>`;
+    cols.forEach((c, j) => {
+      const v = M[i][j], p = Math.round(Math.pow(Math.min(1, v / (opt.max || 1)), opt.gamma || 0.5) * 100);
+      h += `<div class="c" style="background:color-mix(in oklab, var(--seq-hi) ${p}%, var(--surface-2))" data-tip="${esc(tipFn(r, c, v))}"></div>`;
+    });
+  });
+  el.innerHTML = h + `</div>`;
+}
+
+(function hero() {
+  const w = D.worked;
+  $("heroChips").innerHTML = w.words.map((x, i) => chip(x, TAGS[w.path[i]], { big: true })).join("") +
+    `<span class="muted" style="align-self:center;margin-left:8px">"${esc(w.gloss)}"</span>`;
+  const T = D.test;
+  const tiles = [
+    [pct(T.hmm.acc), "test accuracy (HMM)", `baseline ${pct(T.base.acc)}`],
+    [pct(T.hmm.unknown), "accuracy on unknown words", `baseline ${pct(T.base.unknown)}`],
+    [nf(D.corpus.find(c => c.subset === "overall").tokens), "WIC tokens, " + D.n_tags + " tags", `${nf(D.corpus.find(c => c.subset === "overall").articles)} news articles`],
+    [nf(D.gpac.sentences), "GPAC sentences tagged", `${nf(D.gpac.tokens)} tokens, ${pct(D.gpac.unk_rate)} unknown`],
+  ];
+  $("heroTiles").innerHTML = tiles.map(([v, l, d]) => `<div class="card tile"><div class="v">${v}</div><div class="l">${l}</div><div class="d">${d}</div></div>`).join("");
+  $("whatUnk").textContent = pct(D.test.unk_share);
+})();
+
+(function hmmCards() {
+  const p = t => Math.exp(MODEL.logPi[TI[t]]), a = (x, y) => Math.exp(MODEL.logA[TI[x]][TI[y]]);
+  const b = (t, w) => { const m = mapWord(MODEL, w); return Math.exp(logBColumn(MODEL, m.col)[TI[t]]); };
+  $("exPi").innerHTML = `π(NP) = <b>${p("NP").toFixed(3)}</b>, π(N) = ${p("N").toFixed(3)}, π(V) = ${p("V").toFixed(4)}`;
+  $("exA").innerHTML = `A(ADJ→N) = <b>${a("ADJ", "N").toFixed(3)}</b>, A(V→PUNC) = ${a("V", "PUNC").toFixed(3)}, A(PUNC→V) = ${a("PUNC", "V").toFixed(4)}`;
+  $("exB").innerHTML = `B(PUNC, <span class="am">።</span>) = <b>${b("PUNC", "።").toFixed(3)}</b>, B(N, <span class="am">ትምህርት</span>) = ${b("N", "ትምህርት").toFixed(4)}`;
+  const s = D.settings;
+  $("hmmSet").textContent = `α = ${s.alpha}, k = ${s.k}, ${D.n_unk_symbols} UNK classes, homophone spelling folding ${s.norm === "homophone" ? "on" : "off"}`;
+})();
+
+(function data() {
+  const rows = D.corpus;
+  $("corpusTable").innerHTML = `<tr><th>subset</th><th>articles</th><th>sentences</th><th>tokens</th><th>word types</th><th>tags</th></tr>` +
+    rows.map(r => `<tr${r.subset === "overall" ? ' style="font-weight:650"' : ""}><td>${r.subset}</td><td>${nf(r.articles)}</td><td>${nf(r.sentences)}</td><td>${nf(r.tokens)}</td><td>${nf(r.word_types)}</td><td>${r.tags}</td></tr>`).join("");
+  $("splitNote").textContent = `Split by article (80 / 10 / 10), random seed ${D.seed}. No article appears in more than one subset.`;
+  const P = D.prep, g = k => P[k] || 0, sumPre = pre => Object.entries(P).filter(([k]) => k.startsWith(pre)).reduce((s, [, v]) => s + v, 0);
+  const items = [
+    [`Sentence boundaries: no sentence tags in WIC, so a sentence ends at ።, ! or ?, or at a title or article boundary`, null],
+    [`Markup lines skipped (document, title, dateline)`, g("markup_lines")],
+    [`Multi-word tokens kept as single units (the original annotation)`, g("kept_multiword_token")],
+    [`Missing tags fixed from the form (numbers → NUMCR, marks → PUNC)`, sumPre("fixed_missing_tag")],
+    [`Impossible tags fixed (e.g. "።" tagged V → PUNC)`, sumPre("tag_fix_")],
+    [`Empty tokens dropped`, sumPre("dropped_")],
+    [`Invalid characters cleaned or replaced`, g("invalid_utf8_bytes_replaced") + g("word_control_or_space_chars_cleaned")],
+  ];
+  $("prepList").innerHTML = items.map(([t, c]) => `<li>${t}${c !== null ? ` · <b>${nf(c)}</b>` : ""}</li>`).join("") + `<li>Punctuation is kept with its PUNC tag, because it marks boundaries.</li>`;
+  const top = D.tags.slice(0, 12), rest = D.tags.slice(12).reduce((s, t) => s + t.count, 0);
+  const rowsC = top.map(t => ({ label: t.tag, values: [t.share], tips: [`${tagTitle(t.tag)} · ${nf(t.count)} tokens (${t.share}%)`] }));
+  rowsC.push({ label: `other ${D.tags.length - 12}`, values: [+(rest / D.tags.reduce((s, t) => s + t.count, 0) * 100).toFixed(2)], tips: [`${D.tags.length - 12} smaller tags · ${nf(rest)} tokens`] });
+  hbars($("tagInvChart"), rowsC, [{ name: "share", color: "--s1" }], { labelW: 70, max: 40, ticks: [0, 10, 20, 30, 40], tickFmt: t => t + "%", fmt: v => v.toFixed(1) + "%" });
+})();
+
+(function params() {
+  const pi = TAGS.map((t, i) => [t, Math.exp(MODEL.logPi[i])]).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  hbars($("piChart"), pi.map(([t, v]) => ({ label: t, values: [v], tips: [`${tagTitle(t)} · π = ${v.toFixed(4)}`] })), [{ name: "π", color: "--s1" }],
+    { labelW: 60, max: 0.5, ticks: [0, 0.25, 0.5], fmt: v => v.toFixed(3) });
+  const order = D.tags.map(t => t.tag).filter(t => TI[t] !== undefined);
+  const A = order.map(r => order.map(c => D.A_prob[TI[r]][TI[c]]));
+  heatmap($("aHeat"), order, order, A, (r, c, v) => `A(${r} → ${c}) = ${v.toFixed(4)}`, { cell: 17, labW: 52, gamma: 0.5 });
+  const sel = $("bTag");
+  sel.innerHTML = order.map(t => `<option value="${t}">${t} · ${esc(D.tag_info[t] || "")}</option>`).join("");
+  const draw = () => {
+    const t = sel.value, rows = D.B_top[t] || [];
+    $("bTagInfo").textContent = `${nf(D.model.Btot[TI[t]])} training tokens`;
+    $("bTable").innerHTML = `<tr><th>rank</th><th>word</th><th>count</th><th>B(${t}, w)</th></tr>` +
+      rows.map(([w, c, b], i) => `<tr><td>${i + 1}</td><td class="am" style="text-align:right;font-size:17px">${esc(w)}</td><td>${nf(c)}</td><td>${b.toFixed(4)}</td></tr>`).join("");
+  };
+  sel.value = "V"; sel.onchange = draw; draw();
+})();
+
+let CURRENT = null;
+function runTagger(text, gold = null) {
+  const res = tagText(MODEL, text);
+  const out = $("tagOut");
+  if (!res.length) { out.innerHTML = `<p class="muted">Type a sentence first.</p>`; return; }
+  let html = "", correct = 0, total = 0;
+  res.forEach((r, si) => {
+    const g = gold && si === 0 && gold.length === r.words.length ? gold : null;
+    html += `<div class="chips" style="margin-bottom:12px">` + r.words.map((w, i) => {
+      if (g) { total++; if (g[i] === r.tags[i]) correct++; }
+      return chip(w, r.tags[i], { unk: r.mapped[i].unk, sym: r.mapped[i].sym, gold: g ? g[i] : null });
+    }).join("") + `</div>`;
+  });
+  const nUnk = res.reduce((s, r) => s + r.mapped.filter(m => m.unk).length, 0), nTok = res.reduce((s, r) => s + r.words.length, 0);
+  html += `<p class="small muted">${res.length} sentence${res.length > 1 ? "s" : ""}, ${nTok} tokens, ${nUnk} unknown (dashed). ` +
+    (gold ? `Against the WIC gold tags: <b>${correct} / ${total}</b> correct.` : "") +
+    ` log P(W, T*) = ${res[0].score.toFixed(2)}${res.length > 1 ? " (first sentence)" : ""}.</p>`;
+  out.innerHTML = html;
+  CURRENT = { result: res[0], gold: gold };
+  vitStep = 1; vitFocus = null; renderViterbi(); renderLogLive();
+}
+(function tagger() {
+  const inp = $("inp");
+  const examples = [[D.worked.words.join(" "), "Worked example"], ...D.demo_sentences.map((s, i) => [s, `Not in WIC #${i + 1}`])];
+  $("exBtns").innerHTML = examples.map(([s, l], i) => `<button data-i="${i}" class="am" title="${esc(s)}">${esc(l)}</button>`).join("");
+  $("exBtns").onclick = e => { const b = e.target.closest("button"); if (!b) return; inp.value = examples[+b.dataset.i][0]; runTagger(inp.value); };
+  $("tagBtn").onclick = () => runTagger(inp.value);
+  inp.addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); runTagger(inp.value); } });
+  let k = 0;
+  $("randBtn").onclick = () => { const ex = D.examples[k++ % D.examples.length]; inp.value = ex.words.join(" "); runTagger(inp.value, ex.tags); };
+  $("famLegend").innerHTML = FAM.map(([n, v, ts]) => `<span data-tip="${esc(ts.map(tagTitle).join("<br>"))}"><i style="background:var(${v})"></i>${n}: ${ts.join(", ")}</span>`).join("") +
+    `<span><i style="border:2px dashed var(--text-2);background:none"></i>unknown word (UNK class shown)</span>`;
+  inp.value = D.worked.words.join(" ");
+})();
+
+let vitStep = 1, vitFocus = null, vitTimer = null;
+const f2 = v => v.toFixed(2);
+function vitRows(r) {
+  if ($("vAll").checked) return D.tags.map(t => t.tag).filter(t => TI[t] !== undefined).map(t => TI[t]);
+  const set = new Set(r.path);
+  r.V.forEach(col => [...col.keys()].sort((a, b) => col[b] - col[a]).slice(0, 5).forEach(t => set.add(t)));
+  const rank = Object.fromEntries(D.tags.map((t, i) => [t.tag, i]));
+  return [...set].sort((a, b) => (rank[TAGS[a]] ?? 99) - (rank[TAGS[b]] ?? 99));
+}
+function renderViterbi() {
+  if (!CURRENT) return;
+  const r = CURRENT.result, n = r.words.length, maxStep = n + 2;
+  vitStep = Math.max(1, Math.min(maxStep, vitStep));
+  const shown = vitStep <= n ? vitStep : n, term = vitStep >= n + 1, back = vitStep === n + 2;
+  const rows = vitRows(r);
+  const colBest = r.V.map(col => col.indexOf(Math.max(...col)));
+  let h = `<thead><tr><th></th>` + r.words.map((w, i) => `<th><span class="w am">${esc(w)}</span><span class="s">w${i + 1}${r.mapped[i].unk ? " · " + esc(r.mapped[i].sym) : ""}</span></th>`).join("") + `</tr></thead><tbody>`;
+  for (const t of rows) {
+    h += `<tr><th data-tip="${esc(tagTitle(TAGS[t]))}">${TAGS[t]}</th>`;
+    for (let i = 0; i < n; i++) {
+      const hidden = i >= shown, cls = [];
+      if (hidden) cls.push("hidden");
+      else {
+        if (colBest[i] === t && (i < n - 1 || term)) cls.push("colbest");
+        if (back && r.path[i] === t) cls.push("path");
+        if (!back && vitStep <= n && i === shown - 1) cls.push("newcol");
+        if (vitFocus && vitFocus[0] === i && vitFocus[1] === t) cls.push("focus");
+        if (vitFocus && vitFocus[0] === i + 1 && r.BP[i + 1][vitFocus[1]] === t) cls.push("cand");
+      }
+      h += `<td class="${cls.join(" ")}" data-i="${i}" data-t="${t}">${f2(r.V[i][t])}${i > 0 ? `<span class="bp">← ${TAGS[r.BP[i][t]]}</span>` : `<span class="bp">start</span>`}</td>`;
+    }
+    h += `</tr>`;
+  }
+  $("trellis").innerHTML = h + `</tbody>`;
+  $("vStepLbl").textContent = `Step ${vitStep} of ${maxStep}`;
+  $("vPrev").disabled = $("vFirst").disabled = vitStep === 1; $("vNext").disabled = vitStep === maxStep;
+  let s;
+  if (vitStep === 1) {
+    const t = colBest[0];
+    s = `<h3>1 · Initialisation</h3><p class="small">Fill the first column for every tag:</p><div class="formula">V₁(t) = log π(t) + log B(t, w₁)</div>
+      <p class="small">Best: <b>${TAGS[t]}</b> = ${f2(MODEL.logPi[t])} + ${f2(r.em[0][t])} = <b>${f2(r.V[0][t])}</b></p>`;
+  } else if (vitStep <= n) {
+    const i = vitStep - 1, t = colBest[i], tp = r.BP[i][t];
+    s = `<h3>2 · Recursion: word ${i + 1} <span class="am">${esc(r.words[i])}</span></h3><p class="small">For every tag t, take the best previous tag t′ and store it as the backpointer:</p>
+      <div class="formula">V<sub>${i + 1}</sub>(t) = max<sub>t′</sub> [V<sub>${i}</sub>(t′) + log A(t′→t)] + log B(t, w<sub>${i + 1}</sub>)</div>
+      <p class="small">Best: <b>${TAGS[t]}</b> ← ${TAGS[tp]}: ${f2(r.V[i - 1][tp])} + ${f2(MODEL.logA[tp][t])} + ${f2(r.em[i][t])} = <b>${f2(r.V[i][t])}</b></p>`;
+  } else if (vitStep === n + 1) {
+    const t = colBest[n - 1];
+    s = `<h3>3 · Termination</h3><div class="formula">t*<sub>${n}</sub> = argmax<sub>t</sub> V<sub>${n}</sub>(t) = <b>${TAGS[t]}</b></div><p class="small">log P(W, T*) = <b>${f2(r.V[n - 1][t])}</b>, so P(W, T*) ≈ e<sup>${f2(r.V[n - 1][t])}</sup></p>`;
+  } else {
+    const chain = [];
+    for (let i = n - 1; i >= 0; i--) chain.push(i === n - 1 ? `t*<sub>${n}</sub> = ${r.tags[i]}` : `bp<sub>${i + 2}</sub>(${r.tags[i + 1]}) = <b>${r.tags[i]}</b>`);
+    s = `<h3>4 · Backtracking</h3><p class="small">Follow the backpointers from the last word to the first:</p><p class="small mono">${chain.join("<br>")}</p>
+      <div class="chips" style="margin-top:8px">${r.words.map((w, i) => chip(w, r.tags[i], { unk: r.mapped[i].unk, sym: r.mapped[i].sym, gold: CURRENT.gold ? CURRENT.gold[i] : null })).join("")}</div>`;
+  }
+  $("vStep").innerHTML = s;
+  renderCell();
+}
+function renderCell() {
+  const r = CURRENT.result;
+  if (!vitFocus) { $("vCell").innerHTML = `<p class="small muted">Click a cell in the table to see how its value was computed.</p>`; return; }
+  const [i, t] = vitFocus;
+  if (i === 0) {
+    $("vCell").innerHTML = `<h3>V₁(${TAGS[t]})</h3><p class="small">log π(${TAGS[t]}) + log B(${TAGS[t]}, <span class="am">${esc(r.words[0])}</span>)<br>= ${f2(MODEL.logPi[t])} + ${f2(r.em[0][t])} = <b>${f2(r.V[0][t])}</b></p>`;
+    return;
+  }
+  const cands = TAGS.map((_, tp) => [tp, r.V[i - 1][tp] + MODEL.logA[tp][t]]).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  $("vCell").innerHTML = `<h3>V<sub>${i + 1}</sub>(${TAGS[t]}) for <span class="am">${esc(r.words[i])}</span></h3>
+    <table class="t"><tr><th>t′</th><th>V<sub>${i}</sub>(t′)</th><th>log A(t′→${TAGS[t]})</th><th>sum</th></tr>` +
+    cands.map(([tp, v], k) => `<tr${k === 0 ? ' class="sel"' : ""}><td>${TAGS[tp]}${k === 0 ? " ← max" : ""}</td><td>${f2(r.V[i - 1][tp])}</td><td>${f2(MODEL.logA[tp][t])}</td><td>${f2(v)}</td></tr>`).join("") +
+    `</table><p class="small" style="margin-top:6px">${f2(cands[0][1])} + log B(${TAGS[t]}, w) ${f2(r.em[i][t])} = <b>${f2(r.V[i][t])}</b>. Backpointer = ${TAGS[cands[0][0]]}. Top 4 of ${TAGS.length} shown.</p>`;
+}
+$("trellis").addEventListener("click", e => {
+  const td = e.target.closest("td"); if (!td || td.classList.contains("hidden")) return;
+  vitFocus = [+td.dataset.i, +td.dataset.t]; renderViterbi();
+});
+const stop = () => { clearInterval(vitTimer); vitTimer = null; $("vPlay").textContent = "Play"; };
+$("vNext").onclick = () => { vitStep++; renderViterbi(); };
+$("vPrev").onclick = () => { stop(); vitStep--; renderViterbi(); };
+$("vFirst").onclick = () => { stop(); vitStep = 1; vitFocus = null; renderViterbi(); };
+$("vAll").onchange = renderViterbi;
+$("vPlay").onclick = () => {
+  if (vitTimer) return stop();
+  const n = CURRENT.result.words.length;
+  if (vitStep >= n + 2) vitStep = 0;
+  $("vPlay").textContent = "Pause";
+  vitTimer = setInterval(() => { vitStep++; renderViterbi(); if (vitStep >= n + 2) stop(); }, 1100);
+};
+
+function renderLogLive() {
+  const r = CURRENT.result, n = r.words.length;
+  let lg = MODEL.logPi[r.path[0]] + r.em[0][r.path[0]];
+  let prod = Math.exp(MODEL.logPi[r.path[0]]) * Math.exp(r.em[0][r.path[0]]);
+  for (let i = 1; i < n; i++) {
+    const a = MODEL.logA[r.path[i - 1]][r.path[i]], e = r.em[i][r.path[i]];
+    prod = prod * Math.exp(a) * Math.exp(e); lg += a + e;
+  }
+  $("logLive").innerHTML = `<h3>Your sentence (${n} tokens)</h3><table class="t"><tr><td>raw product of ${2 * n} probabilities</td><td><b>${prod === 0 ? "0.0" : prod.toExponential(3)}</b></td></tr>
+    <tr><td>sum of logs</td><td><b>${lg.toFixed(3)}</b> (= 10<sup>${(lg / Math.LN10).toFixed(1)}</sup>)</td></tr></table>
+    <p class="tiny" style="margin-top:6px">${prod === 0 ? "This sentence already underflows." : `About ${(lg / Math.LN10).toFixed(0)} orders of magnitude for ${n} tokens: roughly ${(-lg / Math.LN10 / n).toFixed(1)} per word.`}</p>`;
+}
+(function logspace() {
+  const U = D.underflow;
+  $("logLong").innerHTML = `<h3>Longest test sentence (${U.sent_n} tokens)</h3><table class="t"><tr><td>raw product</td><td><b>${U.sent_prod}</b></td></tr><tr><td>log score</td><td><b>${U.sent_score}</b></td></tr></table><p class="tiny" style="margin-top:6px">Already within about 10<sup>95</sup> of the float64 limit.</p>`;
+  $("ufTitle").textContent = `One test article (${U.n} tokens) decoded as one sequence`;
+  const pts = U.points, step = Math.max(1, Math.floor(pts.length / 120));
+  const thin = pts.filter((p, i) => i % step === 0 || i === pts.length - 1 || (U.zero_at && Math.abs(p[0] - U.zero_at) <= step));
+  const hover = thin.filter((_, i) => i % 2 === 0).map(p => ({ x: p[0], tip: `after ${p[0]} tokens · log score 10<sup>${p[1]}</sup> · raw product ${p[2] === null ? "<b>0.0</b>" : "10<sup>" + p[2] + "</sup>"}` }));
+  const ymin = Math.floor(Math.min(...pts.map(p => p[1])) / 500) * 500;
+  lineChart($("ufChart"), [
+    { name: "log score (sum of logs)", color: "--s1", pts: thin.map(p => [p[0], p[1]]) },
+    { name: "raw product (float64)", color: "--s2", pts: thin.map(p => [p[0], p[2]]) },
+  ], { xmin: 1, xmax: U.n, ymin, ymax: 0, yticks: [0, -500, -1000, -1500, -2000].filter(t => t >= ymin), xticks: [1, 100, 200, 300, 400, 500, 600].filter(t => t <= U.n),
+       yfmt: t => t === 0 ? "1" : `10^${t}`, xlabel: "tokens decoded", refs: [{ y: -308, label: "float64 limit ≈ 10^−308" }], hover });
+  $("ufNote").innerHTML = `The raw product becomes exactly 0.0 at token <b>${U.zero_at}</b>. The log score continues to the end of the article: ${U.score} (natural log). Axis shows log<sub>10</sub>.`;
+})();
+
+(function tuning() {
+  const G = D.grid, alphas = [...new Set(G.map(g => g.alpha))].sort((a, b) => a - b);
+  const ser = (k, color) => ({ name: `k = ${k}`, color, dots: true, endLabel: true, pts: alphas.map(a => [a, (G.find(g => g.norm === "none" && g.unk === "single" && g.k === k && g.alpha === a) || {}).acc ?? null]) });
+  const serC = { name: "k = 1, UNK classes + folding", color: "--s3", dots: true, endLabel: true, endDy: -8,
+    pts: alphas.map(a => [a, (G.find(g => g.norm === "homophone" && g.unk === "classes" && g.k === 1 && g.alpha === a) || {}).acc ?? null]) };
+  lineChart($("alphaChart"), [ser(1, "--s1"), ser(2, "--s2"), serC], {
+    xlog: true, xmin: alphas[0] / 1.6, xmax: alphas[alphas.length - 1] * 1.6, ymin: 0.75, ymax: 0.87, yticks: [0.76, 0.80, 0.84],
+    xticks: alphas, xfmt: a => "α=" + a, yfmt: t => (t * 100).toFixed(0) + "%", tfmt: v => (v * 100).toFixed(2) + "%", H: 260 });
+  const a1 = G.find(g => g.norm === "none" && g.unk === "single" && g.k === 1 && g.alpha === 1);
+  const a01 = G.find(g => g.norm === "none" && g.unk === "single" && g.k === 1 && g.alpha === 0.01);
+  $("alphaNote").textContent = `α = 1 → ${pct(a1.acc, 2)}; α = 0.01 → ${pct(a01.acc, 2)}. Below 0.01 the curve is flat, because α only affects unseen events.`;
+  $("gridN").textContent = G.length;
+  const best = [...G].sort((a, b) => b.acc - a.acc || b.f1 - a.f1).slice(0, 6), s = D.settings;
+  $("gridTable").innerHTML = `<tr><th>UNK model</th><th>folding</th><th>k</th><th>α</th><th>val acc</th><th>val macro F1</th></tr>` +
+    best.map(g => `<tr class="${g.norm === s.norm && g.unk === s.unk_mode && g.k === s.k && g.alpha === s.alpha ? "sel" : ""}"><td>${g.unk}</td><td>${g.norm}</td><td>${g.k}</td><td>${g.alpha}</td><td>${pct(g.acc, 2)}</td><td>${g.f1.toFixed(3)}</td></tr>`).join("") +
+    `<tr><td colspan="6" class="tiny" style="text-align:left">Highlighted = selected. Ties are broken by macro F1, then by preferring folding.</td></tr>`;
+})();
+
+(function results() {
+  const T = D.test, H = T.hmm, B = T.base;
+  const tiles = [
+    [pct(H.acc, 2), "HMM accuracy", `baseline ${pct(B.acc, 2)} · +${((H.acc - B.acc) * 100).toFixed(1)} points`],
+    [H.macro.toFixed(3), "macro F1", `baseline ${B.macro.toFixed(3)} · weighted F1 ${H.weighted.toFixed(3)}`],
+    [pct(H.known, 1), "known-word accuracy", `baseline ${pct(B.known, 1)}`],
+    [pct(H.unknown, 1), "unknown-word accuracy", `baseline ${pct(B.unknown, 1)} · ${pct(T.unk_share)} of tokens`],
+  ];
+  $("resTiles").innerHTML = tiles.map(([v, l, d]) => `<div class="card tile"><div class="v">${v}</div><div class="l">${l}</div><div class="d">${d}</div></div>`).join("");
+  const S = [{ name: "HMM + Viterbi", color: "--s1" }, { name: "Most-frequent-tag baseline", color: "--s2" }];
+  const mk = (l, a, b, f) => ({ label: l, values: [a, b], tips: [`${l} · HMM: ${f(a)}`, `${l} · baseline: ${f(b)}`] });
+  const P = v => pct(v, 1), F = v => v.toFixed(3);
+  hbars($("cmpChart"), [mk("accuracy", H.acc, B.acc, P), mk("macro F1", H.macro, B.macro, F), mk("weighted F1", H.weighted, B.weighted, F),
+    mk("known words", H.known, B.known, P), mk("unknown words", H.unknown, B.unknown, P)], S,
+    { labelW: 110, max: 1, ticks: [0, 0.5, 1], tickFmt: t => (t * 100) + "%", showVal: true, fmt: v => (v * 100).toFixed(1), barH: 11 });
+  hbars($("tagF1Chart"), D.per_tag.map(t => ({ label: t.tag, values: [t.f1, t.bf1],
+    tips: [`${tagTitle(t.tag)} · HMM F1 ${t.f1.toFixed(3)} (P ${t.p.toFixed(2)}, R ${t.r.toFixed(2)}) · ${t.n} test tokens`, `${t.tag} · baseline F1 ${t.bf1.toFixed(3)}`] })), S,
+    { labelW: 64, max: 1, ticks: [0, 0.5, 1], barH: 6, rowGap: 6, showVal: false });
+  $("confTable").innerHTML = `<tr><th>gold</th><th>predicted</th><th>count</th><th>share of gold row</th></tr>` +
+    D.top_conf.slice(0, 5).map(c => `<tr><td>${c.gold}</td><td style="text-align:left">${c.pred}</td><td>${c.count}</td><td>${pct(c.share)}</td></tr>`).join("");
+  const L = D.conf.labels;
+  heatmap($("confHeat"), L, L, D.conf.m, (r, c, v) => `gold ${r} → predicted ${c}: ${pct(v)} of ${r}`, { cell: 22, labW: 60, gamma: 0.45 });
+})();
+
+(function gpac() {
+  const G = D.gpac;
+  const tiles = [
+    [nf(G.sentences), "sentences tagged", `${nf(G.tokens)} tokens`],
+    [pct(G.unk_rate), "tokens unknown to the model", `WIC test: ${pct(D.test.unk_share)}`],
+    [pct(G.oov_rate), "never seen in WIC training", "exact form"],
+    G.manual ? [pct(G.manual.acc), "accuracy on the manual sample", `macro F1 ${G.manual.macro.toFixed(3)} · ${G.manual.n} tokens`]
+             : ["Pending", "manual evaluation (25 sentences)", "being annotated by the group"],
+  ];
+  $("gpacTiles").innerHTML = tiles.map(([v, l, d]) => `<div class="card tile"><div class="v">${v}</div><div class="l">${l}</div><div class="d">${d}</div></div>`).join("");
+  $("gpacSamples").innerHTML = G.samples.map(s => `<div class="chips" style="margin-bottom:12px">${s.map(([w, t, u]) => chip(w, t, { unk: u, sym: u ? mapWord(MODEL, w).sym : "" })).join("")}</div>`).join("");
+  hbars($("gpacDist"), G.dist.slice(0, 10).map(d => ({ label: d.tag, values: [d.wic, d.gpac], tips: [`${tagTitle(d.tag)} · WIC training ${d.wic}%`, `${d.tag} · GPAC predicted ${d.gpac}%`] })),
+    [{ name: "WIC training", color: "--s1" }, { name: "GPAC predicted", color: "--s2" }], { labelW: 60, max: 40, ticks: [0, 20, 40], tickFmt: t => t + "%", barH: 7, rowGap: 7, showVal: false });
+  $("gpacUnk").innerHTML = G.top_unk.map(u => { const t = tagText(MODEL, u.word)[0]; return chip(u.word, t ? t.tags[0] : "UNC", { unk: true, sym: mapWord(MODEL, u.word).sym }).replace("</span></span>", `</span><span class="tiny">${u.count}×</span></span>`); }).join("");
+})();
+
+(function errors() {
+  $("errN").textContent = nf(D.test.errors);
+  $("errUnkShare").textContent = pct(D.test.unk_share);
+  const short = { "Ambiguous known word": "Ambiguous known word", "Unknown word": "Unknown word (UNK)", "First-order limit": "First-order limit", "Tokenisation": "Tokenisation", "Rare gold tag": "Rare tag (< 300 train)" };
+  const rows = [...D.err_cats].sort((a, b) => b.share - a.share).map(c => {
+    const k = Object.keys(short).find(s => c.name.startsWith(s)); return { label: k ? short[k] : c.name, values: [c.share], tips: [`${c.name} · ${nf(c.count)} errors (${c.share}%)`] };
+  });
+  hbars($("errChart"), rows, [{ name: "share of errors", color: "--s2" }], { labelW: 160, max: 50, ticks: [0, 25, 50], tickFmt: t => t + "%", fmt: v => v.toFixed(1) + "%" });
+  const cards = [
+    ["Ambiguity", "የክልሉን <b>ምክትል</b> ርእሰ-መስተዳድር", "gold N · predicted ADJ", "ምክትል \"deputy\" is ADJ 69× and N 62× in training. Per-tag normalisation favours the smaller ADJ class."],
+    ["Unknown word", "<b>በሚመረጡ</b> ወረዳዎች", "gold NP · predicted VP", "Seen once in training → <UNK-Pበ-Sጡ>. The first and last letters cannot see the inner relative marker -ሚ-."],
+    ["First-order limit", "ማሳደግ <b>ሲሆን</b> ፤", "gold VP · predicted V", "The next tag is PUNC. ፤ and ። share that tag, so A(V→PUNC) = 0.65 outweighs the emission, which prefers VP."],
+    ["Rare tag", "<b>ከዚህም</b> በመነሳት", "gold PRONPC · predicted PRONP", "PRONPC has only 69 training tokens. Four rare tags score F1 = 0."],
+    ["Domain shift (GPAC)", "ዛሬ ጠዋት ከባድ ዝናብ <b>ዘነበ</b> ።", "expected V · predicted N", "In WIC news, ዘነበ only occurs as the name Zenebe, never as \"it rained\"."],
+  ];
+  $("errCards").innerHTML = cards.map(([k, ex, gp, why]) => `<div class="card err" style="padding:10px 14px"><span class="pill">${k}</span><div class="ex am">${ex}</div><div class="small"><b>${gp}</b></div><div class="cause">${esc(why).replace(/&lt;(\/?b)&gt;/g, "<$1>")}</div></div>`).join("");
+})();
+
+(function end() {
+  const T = D.test;
+  $("findings").innerHTML = [
+    `A from-scratch HMM reaches <b>${pct(T.hmm.acc)}</b> test accuracy, ${((T.hmm.acc - T.base.acc) * 100).toFixed(1)} points above the baseline.`,
+    `The transitions help most on unknown words: ${pct(T.hmm.unknown)} against ${pct(T.base.unknown)}.`,
+    `UNK classes by surface form and affix letters gave the largest validation gain.`,
+    `Small α (${D.settings.alpha}) keeps rare tags alive. α = 1 costs ${((D.alpha_test.acc - D.alpha_test.acc1) * 100).toFixed(1)} points on test.`,
+    `On GPAC, unknown words double (${pct(D.gpac.unk_rate)}), so domain shift is the main risk.`,
+  ].map(x => `<li>${x}</li>`).join("");
+})();
+
+const slides = [...document.querySelectorAll("section.slide")];
+$("nav").innerHTML = slides.map(s => `<a href="#${s.id}" data-id="${s.id}">${s.dataset.title}</a>`).join("");
+function go(id) { document.getElementById(id).scrollIntoView({ behavior: "smooth" }); }
+function cur() { let best = 0; slides.forEach((s, i) => { if (s.getBoundingClientRect().top <= innerHeight * 0.35) best = i; }); return best; }
+addEventListener("scroll", () => { const c = cur(); document.querySelectorAll("#nav a").forEach((a, i) => a.classList.toggle("on", i === c)); }, { passive: true });
+addEventListener("keydown", e => {
+  if (e.target.closest("textarea, input, select")) return;
+  if (["ArrowRight", "PageDown"].includes(e.key)) { e.preventDefault(); slides[Math.min(slides.length - 1, cur() + 1)].scrollIntoView({ behavior: "smooth" }); }
+  if (["ArrowLeft", "PageUp"].includes(e.key)) { e.preventDefault(); slides[Math.max(0, cur() - 1)].scrollIntoView({ behavior: "smooth" }); }
+  if (e.key === "n" || e.key === "N") $("notesBtn").click();
+  if (cur() === slides.indexOf($("s-viterbi")) && (e.key === " ")) { e.preventDefault(); $("vNext").click(); }
+});
+$("notesBtn").onclick = () => { const on = document.body.classList.toggle("notes-on"); $("notesBtn").setAttribute("aria-pressed", on); };
+$("themeBtn").onclick = () => {
+  const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  r.dataset.theme = dark ? "light" : "dark";
+};
+
+runTagger($("inp").value);
+document.querySelector("#nav a").classList.add("on");
+</script>
+</body>
+</html>
