@@ -12,6 +12,7 @@ OWNERS = {
         "src/viterbi.py", "src/worked_example.py", "outputs/viterbi_worked_example.md",
         "src/tagger.py", "src/demo.py", "data/demo_sentences.txt", "outputs/tagger_demo.md",
         "src/demo_site.py", "src/demo_site_template.html", "tests/check_demo_site.js", "outputs/demo_site.html",
+        "report/*",
     ],
     "hayat": [
         "src/download.py", "src/text_utils.py", "src/preprocess.py", "docs/wic_format.md",
