@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 OWNERS = {
     "blen": [
-        ".gitignore", "README.md", "PROJECT_DESCRIPTION.md", "TEAM_PLAN.md", "requirements.txt", "run_all.py",
+        ".gitignore", "README.md", "PROJECT_DESCRIPTION.md", "requirements.txt", "run_all.py",
         "tools/team_files.py", "src/__init__.py", "src/config.py",
         "src/viterbi.py", "src/worked_example.py", "outputs/viterbi_worked_example.md",
         "src/tagger.py", "src/demo.py", "data/demo_sentences.txt", "outputs/tagger_demo.md",
@@ -35,7 +35,7 @@ OWNERS = {
     ],
 }
 
-IGNORED = ["data/raw/wic.vert.gz", "data/raw/gpac_chunks/*", "*__pycache__*", "*.pyc", ".git/*",
+IGNORED = ["TEAM_PLAN.md", "data/raw/wic.vert.gz", "data/raw/gpac_chunks/*", "*__pycache__*", "*.pyc", ".git/*",
            ".vscode/*", ".idea/*", ".claude/*"]
 
 
