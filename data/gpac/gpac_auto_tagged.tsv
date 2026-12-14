@@ -1,0 +1,9969 @@
+Sentence ID	Word	Predicted tag	UNK symbol
+1	ከህዝብ	NP	
+1	አታጣላኝ	N	<UNK-Sኝ>
+1	ብሎ	VP	
+1	ወደ	PREP	
+1	ተሣፋሪዎቹ	N	<UNK-Sቹ>
+1	ተመለከተ	V	<UNK-Sተ>
+1	።	PUNC	
+2	ውዲ	PRONPC	<UNK-Pው>
+2	አለን	N	<UNK-Pአ-Sን>
+2	ለሶሻሊዝም	NPC	<UNK-Pለ-Sም>
+2	የሰላም	NP	
+2	ትርጉም	N	
+2	፣	PUNC	
+2	የተቃዋሚ	NP	
+2	አለመኖር	V	
+2	ነው	AUX	
+2	።	PUNC	
+3	ኮሪ	NP	<UNK-Sሪ>
+3	ቡከር	N	<UNK-Sር>
+3	ቤት	N	
+3	ቤት	N	
+3	የለህም	NP	<UNK-Pየ-Sም>
+3	ወይ	N	<UNK-Sይ>
+3	ብለው	VP	
+3	ይጠይቁኛል	V	<UNK-Pይ-Sል>
+3	አገር	N	
+3	የሌለው	VREL	
+3	ቤት	N	
+3	ምን	PRON	
+3	ያደርግልኛል	V	<UNK-Pያ-Sል>
+3	?	PUNC	<UNK-PUNCT>
+4	ከነዚህ	PRONP	
+4	ጥያቄዎች	N	
+4	በተጨማሪ	NP	
+4	ሌሎች	ADJ	
+4	ጥያቄዎችንም	N	<UNK-Sም>
+4	አንስቷል	V	<UNK-Pአ-Sል>
+4	፤	PUNC	
+4	ሶቅራጥስ	N	<UNK-Sስ>
+4	።	PUNC	
+5	የምትቀብሩት	NP	<UNK-Pየ-Sት>
+5	ሥጋውን	N	<UNK-Pስ-Sን>
+5	ብቻ	ADV	
+5	ነው	AUX	
+5	በሉ	VP	<UNK-Sሉ>
+5	አላቸው	V	
+5	።	PUNC	
+6	)	PUNC	<UNK-PUNCT>
+6	ለነገሩ	NP	<UNK-Sሩ>
+6	ወላጆችም	N	<UNK-Sም>
+6	ቢሆኑ	VP	
+6	ባለው	VP	
+6	ሁኔታ	N	
+6	የልጆቻቸው	VREL	<UNK-Pየ-Sው>
+6	ደህንነት	N	
+6	ቢያሳስባቸው	N	<UNK-Sው>
+6	አይገርምም	V	<UNK-Pአ-Sም>
+6	።	PUNC	
+7	የአዲስ	NP	<UNK-Pየ-Sስ>
+7	አበባና	NC	<UNK-Pአ-Sና>
+7	የድሬደዋ	NP	
+7	ም/ቤት	N	<UNK-Sት>
+7	እንዲሁም	PRONP	
+7	የአካባቢና	NPC	<UNK-Pየ-Sና>
+7	ማሟያ	N	
+7	ምርጫ	N	
+7	መካሄድ	VN	
+7	የነበረባቸው	VREL	<UNK-Pየ-Sው>
+7	በ2010	NUMP	<UNK-NUM-AFFIX>
+7	ዓ	N	<UNK-Pአ>
+7	ም	N	<UNK-Sም>
+7	የነበረ	VREL	
+7	ሲሆን	VP	
+7	በወቅቱ	NP	
+7	በከተሞቹ	NP	<UNK-Pበ-Sቹ>
+7	ምርጫውን	N	<UNK-Sን>
+7	ለማካሄድ	NP	
+7	የሚያስችል	VREL	
+7	ሁኔታ	N	
+7	የለም	N	
+7	በሚል	VP	
+7	በ2011	NUMP	<UNK-NUM-AFFIX>
+7	እንዲካሄድ	VP	
+7	ተወስኖ	V	<UNK-Pተ>
+7	እንደነበር	VP	
+7	ይታወሳል	V	
+7	።	PUNC	
+8	በዚሁ	PRONP	
+8	መርሃ	N	<UNK-Pመ>
+8	ግብር	N	<UNK-Sር>
+8	ላይ	PREP	
+8	የቢሾፍቱ	VREL	<UNK-Pየ-Sቱ>
+8	ከተማ	N	
+8	ም/ከንቲባ	VP	<UNK-Sባ>
+8	ባደረጉት	VP	
+8	ንግግር	N	
+8	፤	PUNC	
+8	የተተከሉት	NP	<UNK-Pየ-Sት>
+8	ችግኞች	N	
+8	እንክብካቤ	N	
+8	እንደሚያስፈልጋቸው	VP	
+8	ሲገልጹ	V	<UNK-Pሲ>
+8	፤	PUNC	
+8	ችግኝን	N	<UNK-Sን>
+8	ተክሎ	V	<UNK-Sሎ>
+8	መሄድ	VN	
+8	ማለት	VN	
+8	ልጅን	N	<UNK-Sን>
+8	ወልዶ	N	<UNK-Sዶ>
+8	መጣል	VN	<UNK-Pመ-Sል>
+8	ማለት	V	
+8	ነው	AUX	
+8	።	PUNC	
+9	በእኛ	NP	<UNK-Sኛ>
+9	በኩል	PREP	
+9	ግን	CONJ	
+9	ሕዝብ	N	
+9	ከስር	NP	<UNK-Pከ-Sር>
+9	ጀምሮ	V	
+9	እስከ	PREP	
+9	ላይኛው	VP	<UNK-Sው>
+9	አመራር	N	
+9	በሚገባ	VP	
+9	መክሮ	NP	<UNK-Sሮ>
+9	የወሰነው	VREL	
+9	ጉዳይ	N	
+9	ነው	AUX	
+9	።	PUNC	
+10	በወቅቱ	NP	
+10	ግን	CONJ	
+10	የክልልነት	NP	<UNK-Pየ-Sት>
+10	ጥያቄውም	N	<UNK-Sም>
+10	ተይዞ	V	
+10	ነበር	AUX	
+10	።	PUNC	
+11	የዎላይታ	NP	<UNK-Sታ>
+11	የክልልነት	VREL	<UNK-Pየ-Sት>
+11	ጥያቄ	N	
+11	አንዱ	NUMCR	
+11	መነሻ	N	
+11	መገፋት	VN	<UNK-Pመ-Sት>
+11	ነው	V	
+11	።	PUNC	
+12	በአንድ	NUMP	
+12	ሰው	N	
+12	ትዕዛዝ	N	
+12	ወይም	CONJ	
+12	በህዝብ	NP	
+12	ተለዋዋጭ	N	<UNK-Sጭ>
+12	ሆይሆይታ	N	<UNK-Sታ>
+12	ከመገዛት	VP	<UNK-Pከ-Sት>
+12	ነፃ	N	
+12	የሚይወጣ	V	<UNK-Sጣ>
+12	፣	PUNC	
+12	ለህግ	NP	<UNK-Sግ>
+12	ተገዢ	ADJ	
+12	የሆነ	AUX	
+12	፣	PUNC	
+12	የተረጋጋ	VREL	
+12	፣	PUNC	
+12	ሰላማዊና	ADJC	<UNK-Sና>
+12	ዘላቂ	ADJ	
+12	ስርዓት	VP	<UNK-Pስ-Sት>
+12	ነው	AUX	
+12	፤	PUNC	
+12	ትክክለኛው	N	<UNK-Sው>
+12	ስልጡን	N	<UNK-Pስ-Sን>
+12	ስርዓት	V	<UNK-Pስ-Sት>
+12	።	PUNC	
+13	ምክንያቱም	N	<UNK-Sም>
+13	የዞን	NP	
+13	ምክር	N	
+13	ቤት	N	
+13	አባላት	N	
+13	ተሰብስበው	V	
+13	ክልል	N	
+13	እንሁን	N	<UNK-Pእ-Sን>
+13	የሚል	VREL	
+13	ውሳኔ	N	
+13	አሳለፉ	V	<UNK-Sፉ>
+13	።	PUNC	
+14	መጽሐፉ	NP	<UNK-Sፉ>
+14	ስምኦን	N	<UNK-Pስ-Sን>
+14	ተክለ	N	
+14	ሃይማኖት	N	
+14	ለመጽሐፍ	NP	<UNK-Sፍ>
+14	ወዳጅነት	N	
+14	ያበቃውን	V	<UNK-Pያ-Sን>
+14	፣	PUNC	
+14	በማንበብ	NP	<UNK-Sብ>
+14	ያዳበረውንና	VPC	<UNK-Pያ-Sና>
+14	በአጠቃላይ	NP	
+14	ልምድና	NC	
+14	ሕይወቱን	N	<UNK-Sን>
+14	የሚያስቃኝ	VP	<UNK-Sኝ>
+14	ነው	AUX	
+14	ተብሏል	V	<UNK-Pተ-Sል>
+14	።	PUNC	
+15	ለመሆኑ	NP	<UNK-Sኑ>
+15	ይህ	PRON	
+15	ዕንቆቅልሽ	NP	<UNK-Sሽ>
+15	ክስተት	N	
+15	በእግር	NP	<UNK-Pበ-Sር>
+15	ኳሳችን	N	<UNK-Sን>
+15	እንዴት	ADV	
+15	ሊከሰት	VP	
+15	ቻለ	V	<UNK-Sለ>
+15	?	PUNC	<UNK-PUNCT>
+16	በሚለው	NP	
+16	ባልሳሳት	VP	<UNK-Pባ-Sት>
+16	ከሰላሳ	N	<UNK-Sሳ>
+16	ዓመታት	N	
+16	ላላነሰ	VP	<UNK-Sሰ>
+16	ባለሙያዎቻችን	N	<UNK-Sን>
+16	፣	PUNC	
+16	አሰልጣኞቻችን	N	<UNK-Pአ-Sን>
+16	፣	PUNC	
+16	ተጫዋቾቻችን	N	<UNK-Pተ-Sን>
+16	፣	PUNC	
+16	የውጭ	NP	
+16	ሰዎች	N	
+16	ሳይቀሩ	VP	<UNK-Sሩ>
+16	የታያቸውን	NP	<UNK-Pየ-Sን>
+16	፣	PUNC	
+16	የመሰላቸውን	NP	<UNK-Pየ-Sን>
+16	ብለዋል	V	
+16	።	PUNC	
+17	በየወሩ	NP	
+17	የሚዘጋጀው	VREL	
+17	ብራና	NC	<UNK-Sና>
+17	ግጥም	N	<UNK-Sም>
+17	በጃዝ	VP	<UNK-Sዝ>
+17	የግጥም	NP	<UNK-Pየ-Sም>
+17	ምሽት	N	
+17	ከነገ	ADV	
+17	በስቲያ	ADV	
+17	ነሐሴ	N	
+17	6	NUMCR	
+17	ቀን	N	
+17	2011	NUMCR	<UNK-NUM>
+17	ዓ	N	<UNK-Pአ>
+17	ም	N	<UNK-Sም>
+17	ከቀኑ	VP	<UNK-Sኑ>
+17	11	NUMCR	
+17	00	NUMCR	<UNK-NUM>
+17	ሰዓት	N	
+17	ጀምሮ	V	
+17	የት	PRON	
+17	ነው	AUX	
+17	የደረስነው	V	<UNK-Pየ-Sው>
+17	?	PUNC	<UNK-PUNCT>
+18	አሁን	ADV	
+18	የቀረው	VREL	
+18	ተስፋውና	NC	<UNK-Pተ-Sና>
+18	አዲሷ	N	<UNK-Pአ>
+18	ሚስቱ	VP	<UNK-Sቱ>
+18	ናት	V	<UNK-Sት>
+18	።	PUNC	
+19	ትንሽ	NP	<UNK-Sሽ>
+19	ቆይቶ	N	<UNK-Sቶ>
+19	ስልኩን	N	<UNK-Pስ-Sን>
+19	ዘጋው	V	<UNK-Sው>
+19	።	PUNC	
+20	ዜጎች	N	
+20	እንደ	PREP	
+20	ልባቸው	N	<UNK-Sው>
+20	እንዲወጡ	VP	
+20	እንዲገቡ	VP	
+20	ተደረገ	V	
+20	።	PUNC	
+21	ከምክንያታችንና	NPC	<UNK-Pከ-Sና>
+21	ከመፈለጋችን	NP	<UNK-Pከ-Sን>
+21	በፊት	PREP	
+21	ግን	CONJ	
+21	ስለ	PREP	
+21	ነገሩ	VP	<UNK-Sሩ>
+21	መኖር	VN	
+21	ዐውቀናል	V	<UNK-Pአ-Sል>
+21	ማለት	VN	
+21	ነው	V	
+21	።	PUNC	
+22	የመጣኸው	NP	<UNK-Pየ-Sው>
+22	ከደቡባዊው	VP	<UNK-Pከ-Sው>
+22	የከተማ	NP	
+22	ክፍል	N	
+22	ነው	AUX	
+22	ያልኩህ	N	<UNK-Sህ>
+22	ደግሞ	CONJ	
+22	በጫማዎችህ	N	<UNK-Sህ>
+22	የረገጥከው	VREL	<UNK-Pየ-Sው>
+22	የጭቃ	N	<UNK-Sቃ>
+22	አፈር	N	
+22	ያለው	VREL	
+22	እዛ	VP	<UNK-Pእ>
+22	አካባቢ	N	
+22	በመሆኑ	VP	
+22	ነው	AUX	
+22	አለው	V	
+22	።	PUNC	
+23	ኦስካር	N	<UNK-Sር>
+23	ዋይልድ	N	<UNK-Sድ>
+23	ስብሰባ	N	
+23	የሚያስደስታቸው	VREL	<UNK-Pየ-Sው>
+23	ሰዎች	N	
+23	የምንም	NP	<UNK-Pየ-Sም>
+23	ነገር	N	
+23	ሃላፊነት	N	
+23	ሊሰጣቸው	VP	
+23	አይገባም	V	<UNK-Pአ-Sም>
+23	።	PUNC	
+24	ቶማስ	NP	<UNK-Sስ>
+24	ሶዌል	N	<UNK-Sል>
+24	እርካታ	NP	<UNK-Sታ>
+24	ሲርቅህና	NC	<UNK-Sና>
+24	ወደ	PREP	
+24	ወጣትነት	N	<UNK-Sት>
+24	ዘመንህ	N	<UNK-Sህ>
+24	መመለስ	VN	
+24	ስትሻ	NP	<UNK-Sሻ>
+24	፣	PUNC	
+24	ስለ	PREP	
+24	አልጀብራ	VP	<UNK-Sራ>
+24	አስብ	V	<UNK-Sብ>
+24	።	PUNC	
+25	ዴካርት	N	<UNK-Sት>
+25	አእምሮ	N	
+25	ሲል	VP	
+25	አንጎል	V	<UNK-Pአ-Sል>
+25	ማለቱ	VN	<UNK-Sቱ>
+25	አይደለም	V	
+25	፤	PUNC	
+25	አንጎል	N	<UNK-Pአ-Sል>
+25	ራሱ	PRON	
+25	አካል	N	
+25	ነውና	N	<UNK-Sና>
+25	።	PUNC	
+26	አካል	N	
+26	ደግሞ	CONJ	
+26	ሜካኒካዊ	ADJ	<UNK-Sዊ>
+26	ማሽን	N	<UNK-Pማ-Sን>
+26	ነው	AUX	
+26	።	PUNC	
+27	ስቶኮች	N	<UNK-Sች>
+27	የሚገዙትና	NPC	<UNK-Pየ-Sና>
+27	የሚሸጡት	NP	<UNK-Pየ-Sት>
+27	የት	ADV	
+27	ነው	AUX	
+27	?	PUNC	<UNK-PUNCT>
+28	መንግስት	N	
+28	ከዲቪደንድ	N	<UNK-Sድ>
+28	የሚያገኘው	VREL	<UNK-Pየ-Sው>
+28	ታክስ	N	<UNK-Sስ>
+28	ይጨምራል	V	<UNK-Pይ-Sል>
+28	።	PUNC	
+29	ሰዎች	N	
+29	ሲከፉ	VP	<UNK-Sፉ>
+29	ደግሞ	CONJ	
+29	የአጭሮች	NP	<UNK-Pየ-Sች>
+29	ሰልፍ	N	
+29	ዲተርሚኔሽን	N	<UNK-Sን>
+29	ምናምን	N	<UNK-Sን>
+29	የሚል	VREL	
+29	ሌላ	PRON	
+29	ጣጣ	VP	<UNK-Sጣ>
+29	እንዳይመጣብን	V	<UNK-Pእ-Sን>
+29	።	PUNC	
+30	ዘንድሮ	ADV	
+30	አንድ	NUMCR	
+30	ሰዓት	N	
+30	ሙሉ	ADJ	
+30	ጠብቃችሁ	N	<UNK-Pጠ>
+30	ሳይመጣ	VP	<UNK-Sጣ>
+30	ሲቀር	N	<UNK-Sር>
+30	ይህ	PRON	
+30	ሰውዬ	N	<UNK-Pሰ>
+30	ምን	PRON	
+30	ነክቶት	N	<UNK-Sት>
+30	ነው	AUX	
+30	?	PUNC	<UNK-PUNCT>
+31	ሌላው	PRON	
+31	መሠረታዊ	ADJ	
+31	ጉዳይ	N	
+31	ደግሞ	CONJ	
+31	ይሄ	PRON	<UNK-Pይ>
+31	አንድነቱ	N	<UNK-Sቱ>
+31	የተጠበቀ	VP	<UNK-Sቀ>
+31	አገር	N	
+31	፣	PUNC	
+31	እንዴት	PRON	
+31	በተሻለ	VP	
+31	ዴሞክራሲያዊ	ADJ	
+31	ሁኔታ	N	
+31	ይተዳደር	N	<UNK-Sር>
+31	የሚለው	VREL	
+31	ነው	AUX	
+31	።	PUNC	
+32	ባይቶና	NPC	<UNK-Pባ-Sና>
+32	የሚከተለው	VREL	
+32	ርዕዮተ	NP	<UNK-Sተ>
+32	ዓለም	N	
+32	ምንድን	N	<UNK-Sን>
+32	ነው	AUX	
+32	?	PUNC	<UNK-PUNCT>
+33	ኢትዮጵያ	N	
+33	ውስጥ	PREP	
+33	ትክክለኛ	ADJ	
+33	የፌደራል	NP	<UNK-Pየ-Sል>
+33	ስርአት	N	<UNK-Pስ-Sት>
+33	እንዲኖር	VP	
+33	እንፈልጋለን	V	<UNK-Pእ-Sን>
+33	።	PUNC	
+34	እነዚህ	PRONP	
+34	ይሎች	N	<UNK-Sች>
+34	በግብር	N	
+34	ቢለያዩም	VP	<UNK-Pቢ-Sም>
+34	፣	PUNC	
+34	በአላማ	NP	<UNK-Sማ>
+34	ከሕወሓት	NP	
+34	ጋር	PREP	
+34	ኩታገጠም	VP	<UNK-Sም>
+34	ናቸው	AUX	
+34	።	PUNC	
+35	ሁሉ	PRON	
+35	ነገሩ	VP	<UNK-Sሩ>
+35	ይመቻታል	V	<UNK-Pይ-Sል>
+35	።	PUNC	
+36	ገጣሚውም	VC	<UNK-Sም>
+36	ይህንን	PRON	
+36	የተፈጥሮ	NP	
+36	እውነት	V	<UNK-Pእ-Sት>
+36	፤	PUNC	
+36	በጥበብ	NP	
+36	አድምቆት	N	<UNK-Pአ-Sት>
+36	ብቅ	VP	<UNK-Sቅ>
+36	ብሏል	V	
+36	።	PUNC	
+37	አይዞሽ	NP	<UNK-Sሽ>
+37	ሂጂ	N	<UNK-Sጂ>
+37	፤	PUNC	
+37	እኛ	NP	<UNK-Sኛ>
+37	ተደብቀን	N	<UNK-Pተ-Sን>
+37	እናያለን	VP	<UNK-Pእ-Sን>
+37	አሏት	V	<UNK-Pአ-Sት>
+37	።	PUNC	
+38	ራሴ	N	<UNK>
+38	ለራሴ	NP	<UNK-Pለ>
+38	የዘረፍኩት	VREL	<UNK-Pየ-Sት>
+38	ቅኔ	N	<UNK-Sኔ>
+38	ሚስጢሩ	VP	<UNK-Sሩ>
+38	ሲገለጥ	VP	<UNK-Sጥ>
+38	አንድ	NUMCR	
+38	እኔን	N	<UNK-Pእ-Sን>
+38	መሆኔ	V	<UNK-Sኔ>
+38	!	PUNC	
+39	የሚሰማኝም	NP	<UNK-Pየ-Sም>
+39	ይኸው	PRON	
+39	ነው	AUX	
+39	።	PUNC	
+40	ኬቪን	N	<UNK-Sን>
+40	ያንግ	VP	<UNK-Sግ>
+40	ድንቅ	NP	<UNK-Sቅ>
+40	ንግግር	N	
+40	ሥነ	VP	<UNK-Sነ>
+40	ጽሑፍ	VP	<UNK-Sፍ>
+40	ነው	AUX	
+40	።	PUNC	
+41	አንቺ	N	<UNK-Pአ>
+41	ምን	PRON	
+41	ትያለሽ	N	<UNK-Sሽ>
+41	?	PUNC	<UNK-PUNCT>
+42	በዓል	N	
+42	ሲመጣ	VP	<UNK-Sጣ>
+42	ለደንበኞችሽ	N	<UNK-Sሽ>
+42	የትራንስፖርት	NP	
+42	ፓኬጆችን	N	<UNK-Sን>
+42	በነፃ	NP	
+42	ታቀርቢያለሽ	N	<UNK-Sሽ>
+42	።	PUNC	
+43	ይህ	PRON	
+43	እንደተጠበቀ	VP	<UNK-Sቀ>
+43	ሆኖ	V	
+43	፤	PUNC	
+43	ጥናቱ	N	
+43	ለምን	NP	<UNK-Pለ-Sን>
+43	አቧራ	N	<UNK-Sራ>
+43	አስነሳ	V	<UNK-Sሳ>
+43	?	PUNC	<UNK-PUNCT>
+44	ይሄን	N	<UNK-Sን>
+44	እውቀቱንና	VPC	<UNK-Pእ-Sና>
+44	ሀብቱን	N	
+44	ሳይሰስት	N	<UNK-Sት>
+44	ተስፋ	N	
+44	ለጣለበት	NP	<UNK-Pለ-Sት>
+44	መንግስት	N	
+44	ድጋፍ	N	
+44	ማድረግ	VN	
+44	ይፈልጋል	V	<UNK-Pይ-Sል>
+44	።	PUNC	
+45	የአካባቢ	NP	
+45	ደህንነትን	N	<UNK-Sን>
+45	ከመጠበቅ	NP	<UNK-Sቅ>
+45	አንጻር	N	
+45	ብዙ	ADJ	
+45	አስተዋጽኦ	N	<UNK-Pአ>
+45	ማድረግ	VN	
+45	እንችላለን	V	<UNK-Pእ-Sን>
+45	።	PUNC	
+46	ባድመ	PRONP	<UNK-Sመ>
+46	ላይ	PREP	
+46	ዘምተው	VP	<UNK-Sው>
+46	ለአገራቸው	NP	
+46	ሞተዋል	V	<UNK-Sል>
+46	።	PUNC	
+47	ዋናው	ADJ	
+47	ይሄን	N	<UNK-Sን>
+47	ማቀራረብ	VP	<UNK-Sብ>
+47	ነው	AUX	
+47	።	PUNC	
+48	ሁሉም	PRON	
+48	ማጠንጠኛው	N	<UNK-Sው>
+48	ኢትዮጵያ	N	
+48	ነች	V	<UNK-Sች>
+48	።	PUNC	
+49	በአጭር	ADJP	
+49	ጊዜ	N	
+49	ውስጥ	PREP	
+49	ከምንሰራቸው	VP	<UNK-Pከ-Sው>
+49	አንዱ	NUMCR	
+49	፣	PUNC	
+49	የኢትዮጵያዊነት	NP	<UNK-Pየ-Sት>
+49	ት/ቤትን	N	<UNK-Pት-Sን>
+49	ማቋቋም	VN	
+49	ነው	V	
+49	።	PUNC	
+50	የኢትዮጵያን	NP	
+50	መንፈስ	N	
+50	የምንጋራበት	NP	<UNK-Pየ-Sት>
+50	፣	PUNC	
+50	ትውልድ	N	
+50	በኢትዮጵያዊነት	VP	<UNK-Pበ-Sት>
+50	የሚታነጽበት	VREL	<UNK-Pየ-Sት>
+50	ት/ቤት	N	<UNK-Sት>
+50	ነው	AUX	
+50	።	PUNC	
+51	እንደ	PREP	
+51	ድሮ	NP	<UNK-Sሮ>
+51	መንግስትን	N	
+51	በማውገዝ	V	<UNK-Sዝ>
+51	፣	PUNC	
+51	አጭር	ADJ	
+51	የዳኝነት	NP	
+51	ፍርድ	N	
+51	መስጠት	VN	
+51	አልቻለም	V	<UNK-Pአ-Sም>
+51	።	PUNC	
+52	ኸረ	NP	<UNK-Sረ>
+52	እነሱንስ	VP	<UNK-Pእ-Sስ>
+52	ይድፋቸው	V	<UNK-Sው>
+52	!	PUNC	
+53	አንድዬ	N	<UNK-Pአ>
+53	፤	PUNC	
+53	በጣም	ADJ	
+53	አጣዳፊ	N	<UNK-Pአ>
+53	ችግር	N	
+53	ገጥሞን	N	<UNK-Sን>
+53	ነው	AUX	
+53	ለነገሩ	VP	<UNK-Sሩ>
+53	ሁሉንም	ADJ	
+53	መስመሮች	N	
+53	ካለፋችሁ	VP	<UNK-Pካ>
+53	በኋላ	NP	
+53	አጣዳፊ	N	<UNK-Pአ>
+53	ችግር	N	
+53	ብሎ	VP	
+53	ነገር	N	
+53	ለእናንተ	VP	<UNK-Sተ>
+53	አይሠራም	V	<UNK-Pአ-Sም>
+53	።	PUNC	
+54	ሚስ	N	
+54	፤	PUNC	
+54	ዲሞክራሲ	N	
+54	ማለት	VN	
+54	ምን	PRON	
+54	ማለት	V	
+54	ነው	AUX	
+54	?	PUNC	<UNK-PUNCT>
+55	ሒትለር	N	<UNK-Sር>
+55	የጀርመንን	NP	<UNK-Pየ-Sን>
+55	ተማሪዎች	N	
+55	ቁጭት	N	<UNK-Sት>
+55	ውስጥ	PREP	
+55	ያስገባው	VREL	<UNK-Pያ-Sው>
+55	በዚህ	ADJ	
+55	መንገድ	N	
+55	ነበር	AUX	
+55	።	PUNC	
+56	ግን	CONJ	
+56	ሌሎች	PRON	
+56	መምህራን	N	
+56	ቢገጥሙትስ	V	<UNK-Sስ>
+56	?	PUNC	<UNK-PUNCT>
+57	በግብረስጋ	NP	<UNK-Sጋ>
+57	ግንኙነት	N	
+57	ጊዜ	N	
+57	የሚከሰት	VREL	
+57	መድማት	N	<UNK-Pመ-Sት>
+57	በተለይም	ADV	
+57	የሚባለው	VREL	
+57	የማህጸን	NP	<UNK-Pየ-Sን>
+57	በር	N	
+57	ወይንም	NC	<UNK-Sም>
+57	የማህጸን	NP	<UNK-Pየ-Sን>
+57	ካንሰር	N	<UNK-Sር>
+57	መኖሩን	VN	
+57	አመላካች	N	
+57	ሊሆን	VP	
+57	ይችላል	V	
+57	።	PUNC	
+58	የሮቤል	NP	<UNK-Pየ-Sል>
+58	እናት	VP	<UNK-Pእ-Sት>
+58	ግን	CONJ	
+58	በዚህ	PRONP	
+58	ዓመት	N	
+58	ዶክተር	ADJ	
+58	ዐቢይ	N	<UNK-Sይ>
+58	ደብተር	N	
+58	ይገዛላችኋል	V	<UNK-Pይ-Sል>
+58	ብለዋል	V	
+58	።	PUNC	
+59	የኔ	NP	<UNK-Sኔ>
+59	መድናኔዓለም	NC	<UNK-Pመ-Sም>
+59	ምን	PRON	
+59	ይሳንሃል	V	<UNK-Pይ-Sል>
+59	እውነት	VP	<UNK-Pእ-Sት>
+59	አለች	N	<UNK-Pአ-Sች>
+59	ሠላም	V	
+59	።	PUNC	
+60	ወዳጄ	PRONP	<UNK-Pወ>
+60	የትናንት	NP	<UNK-Pየ-Sት>
+60	አማጪዎች	N	<UNK-Pአ-Sች>
+60	የዛሬ	NP	
+60	መጪዎች	N	<UNK-Pመ-Sች>
+60	፣	PUNC	
+60	የዛሬ	NP	
+60	መጪዎች	N	<UNK-Pመ-Sች>
+60	፣	PUNC	
+60	የነገ	NP	
+60	አማጪዎች	N	<UNK-Pአ-Sች>
+60	ናቸው	V	
+60	።	PUNC	
+61	እና	CONJ	
+61	እንደገና	NUMP	
+61	ሀላፊነት	N	
+61	ተሰማኝ	V	<UNK-Sኝ>
+61	።	PUNC	
+62	ምግብ	N	
+62	አዘጋጁልኝ	VP	<UNK-Sኝ>
+62	ብዬ	N	<UNK-Pብ>
+62	አላስቸግርም	V	<UNK-Pአ-Sም>
+62	።	PUNC	
+63	ስትል	NP	<UNK-Sል>
+63	ወጓን	N	<UNK-Pወ-Sን>
+63	ቀጠለች	N	<UNK-Sች>
+63	ክተቱ	N	<UNK-Sቱ>
+63	ብለው	VP	
+63	ከሰንዓፈ	V	<UNK-Sፈ>
+63	ነበር	AUX	
+63	የወሰዱት	VREL	
+63	።	PUNC	
+64	ያለ	NP	
+64	ጥርጥር	N	<UNK-Sር>
+64	ግን	CONJ	
+64	እንወጣዋለን	N	<UNK-Pእ-Sን>
+64	።	PUNC	
+65	ኢትዮጵያን	N	
+65	በኢኮኖሚ	NP	
+65	ከ5	NUMP	
+65	የአፍሪካ	NP	
+65	ሃያል	N	<UNK-Sል>
+65	አገራት	N	<UNK-Pአ-Sት>
+65	አንዷ	NUMCR	
+65	ለማድረግ	NP	
+65	መንግስት	N	
+65	የኢኮኖሚ	NP	
+65	ሪፎርም	N	<UNK-Sም>
+65	በማካሄድ	VP	
+65	እየሠራ	V	
+65	መሆኑን	VN	
+65	የገለጹት	VREL	
+65	ጠ/ሚኒስትር	N	<UNK-Sር>
+65	ዶ/ር	ADJ	
+65	ዐቢይ	N	<UNK-Sይ>
+65	አህመድ	N	
+65	፤	PUNC	
+65	የምሥራቅ	NP	
+65	አፍሪካ	N	
+65	ሀገራት	N	<UNK-Sት>
+65	በወጣቶች	NP	
+65	ስራ	N	
+65	ፈጠራ	N	
+65	ላይ	PREP	
+65	እንዲያተኩሩ	VP	<UNK-Pእ-Sሩ>
+65	መክረዋል	V	
+65	።	PUNC	
+66	ከዚህ	PRONP	
+66	አስተምህሮ	NP	<UNK-Sሮ>
+66	አኳያ	N	
+66	፣	PUNC	
+66	ለአብነት	NP	
+66	ያህል	V	
+66	፥	PUNC	<UNK-PUNCT>
+66	በባርነት	NP	<UNK-Pበ-Sት>
+66	፣	PUNC	
+66	በፀረ	NP	
+66	ሴማዊነት	N	<UNK-Sት>
+66	፣	PUNC	
+66	በተባዕታዊ	ADJP	<UNK-Sዊ>
+66	ትምክህት	N	<UNK-Sት>
+66	እና	CONJ	
+66	በመሳሰሉት	NP	
+66	እኵያን	N	<UNK-Pእ-Sን>
+66	ላይ	PREP	
+66	አቋም	N	
+66	ለመውሰድም	NPC	<UNK-Pለ-Sም>
+66	ኾነ	NP	<UNK-Sነ>
+66	ትች	N	<UNK-Sች>
+66	ለመሰንዘር	VP	<UNK-Pለ-Sር>
+66	አንችልም	V	<UNK-Pአ-Sም>
+66	።	PUNC	
+67	አልፎ	VP	
+67	አልፎም	N	<UNK-Pአ-Sም>
+67	ቢኾን	N	<UNK-Sን>
+67	፣	PUNC	
+67	አእምሮው	N	<UNK-Pአ-Sው>
+67	ጤናማነትን	N	<UNK-Sን>
+67	ያሳያልና	VPC	<UNK-Pያ-Sና>
+67	።	PUNC	
+68	በሴቶች	NP	
+68	የተከበበ	NP	<UNK-Pየ>
+68	ጽጌረዳ	N	<UNK-Sዳ>
+68	መሆኑ	VN	
+68	ነው	V	
+68	።	PUNC	
+69	ቢሆንም	VP	
+69	ግንኙነቱን	N	<UNK-Sን>
+69	የሚያደፈርስበት	VREL	<UNK-Pየ-Sት>
+69	ነገር	N	
+69	አለ	V	
+69	።	PUNC	
+70	ኦሪጂናል	NP	<UNK-Sል>
+70	ዕውቀት	N	
+70	የፈሰሰበት	NP	<UNK-Pየ-Sት>
+70	፣	PUNC	
+70	በብዙ	ADJP	
+70	ድካም	N	
+70	የተሰራ	NP	<UNK-Pየ-Sራ>
+70	ቅርስ	N	
+70	አይገኝም	V	<UNK-Pአ-Sም>
+70	!	PUNC	
+71	ከዚያ	PRONP	
+71	በኋላም	NPC	
+71	ቡቃያ	NP	<UNK-Sያ>
+71	እንደዘሩት	VP	<UNK-Pእ-Sት>
+71	ነውና	NC	<UNK-Sና>
+71	ተከትለውት	N	<UNK-Pተ-Sት>
+71	ብዙዎች	N	<UNK-Sች>
+71	ወደ	PREP	
+71	ጥፋት	N	<UNK-Sት>
+71	ጐዳና	NC	<UNK-Sና>
+71	ሲመሩ	N	<UNK-Sሩ>
+71	ይገኛሉ	V	
+71	።	PUNC	
+72	ኢኮኖሚስቶች	N	<UNK-Sች>
+72	አንድ	NUMCR	
+72	ሰው	N	
+72	ከደመወዙ	VP	<UNK-Sዙ>
+72	ላይ	PREP	
+72	ለቤት	NP	
+72	ኪራይ	N	
+72	እስከ	PREP	
+72	35%	NUMCR	<UNK-NUM>
+72	መመደብ	VN	
+72	እንደሚኖርበት	VP	
+72	ይናገራሉ	V	<UNK-Pይ-Sሉ>
+72	።	PUNC	
+73	እነዚህን	PRONP	
+73	የአገሪቱን	NP	
+73	ህልውና	N	
+73	በእጅግ	NP	<UNK-Sግ>
+73	እየተፈታተኑ	N	<UNK-Sኑ>
+73	ያሉ	VREL	
+73	ችግሮችን	N	
+73	ኢሕአዴግ	N	<UNK-Sግ>
+73	ብቻውን	ADV	
+73	የመፍታት	NP	<UNK-Pየ-Sት>
+73	አቅም	N	
+73	እንደሌለው	VP	
+73	የገለፀው	VREL	
+73	ንቅናቄው	N	
+73	፤	PUNC	
+73	የአገሪቱን	NP	
+73	ተደራራቢ	N	<UNK-Sቢ>
+73	ችግሮች	N	
+73	ስትራቴጂያዊ	ADJ	<UNK-Sዊ>
+73	በሆነ	VP	
+73	መልኩ	N	
+73	በየደረጃው	NP	
+73	ለመፍታት	NP	
+73	የሚቻልበትን	VREL	
+73	መንገድ	N	
+73	በጋራ	ADV	
+73	ለመቀየስ	NP	
+73	መንግስት	N	
+73	አስቸኳይ	ADJ	
+73	ሁሉን	N	<UNK-Sን>
+73	አቀፍ	N	
+73	አገራዊ	ADJ	
+73	የውይይት	NP	
+73	መድረክ	N	
+73	እንዲያመቻች	VP	
+73	ጠይቋል	V	
+73	።	PUNC	
+74	ከምርጫው	NP	<UNK-Pከ-Sው>
+74	በኋላ	PREP	
+74	ለሚፈጠሩ	VP	<UNK-Sሩ>
+74	ክርክሮች	N	
+74	አስፈላጊው	ADJ	
+74	የሕግ	NP	
+74	ማዕቀፍ	N	
+74	ተዘጋጅቷል	V	
+74	፤	PUNC	
+74	በየምርጫ	NP	<UNK-Pበ>
+74	ጣቢያዎችም	NC	<UNK-Sም>
+74	ከዚህ	PRON	
+74	ቀደም	ADV	
+74	በተለየ	VP	
+74	መልኩ	N	
+74	የቅሬታ	NP	<UNK-Sታ>
+74	ፈቺ	N	<UNK-Pፈ>
+74	ኮሚቴ	N	
+74	ይቋቋማል	V	<UNK-Pይ-Sል>
+74	ብለዋል	V	
+74	፤	PUNC	
+74	ወ/ት	N	<UNK-Sት>
+74	ብርቱካን	N	<UNK-Sን>
+74	።	PUNC	
+75	የተምች	NP	
+75	ሰራዊት	N	
+75	ባደረሰው	VP	<UNK-Pባ-Sው>
+75	ጉዳት	N	
+75	አዝመራ	N	<UNK-Sራ>
+75	ጠፋ	V	<UNK-Sፋ>
+75	።	PUNC	
+76	የመጀመሪያው	NP	
+76	ክፍል	N	
+76	ችግራችንን	N	<UNK-Sን>
+76	የሚያመለክተው	VREL	<UNK-Pየ-Sው>
+76	የበሰበሰው	NP	<UNK-Pየ-Sው>
+76	ስልጣኔ	N	
+76	ነው	AUX	
+76	ይለዋል	V	<UNK-Pይ-Sል>
+76	።	PUNC	
+77	የሞቱትን	NP	<UNK-Pየ-Sን>
+77	በጸሎት	VP	<UNK-Pበ-Sት>
+77	እናስታውሳቸው	V	<UNK-Pእ-Sው>
+77	።	PUNC	
+78	መንስኤውም	N	<UNK-Pመ-Sም>
+78	፣	PUNC	
+78	መረን	N	<UNK-Pመ-Sን>
+78	የወጣ	VREL	
+78	የገንዘብ	NP	
+78	ህትመት	N	
+78	ነው	AUX	
+78	።	PUNC	
+79	ወይስ	N	<UNK-Sስ>
+79	፣	PUNC	
+79	በትራንስፖርት	NP	
+79	ወጪውና	NC	<UNK-Sና>
+79	አመቺነት	N	
+79	?	PUNC	<UNK-PUNCT>
+80	በተለይ	ADV	
+80	ይሄ	PRON	<UNK-Pይ>
+80	ውርስ	N	<UNK-Sስ>
+80	የሚሉት	VREL	
+80	ነገር	N	
+80	የየቤተሰቡን	NP	<UNK-Pየ-Sን>
+80	አባላት	N	
+80	በየችሎቱ	NP	<UNK-Pበ-Sቱ>
+80	እያጓተተ	VP	<UNK-Sተ>
+80	ነው	AUX	
+80	ይባላል	V	<UNK-Pይ-Sል>
+80	።	PUNC	
+81	በፍልስፍና	NPC	<UNK-Pበ-Sና>
+81	አዲስ	ADJ	
+81	የሚባል	NP	<UNK-Pየ-Sል>
+81	ነገር	N	
+81	አለ	V	
+81	?	PUNC	<UNK-PUNCT>
+82	አንድ	NUMCR	
+82	ቱሪስት	N	<UNK-Sት>
+82	ሲጓዝ	NP	<UNK-Sዝ>
+82	ሁኔታውን	N	
+82	ያይና	VPC	<UNK-Pያ-Sና>
+82	ሰውየውን	N	<UNK-Sን>
+82	ይጠይቀዋል	V	<UNK-Pይ-Sል>
+82	።	PUNC	
+83	ምናልባትም	N	<UNK-Sም>
+83	የአንዳንዱ	VP	<UNK-Sዱ>
+83	ቤተሰብ	N	
+83	በዕዳ	NP	<UNK-Sዳ>
+83	ምክንያት	N	
+83	ይፈርሳል	V	<UNK-Pይ-Sል>
+83	።	PUNC	
+84	ለሁሉም	PRONP	
+84	ጥሪ	N	
+84	እያደረግን	VP	<UNK-Pእ-Sን>
+84	ነው	AUX	
+84	።	PUNC	
+85	ይሁንና	CONJ	
+85	የትግራይ	NP	
+85	ክልልና	NC	
+85	ሕዝብ	N	
+85	ከሌሎቹ	NP	<UNK-Pከ-Sቹ>
+85	ክልሎች	N	
+85	አንፃር	N	
+85	መገለል	VN	<UNK-Pመ-Sል>
+85	ይታይበታል	V	<UNK-Pይ-Sል>
+85	።	PUNC	
+86	እኛ	NP	<UNK-Sኛ>
+86	ብዙዎቻችን	N	<UNK-Sን>
+86	ግን	CONJ	
+86	በልቶ	NP	<UNK-Sቶ>
+86	ማደር	N	<UNK-Sር>
+86	ላይ	PREP	
+86	ቆመናል	V	<UNK-Sል>
+86	።	PUNC	
+87	ፒተር	N	
+87	ክሬቶስ	N	<UNK-Sስ>
+87	ወላጅነት	N	<UNK-Sት>
+87	የሕይወት	NP	
+87	ዘመን	N	
+87	ሥራ	N	
+87	ነው	AUX	
+87	፤	PUNC	
+87	ልጅ	N	
+87	አድጓል	V	
+87	ተብሎ	V	
+87	አይቆምም	V	<UNK-Pአ-Sም>
+87	።	PUNC	
+88	ሮይ	NP	<UNK-Sይ>
+88	አየርስ	N	<UNK-Sስ>
+88	ሙዚቃ	N	
+88	የአዕምሮ	NP	
+88	መድሃኒት	N	
+88	ነው	AUX	
+88	።	PUNC	
+89	ካለ	VP	
+89	ፈጣሪ	NP	<UNK-Sሪ>
+89	አሟጠሽ	N	<UNK-Sሽ>
+89	ጋግሪ	V	<UNK-Sሪ>
+89	።	PUNC	
+90	የመልክዓ	NP	<UNK-Pየ>
+90	ምድር	N	
+90	ሳይንስ	N	
+90	ምድር	N	
+90	መልክ	N	
+90	አላት	V	<UNK-Pአ-Sት>
+90	?	PUNC	<UNK-PUNCT>
+91	መሬት	N	
+91	ትዞራለች	N	<UNK-Sች>
+91	ብሎ	VP	
+91	አስተማረ	V	<UNK-Sረ>
+91	?	PUNC	<UNK-PUNCT>
+92	ኮንሰርት	N	
+92	ካልሰራን	N	<UNK-Sን>
+92	ወይም	CONJ	
+92	በሌላ	PRONP	
+92	መንገድ	N	
+92	ገቢ	N	
+92	ካላገኘን	N	<UNK-Sን>
+92	፣	PUNC	
+92	ሲዲውን	N	<UNK-Sን>
+92	ሸጬ	N	<UNK-Pሸ>
+92	ያወጣሁትን	VREL	<UNK-Pያ-Sን>
+92	እተካለሁ	VP	<UNK-Pእ>
+92	ተብሎ	V	
+92	አይታሰብም	V	<UNK-Pአ-Sም>
+92	።	PUNC	
+93	አርቲስቱ	NP	<UNK-Sቱ>
+93	ወይ	N	<UNK-Sይ>
+93	መጠየቅ	VP	<UNK-Sቅ>
+93	አለበት	V	
+93	አለበለዚያ	NP	<UNK-Sያ>
+93	ከጥቅሙ	N	<UNK-Sሙ>
+93	መካፈል	VN	<UNK-Pመ-Sል>
+93	አለበት	V	
+93	።	PUNC	
+94	ጎንደር	N	
+94	የተወለደ	VP	<UNK-Sደ>
+94	ሰው	N	
+94	ጅጅጋ	N	
+94	ሄዶ	NP	<UNK-Sዶ>
+94	ተዋዶ	N	<UNK-Sዶ>
+94	ሰርቶ	V	<UNK-Sቶ>
+94	መኖር	VN	
+94	፣	PUNC	
+94	አብሮ	N	
+94	መዝናናት	VN	<UNK-Pመ-Sት>
+94	መቻል	VN	<UNK-Pመ-Sል>
+94	አለበት	V	
+94	እንጂ	CONJ	
+94	፤	PUNC	
+94	አይ	NP	<UNK-Sይ>
+94	ይሄ	N	<UNK-Pይ>
+94	የእኔ	NP	<UNK-Sኔ>
+94	ክልል	N	
+94	ብቻ	ADV	
+94	ነው	AUX	
+94	ተገቢ	ADJ	
+94	አይደለም	AUX	
+94	።	PUNC	
+95	ትልቁ	ADJ	
+95	ነገር	N	
+95	ይሄ	PRON	<UNK-Pይ>
+95	ነው	AUX	
+95	።	PUNC	
+96	ለምሳሌ	NP	<UNK-Sሌ>
+96	በውጪ	NP	
+96	አገር	N	
+96	ሁሉም	PRON	
+96	ለአገሩ	VP	<UNK-Sሩ>
+96	ዘብ	NP	<UNK-Sብ>
+96	ነው	AUX	
+96	።	PUNC	
+97	1	NUMCR	
+97	ዶላር	N	
+97	የተሰኘው	VREL	<UNK-Pየ-Sው>
+97	ስታንድአፕ	NP	<UNK-Pስ>
+97	ኮሜዲውን	N	<UNK-Sን>
+97	የዛሬ	NP	
+97	ሳምንት	N	
+97	በአዶት	NP	<UNK-Pበ-Sት>
+97	ሲኒማ	N	<UNK-Sማ>
+97	በሁለት	NUMP	
+97	ክፍል	N	
+97	ያቀረበ	VREL	
+97	ሲሆን	VP	
+97	በተለይ	ADV	
+97	በ11	NUMP	
+97	00	NUMCR	<UNK-NUM>
+97	በተካሄደው	VP	
+97	ሾው	N	<UNK-Sው>
+97	ላይ	PREP	
+97	አዳራሽ	N	
+97	ሞልቶ	VP	<UNK-Sቶ>
+97	በርካታ	ADJ	
+97	ሰው	N	
+97	በመመለሱና	NPC	<UNK-Pበ-Sና>
+97	በህዝብ	NP	
+97	ጥያቄ	N	
+97	በድጋሚ	ADV	
+97	በዓለም	NP	
+97	ሲኒማ	N	<UNK-Sማ>
+97	ለማቅረብ	NP	
+97	መወሰኑን	VN	
+97	ኮሜዲያን	N	<UNK-Sን>
+97	እሸቱ	N	
+97	ገልጿል	V	
+97	።	PUNC	
+98	በበርሊን	NP	
+98	ማራቶን	N	
+98	ታሪክ	N	
+98	ማሸነፍ	VP	<UNK-Sፍ>
+98	የቻሉት	VREL	
+98	ኢትዮጵያውያን	N	
+98	ለ4	NUMP	
+98	ጊዜያት	N	
+98	ይሌ	NP	<UNK-Sሌ>
+98	ገብረስላሴ	N	
+98	(	PUNC	<UNK-PUNCT>
+98	በ2006	NUMP	<UNK-NUM-AFFIX>
+98	፤	PUNC	
+98	2007	NUMCR	<UNK-NUM>
+98	፤	PUNC	
+98	2008	NUMCR	<UNK-NUM>
+98	፤	PUNC	
+98	2009	NUMCR	<UNK-NUM>
+98	እኤአ	N	
+98	)	PUNC	<UNK-PUNCT>
+98	እንዲሁም	PRONP	
+98	ቀነኒሳ	NP	<UNK-Sሳ>
+98	በቀለ	N	
+98	አንድ	NUMCR	
+98	ጊዜ	N	
+98	(	PUNC	<UNK-PUNCT>
+98	በ2017	NUMP	<UNK-NUM-AFFIX>
+98	እኤአ	N	
+98	)	PUNC	<UNK-PUNCT>
+98	ናቸው	AUX	
+98	።	PUNC	
+99	ይህ	PRON	
+99	የስነ	NP	<UNK-Sነ>
+99	ምግብ	N	
+99	ባለሙያ	N	
+99	ከኬንያዊው	VP	<UNK-Pከ-Sው>
+99	ኤሊውድ	NP	<UNK-Sድ>
+99	ኪፕቾጌ	N	<UNK>
+99	እና	CONJ	
+99	ከሌሎች	NP	
+99	የኤንኤን	VREL	<UNK-Pየ-Sን>
+99	የሯጮች	NP	<UNK-Pየ-Sች>
+99	ቡድን	N	
+99	አባላት	N	
+99	ጋር	PREP	
+99	የሚሰራ	NP	<UNK-Pየ-Sራ>
+99	ሲሆን	VP	
+99	ለቀነኒሳ	N	<UNK-Sሳ>
+99	ልዩ	ADJ	
+99	የአመጋገብ	N	<UNK-Sብ>
+99	ፕሮግራም	N	
+99	በማውጣት	NP	
+99	እና	CONJ	
+99	በኒጅሜገን	NP	<UNK-Pበ-Sን>
+99	በነበረው	VP	
+99	ቆይታ	N	
+99	በየቀኑ	ADV	
+99	የሚመገባቸውን	NP	<UNK-Pየ-Sን>
+99	ምግቦች	N	
+99	ፖውሊን	N	<UNK-Sን>
+99	ካላይሰን	N	<UNK-Sን>
+99	የተባለ	VREL	
+99	ባለሙያ	N	
+99	እንዲያዘጋጅለት	VP	<UNK-Pእ-Sት>
+99	አድርጓል	V	
+99	።	PUNC	
+100	ኢዜማ	NP	<UNK-Sማ>
+100	በመላ	ADJP	
+100	ሀገሪቱ	N	
+100	በሚገኙ	VP	
+100	የተመረጡ	VREL	
+100	ከተሞች	N	
+100	ተመሳሳይ	ADJ	
+100	ህዝባዊ	ADJ	
+100	ስብሰባዎችን	N	
+100	በተከታታይ	ADV	
+100	እንደሚያደርግም	VP	<UNK-Pእ-Sም>
+100	ተገልጿል	V	
+100	።	PUNC	
+101	ወለጋ	N	
+101	፣	PUNC	
+101	ባሌና	NC	<UNK-Pባ-Sና>
+101	ጉጂ	NP	<UNK-Sጂ>
+101	ዞን	N	
+101	በኮማንድ	N	<UNK-Sድ>
+101	ፖስት	N	<UNK-Sት>
+101	ስር	PREP	
+101	መሆናቸውንና	VPC	
+101	በኦሮሞ	NP	
+101	ነፃነት	N	
+101	ግንባር	N	
+101	ስም	N	
+101	አሁንም	ADV	
+101	ከ10	NUMP	
+101	ሺህ	N	<UNK-Sህ>
+101	በላይ	PREP	
+101	ዜጎች	N	
+101	መታሰራቸውን	VN	<UNK-Pመ-Sን>
+101	የጠቆሙት	VREL	
+101	የኦሮሞ	NP	
+101	የፖለቲካ	NP	
+101	ድርጅቶች	N	
+101	፤	PUNC	
+101	በእስር	NP	
+101	ላይ	PREP	
+101	የሚገኙ	VREL	
+101	ዜጎች	N	
+101	ያለ	PREP	
+101	ቅድመ	ADJ	
+101	ሁኔታ	N	
+101	እንዲፈቱ	N	<UNK-Sቱ>
+101	መንግስትን	N	
+101	ጠይቀዋል	V	
+101	።	PUNC	
+102	የታሪክ	NP	
+102	፣	PUNC	
+102	የቋንቋ	NP	
+102	ባለ	PREP	
+102	ሙያና	NC	
+102	ምሁር	N	
+102	ነው	AUX	
+102	።	PUNC	
+103	ፈውሳችን	N	<UNK-Sን>
+103	ያለው	VREL	
+103	በመደመር	NP	<UNK-Pበ-Sር>
+103	ፍልስፍና	NC	<UNK-Sና>
+103	ውስጥ	PREP	
+103	ነው	AUX	
+103	።	PUNC	
+104	እነዚህ	PRONP	
+104	በእጅጉ	NP	
+104	ጠቃሚ	ADJ	
+104	ናቸው	AUX	
+104	።	PUNC	
+105	ግብርናውን	N	<UNK-Sን>
+105	ለማሻሻል	NP	
+105	በቅድሚያ	NP	
+105	ገበሬውን	N	<UNK-Sን>
+105	ማማከር	N	<UNK-Sር>
+105	ውጤታማ	N	
+105	ያደርጋል	V	
+105	።	PUNC	
+106	በኔ	NP	<UNK-Sኔ>
+106	አረዳድ	N	<UNK-Sድ>
+106	፣	PUNC	
+106	አሁንም	NC	
+106	ለመለወጥ	NP	
+106	ወይም	CONJ	
+106	ላለመለወጥ	NP	<UNK-Sጥ>
+106	የምንወስንበት	VREL	<UNK-Pየ-Sት>
+106	ጊዜ	N	
+106	ላይ	PREP	
+106	ነን	N	<UNK-Sን>
+106	።	PUNC	
+107	ከዚያ	PRONP	
+107	በኋላ	NP	
+107	ፑሽኪን	N	<UNK-Sን>
+107	አዳራሽ	N	
+107	መጣሁና	NC	<UNK-Pመ-Sና>
+107	የ1	NUMP	
+107	ሰዓት	N	
+107	ስታንድ	N	<UNK-Sድ>
+107	አፕ	N	<UNK-Pአ>
+107	ኮሜዲ	N	<UNK-Pኮ>
+107	ሰርቻለሁና	NC	<UNK-Sና>
+107	ገምግሙልኝ	NP	<UNK-Sኝ>
+107	ብዬ	N	<UNK-Pብ>
+107	መድረክ	N	
+107	አዘጋጀሁ	V	<UNK-Pአ>
+107	።	PUNC	
+108	ትኬት	N	<UNK-Sት>
+108	እንዳያልቅብን	N	<UNK-Pእ-Sን>
+108	በሚል	VP	
+108	በስልክ	NP	<UNK-Sክ>
+108	የነበረውን	VREL	
+108	ጉትጉታ	NP	<UNK-Sታ>
+108	ልነግርሽ	N	<UNK-Sሽ>
+108	አልችልም	V	<UNK-Pአ-Sም>
+108	።	PUNC	
+109	ይሄን	N	<UNK-Sን>
+109	ይሄን	N	<UNK-Sን>
+109	ስታስቢው	VP	<UNK-Pስ-Sው>
+109	ክፍያው	N	
+109	200	NUMCR	
+109	ሺህና	NC	<UNK-Sና>
+109	ከዚያ	PRONP	
+109	በላይ	PREP	
+109	ነው	AUX	
+109	።	PUNC	
+110	በ2022	NUMP	<UNK-NUM-AFFIX>
+110	እኤአ	N	
+110	እስከምታስተናግደው	VP	<UNK-Pእ-Sው>
+110	22ኛው	NUMCR	<UNK-NUM>
+110	የዓለም	NP	
+110	ዋንጫ	N	
+110	ድረስ	PREP	
+110	በስፖርት	NP	
+110	መሰረተልማቶች	N	<UNK-Pመ-Sች>
+110	ግንባታ	N	
+110	እና	CONJ	
+110	ሌሎች	PRON	
+110	ተያያዥ	N	<UNK-Pተ>
+110	ኢንቨስትመንቶች	N	<UNK-Sች>
+110	እስከ	PREP	
+110	25	NUMCR	
+110	ቢሊዮን	N	<UNK-Sን>
+110	ዶላር	N	
+110	ወጭ	N	
+110	ያደረገችው	VREL	<UNK-Pያ-Sው>
+110	ኳታር	N	<UNK-Sር>
+110	ይህን	PRON	
+110	ጉዟዋን	N	<UNK-Sን>
+110	የምትጀምረው	VREL	<UNK-Pየ-Sው>
+110	በዓለም	NP	
+110	አትሌቲክስ	N	
+110	ሻምፒዮናው	V	<UNK-Sው>
+110	ነው	AUX	
+110	።	PUNC	
+111	ጌታህ	PRONP	<UNK-Sህ>
+111	አንተን	N	<UNK-Pአ-Sን>
+111	የሚፈልግህ	N	<UNK-Sህ>
+111	ከቆዳህ	N	<UNK-Sህ>
+111	ሱፍ	VP	<UNK-Sፍ>
+111	ለመሥራት	NP	
+111	ነው	AUX	
+111	።	PUNC	
+112	መስከረም	N	
+112	4	NUMCR	
+112	ቀን	N	
+112	2012	NUMCR	<UNK-NUM>
+112	ዓ	N	<UNK-Pአ>
+112	ም	NC	<UNK-Sም>
+112	የጉሊሶ	NP	<UNK-Sሶ>
+112	ከተማ	N	
+112	ከንቲባ	NP	<UNK-Sባ>
+112	የነበሩት	VREL	
+112	አቶ	ADJ	
+112	አበበ	N	
+112	ተካልኝ	VP	<UNK-Sኝ>
+112	በመኖሪያ	NP	
+112	ቤታቸው	N	
+112	በራፍ	NP	<UNK-Sፍ>
+112	ላይ	PREP	
+112	በታጣቂዎች	NP	<UNK-Pበ-Sች>
+112	በጥይት	VP	<UNK-Pበ-Sት>
+112	ተደብድበው	V	<UNK-Pተ-Sው>
+112	የተገደሉ	VREL	<UNK-Pየ-Sሉ>
+112	ሲሆን	VP	
+112	ገዳዮቹ	N	<UNK-Sቹ>
+112	ወደ	PREP	
+112	ቤት	N	
+112	በመግባት	NP	
+112	ለስብሰባ	N	<UNK-Sባ>
+112	የተዘጋጀ	VREL	
+112	ጹሑፍና	NC	<UNK-Sና>
+112	የአካባቢውን	NP	
+112	ባለስልጣናት	N	
+112	ስም	N	
+112	ዝርዝር	N	
+112	የያዘ	VP	
+112	ላፕቶፕ	V	<UNK-Pላ>
+112	ይዘው	V	
+112	ተሰውረዋል	V	<UNK-Pተ-Sል>
+112	ተብሏል	V	<UNK-Pተ-Sል>
+112	።	PUNC	
+113	በዚህ	PRONP	
+113	ምክንያት	N	
+113	የሚቀጥለው	VREL	<UNK-Pየ-Sው>
+113	ትውልድ	N	
+113	ገንዘብን	N	<UNK-Sን>
+113	ከእውቀት	VP	<UNK-Pከ-Sት>
+113	እንዲያስቀድም	VP	<UNK-Pእ-Sም>
+113	እየሆነ	V	
+113	ነው	AUX	
+113	።	PUNC	
+114	በዘር	NP	
+114	በጥላቻ	N	<UNK-Sቻ>
+114	የመከፋፈል	VREL	<UNK-Pየ-Sል>
+114	ስራ	N	
+114	ሲሰራ	VP	<UNK-Sራ>
+114	ነው	AUX	
+114	የከረመው	V	<UNK-Pየ-Sው>
+114	።	PUNC	
+115	ዝም	N	<UNK-Sም>
+115	ብሎ	VP	
+115	ታሪክ	N	
+115	ሆኖ	V	
+115	እንዲያልፍ	VN	<UNK-Sፍ>
+115	አንፈልግም	V	<UNK-Pአ-Sም>
+115	።	PUNC	
+116	የካላ	NP	<UNK-Sላ>
+116	ወልደዳዊት	N	<UNK-Sት>
+116	ካዮቴ	VP	<UNK-Pካ>
+116	ጉይታ	N	<UNK-Sታ>
+116	(	PUNC	<UNK-PUNCT>
+116	ጉዩ	N	<UNK-Sዩ>
+116	)	PUNC	<UNK-PUNCT>
+116	ሥርዓተ	NP	<UNK-Sተ>
+116	ቀብር	N	
+116	ከዘጠኝ	NUMP	
+116	ወራት	N	
+116	፣	PUNC	
+116	ዘጠኝ	NUMCR	
+116	ቀናትና	NC	<UNK-Sና>
+116	ዘጠኝ	NUMCR	
+116	ሰዓታት	N	<UNK-Sት>
+116	በኋላ	PREP	
+116	የካቲት	N	
+116	8	NUMCR	
+116	ቀን	N	
+116	1996	NUMCR	<UNK-NUM>
+116	ዓ	N	<UNK-Pአ>
+116	ም	N	<UNK-Sም>
+116	ተፈጸመ	V	
+116	።	PUNC	
+117	በአራት	NUMP	
+117	ዓመት	N	
+117	አንዴ	V	<UNK-Pአ>
+117	፣	PUNC	
+117	ጳጉሜ	N	<UNK>
+117	ውስጥ	PREP	
+117	የምትገባ	VP	<UNK-Sባ>
+117	ተጨማሪ	ADJ	
+117	ቀን	N	
+117	እንኳ	CONJ	
+117	፣	PUNC	
+117	ከሌሎቹ	NP	<UNK-Pከ-Sቹ>
+117	ቀናት	N	
+117	ቅንጣት	N	<UNK-Sት>
+117	አትለይም	V	<UNK-Pአ-Sም>
+117	።	PUNC	
+118	እነዚህን	PRON	
+118	የመሳሰሉ	VREL	
+118	ሌሎች	PRON	
+118	አራምባና	NC	<UNK-Pአ-Sና>
+118	ቆቦ	NP	<UNK-Sቦ>
+118	ግምቶች	N	<UNK-Sች>
+118	መኖራቸው	VN	
+118	አያከራክርም	V	<UNK-Pአ-Sም>
+118	።	PUNC	
+119	እንደ	PREP	
+119	ጨረቃ	VREL	<UNK-Sቃ>
+119	አበባ	N	
+119	የሚል	VREL	
+119	ስያሜም	N	<UNK-Pስ-Sም>
+119	ይጠቀማሉ	V	<UNK-Pይ-Sሉ>
+119	።	PUNC	
+120	የድሮዎቹ	NP	<UNK-Pየ-Sቹ>
+120	አንጋፋ	N	<UNK-Sፋ>
+120	ፓርቲዎች	N	
+120	ከቦታቸው	VP	<UNK-Pከ-Sው>
+120	ተፈናቅለዋል	V	<UNK-Pተ-Sል>
+120	፤	PUNC	
+120	አዲስ	ADJ	
+120	ፓርቲዎች	N	
+120	ዋና	ADJ	
+120	የስልጣን	NP	
+120	ተቀናቃኞች	N	<UNK-Pተ-Sች>
+120	ሆነዋል	V	
+120	።	PUNC	
+121	ግንቦት	N	
+121	፩	NUMCR	<UNK-NUM>
+121	አንድ	NUMCR	
+121	ቀን	N	
+121	፪፲፻፱	NUMCR	<UNK-NUM>
+121	ዓ/ም	N	<UNK-Pአ-Sም>
+121	ኢሳት	VP	<UNK-Pኢ-Sት>
+121	ዜና	N	
+121	ሳምንታዊው	N	<UNK-Sው>
+121	ካፒታል	N	
+121	እንደዘገበው	VP	
+121	ከፍተኛ	ADJ	
+121	መጠን	N	
+121	ያለው	VREL	
+121	ይህ	PRON	
+121	የተፈጬ	NP	<UNK-Pየ>
+121	በርበሬ	N	
+121	ከአውሮፓ	NP	
+121	ገበያ	N	
+121	ሊመለስ	N	<UNK-Sስ>
+121	የቻለው	V	
+121	፤	PUNC	
+121	በአውሮፓ	NP	
+121	መግቢያ	N	
+121	ባሉ	VP	
+121	ላቦራቶሪዎች	N	
+121	በተደረገ	VP	
+121	ምርመራና	NC	<UNK-Sና>
+121	ቁጥጥር	N	
+121	አፍላቶክሲን	N	<UNK-Pአ-Sን>
+121	እና	CONJ	
+121	ኦክራቶክሲን	N	<UNK-Sን>
+121	የተባሉ	VREL	
+121	በካይ	N	<UNK-Sይ>
+121	ንጥረ	VP	<UNK-Sረ>
+121	ነገሮች	N	
+121	ስለተገኙበት	VP	<UNK-Pስ-Sት>
+121	ነው	AUX	
+121	ተብሏል	V	<UNK-Pተ-Sል>
+121	።	PUNC	
+122	በምዕራብ	NP	
+122	ወለጋ	N	
+122	አካባቢ	N	
+122	የሚገኘው	VREL	
+122	የቱሉ	NP	<UNK-Pየ-Sሉ>
+122	ቆቢ	N	<UNK-Sቢ>
+122	የወርቅ	NP	
+122	ልማት	N	
+122	ፕሮጄክት	N	<UNK-Sት>
+122	ስራውን	N	
+122	በጀመረ	VP	<UNK-Sረ>
+122	በጥቂት	ADJP	
+122	ጊዜ	N	
+122	ውስጥ	PREP	
+122	ወደ	PREP	
+122	አንድ	NUMCR	
+122	ቢሊዮን	N	<UNK-Sን>
+122	ዶላር	N	
+122	አካባቢ	N	
+122	ገቢ	N	
+122	ያስገኛል	V	
+122	ተብሎ	V	
+122	ይጠበቃል	V	
+122	።	PUNC	
+123	ግጭቱ	N	<UNK-Sቱ>
+123	በተቀሰቀሰበት	NP	<UNK-Pበ-Sት>
+123	ወቅት	N	
+123	በአካባቢው	NP	
+123	የነበሩ	VREL	
+123	የአጋዚ	NP	<UNK-Pየ>
+123	ወታደሮች	N	
+123	ሁኔታውን	N	
+123	ለማብረድ	VP	<UNK-Sድ>
+123	ምንም	PRON	
+123	አይነት	N	
+123	እንቅስቃሴ	N	
+123	አለማሳየታቸው	N	<UNK-Pአ-Sው>
+123	ነዋሪዎችን	N	
+123	ግራ	N	
+123	አጋብቶአል	V	<UNK-Pአ-Sል>
+123	።	PUNC	
+124	የኢትዮጵያ	NP	
+124	የገቢና	NPC	
+124	የወጪ	NP	
+124	ንግድ	N	
+124	አለመመጣጠን	N	<UNK-Pአ-Sን>
+124	ለውጭ	NP	
+124	ምንዛሪ	N	
+124	ማሽቆልቆሉ	VP	<UNK-Sሉ>
+124	ዋነኛ	ADJ	
+124	ምክንያት	N	
+124	መሆኑን	VN	
+124	አቶ	ADJ	
+124	ተክለወልድ	N	
+124	ለፓርላማ	N	<UNK-Sማ>
+124	የፋይናንስ	NP	
+124	በጀት	N	
+124	ቋሚ	ADJ	
+124	ኮሚቴ	N	
+124	ገልጸዋል	V	
+124	።	PUNC	
+125	ኢሳት	VP	<UNK-Pኢ-Sት>
+125	(	PUNC	<UNK-PUNCT>
+125	ሚያዚያ	NP	<UNK-Sያ>
+125	፥	PUNC	<UNK-PUNCT>
+125	አሜሪካ	N	
+125	በቅርቡ	ADV	
+125	ለአለም	NP	
+125	አቀፍ	N	
+125	ድጋፍ	N	
+125	በምትሰጠው	VP	<UNK-Pበ-Sው>
+125	የገንዘብ	NP	
+125	ድጎማ	N	
+125	ላይ	PREP	
+125	ያስተላለፈችው	VREL	<UNK-Pያ-Sው>
+125	የበጀት	NP	
+125	ቅነሳ	N	
+125	፣	PUNC	
+125	ኢትዮጵያ	N	
+125	ዋነኛ	ADJ	
+125	ተጎጂ	N	<UNK-Sጂ>
+125	ማድረጉ	VN	
+125	ተገለጸ	V	
+125	።	PUNC	
+126	ኢትዮጵያ	N	
+126	በሶማሊያ	NP	
+126	በተናጠል	NP	<UNK-Pበ-Sል>
+126	አሰማርታ	N	<UNK-Sታ>
+126	የምትገኘው	VREL	<UNK-Pየ-Sው>
+126	የወታደሮች	NP	<UNK-Pየ-Sች>
+126	ጉዳይ	N	
+126	በፕሬዚደንቱ	NP	<UNK-Pበ-Sቱ>
+126	ጉብኝት	N	
+126	ወቅት	N	
+126	ዋነኛ	ADJ	
+126	መወያያ	N	<UNK-Pመ-Sያ>
+126	አጀንዳ	N	
+126	ብሎ	V	
+126	መያዙን	VN	
+126	ራዲዮ	N	<UNK>
+126	ፍራንስ	N	<UNK-Sስ>
+126	በጉዳዩ	NP	
+126	ዙሪያ	PREP	
+126	ባቀረበው	VP	
+126	ዘገባ	N	
+126	አመልክቷል	V	
+126	።	PUNC	
+127	አንድ	NUMCR	
+127	ኢንስፔክተር	N	<UNK-Sር>
+127	ተደፍረናል	V	<UNK-Pተ-Sል>
+127	፣	PUNC	
+127	አፍረናል	N	<UNK-Pአ-Sል>
+127	በማለት	NP	
+127	ሲናገር	N	<UNK-Sር>
+127	መደመጡን	VN	<UNK-Pመ-Sን>
+127	የሚገልጹት	VREL	<UNK-Pየ-Sት>
+127	ምንጮች	N	
+127	፣	PUNC	
+127	በቅንብሩ	NP	<UNK-Pበ-Sሩ>
+127	የፖሊሶች	NP	<UNK-Pየ-Sች>
+127	እጅ	N	
+127	አለበት	V	
+127	በሚል	VP	
+127	ጥርጣሬ	N	
+127	መያዛቸው	VN	<UNK-Pመ-Sው>
+127	ታውቋል	V	
+127	።	PUNC	
+128	ኢሳት	VP	<UNK-Pኢ-Sት>
+128	(	PUNC	<UNK-PUNCT>
+128	ሚያዚያ	NP	<UNK-Sያ>
+128	፥	PUNC	<UNK-PUNCT>
+128	በኦሮሚያ	NP	
+128	ክልል	N	
+128	ወርቅ	N	
+128	ለማውጣት	NP	
+128	በዝግጅት	NP	
+128	ላይ	PREP	
+128	የሚገኘው	VREL	
+128	የብሪታኒያ	NP	<UNK-Pየ-Sያ>
+128	ከፊ	NP	<UNK-Pከ>
+128	ሚነራል	N	<UNK-Sል>
+128	ኩባንያ	N	
+128	ከአመታት	NP	<UNK-Pከ-Sት>
+128	በፊት	PREP	
+128	በክልሉ	NP	
+128	አድርሷል	N	<UNK-Pአ-Sል>
+128	በተባለ	VP	
+128	የአካባቢ	NP	
+128	ተፅዕኖ	N	<UNK-Pተ>
+128	የ12	NUMP	
+128	ሚሊዮን	NUMCR	
+128	ዶላር	N	
+128	የካሳ	N	<UNK-Sሳ>
+128	ጉዳት	N	
+128	ጥያቄ	N	
+128	ቀረበበት	V	<UNK-Sት>
+128	።	PUNC	
+129	ኩባንያው	N	
+129	በአካባቢ	NP	
+129	ያለን	VREL	<UNK-Pያ-Sን>
+129	ወርቅ	N	
+129	በብቸኝነት	VP	<UNK-Pበ-Sት>
+129	ለማውጣት	NP	
+129	ለ20	NUMP	
+129	አመት	N	
+129	የሚቆይ	VP	
+129	ውል	N	
+129	እንደተሰጠውም	VP	<UNK-Pእ-Sም>
+129	ታውቋል	V	
+129	።	PUNC	
+130	በሌላ	PRONP	
+130	በኩል	PREP	
+130	ዳሸን	N	<UNK-Sን>
+130	ቢራ	N	<UNK-Sራ>
+130	ባላገሩ	VP	<UNK-Sሩ>
+130	ቢራ	N	<UNK-Sራ>
+130	በማለት	NP	
+130	ስላዘጋጀው	VP	<UNK-Pስ-Sው>
+130	ኮንሰርት	N	
+130	ድርጅታቸው	N	
+130	ምንም	PRON	
+130	የሚያውቀው	VREL	<UNK-Pየ-Sው>
+130	ነገር	N	
+130	እንደሌለ	VP	
+130	የባላገሩ	VREL	<UNK-Pየ-Sሩ>
+130	ኢንተርቴይንመንት	VP	<UNK-Pኢ-Sት>
+130	ላፊ	V	<UNK-Pላ>
+130	አርቲስት	N	
+130	አብርሐም	N	
+130	ወልዴ	N	<UNK-Pወ>
+130	ገልጿል	V	
+130	።	PUNC	
+131	በጎንደር	NP	
+131	መከበር	VN	
+131	በጀመረው	VP	
+131	በዚህ	PRONP	
+131	በዓል	N	
+131	ተይዞ	V	
+131	የነበረው	VREL	
+131	ዕቅድ	N	
+131	ህብረተሰቡ	N	
+131	በነቂስ	ADV	
+131	ወደ	PREP	
+131	አደባባይ	N	
+131	ወጥቶ	V	
+131	በዓሉን	N	
+131	እንዲያክብርና	VPC	<UNK-Pእ-Sና>
+131	እንግዶችን	N	<UNK-Pእ-Sን>
+131	ተቀብሎ	V	
+131	እንዲያስተናግድ	VP	<UNK-Sድ>
+131	ነበር	AUX	
+131	።	PUNC	
+132	የእህቱ	NP	<UNK-Pየ-Sቱ>
+132	ባል	N	<UNK-Sል>
+132	በአንድ	NUMP	
+132	ወቅት	N	
+132	ከአልሸባብ	NP	<UNK-Sብ>
+132	ታጣቂ	ADJ	<UNK-Pታ>
+132	ቡድን	N	
+132	ጋር	PREP	
+132	በመተባበሩና	NPC	<UNK-Pበ-Sና>
+132	የአሜሪካ	NP	
+132	ዶላር	N	
+132	በመቀበሉ	VP	<UNK-Sሉ>
+132	ምክንያት	N	
+132	የኢትዮጵያ	NP	
+132	ወታደሮች	N	
+132	ድርጊቱን	N	
+132	ሊፈጽሙ	VP	<UNK-Sሙ>
+132	እንደቻሉ	VP	<UNK-Pእ-Sሉ>
+132	ሃሰን	N	
+132	አስረድቷል	V	
+132	።	PUNC	
+133	ይሁንና	CONJ	
+133	የቀድሞ	ADJP	
+133	ኩባንያ	N	
+133	ለፕሮጄክቱ	NP	<UNK-Pለ-Sቱ>
+133	ገንዘብ	N	
+133	ማሰባሰብ	VN	
+133	ባለመቻሉ	VP	
+133	ማስተላለፉን	VN	<UNK-Pማ-Sን>
+133	አካሄዷል	V	<UNK-Pአ-Sል>
+133	።	PUNC	
+134	የኮሚሽኑ	NP	
+134	ሃላፊ	N	
+134	ራድ	N	<UNK-Sድ>
+134	አል	V	<UNK-Pአ-Sል>
+134	ሁሴን	N	
+134	በሃገሪቱ	NP	
+134	በተለይ	ADV	
+134	በኦሮሚያ	NP	
+134	ክልል	N	
+134	ለአንድ	NUMP	
+134	አመት	N	
+134	ያህል	V	
+134	ከዘለቀው	VP	<UNK-Pከ-Sው>
+134	ህዝባዊ	ADJ	
+134	ተቃውሞ	N	
+134	ጋር	PREP	
+134	በተገናኘ	NP	<UNK-Pበ>
+134	የመንግስት	NP	
+134	የጸጥታ	NP	
+134	ሃይሎች	N	
+134	ከመጠን	VP	
+134	ያለፉ	VP	<UNK-Sፉ>
+134	የሃይል	NP	
+134	ዕርምጃን	N	<UNK-Pእ-Sን>
+134	ወስደዋል	V	
+134	ሲሉ	VP	
+134	ተቃውሞ	V	
+134	ማቅረባቸው	VP	<UNK-Sው>
+134	ይታወሳል	V	
+134	።	PUNC	
+135	በተደጋጋሚ	NP	
+135	እየደረሰ	V	
+135	ባለው	VP	
+135	በዚሁ	PRONP	
+135	የቦምብ	NP	<UNK-Sብ>
+135	ፍንዳታ	N	<UNK-Sታ>
+135	ቁጥራቸው	N	
+135	ሊታወቅ	VP	<UNK-Sቅ>
+135	ያልቻለ	VP	<UNK-Sለ>
+135	ሰዎች	N	
+135	ጉዳት	N	
+135	እንደደ	VP	<UNK-Sደ>
+135	ረሰባቸው	N	<UNK-Sው>
+135	የአሜሪካ	NP	
+135	ኤምባሲ	N	
+135	ድርጊቱን	N	
+135	አስመልክቶ	V	
+135	በድረ	VP	<UNK-Sረ>
+135	ገጹ	N	<UNK-Pገ>
+135	ባሰፈረው	VP	<UNK-Pባ-Sው>
+135	የጉዞ	NP	
+135	ማሳሰቢያው	N	<UNK-Sው>
+135	አስፍሯል	V	<UNK-Pአ-Sል>
+135	።	PUNC	
+136	አዲሱ	ADJ	
+136	የሶማሊያ	NP	
+136	ፕሬዚዳንት	N	
+136	የደህንነት	NP	
+136	ሰራተኞቻቸውን	N	<UNK-Sን>
+136	የህወሃት/ኢህአዴግን	NP	<UNK-Pየ-Sን>
+136	ጣልቃ	N	<UNK-Sቃ>
+136	ገብነት	N	<UNK-Sት>
+136	በሚቃወሙ	VP	<UNK-Sሙ>
+136	ጎሳ	N	<UNK-Sሳ>
+136	አባላት	N	
+136	መሙላታቸው	VN	<UNK-Pመ-Sው>
+136	በኢህአዴግ	NP	<UNK-Sግ>
+136	በኩል	PREP	
+136	ቅሬታ	N	
+136	መፍጠሩን	VN	
+136	ኢሳት	VP	<UNK-Pኢ-Sት>
+136	በማክሰኞ	NP	<UNK-Pበ>
+136	ምሽት	N	
+136	ዘገባው	N	
+136	ገልጾ	V	
+136	ነበር	AUX	
+136	።	PUNC	
+137	ከቅርብ	ADJP	
+137	ጊዜታ	N	<UNK-Sታ>
+137	ወዲህ	PREP	
+137	በሰላም	NP	
+137	አስከባሪ	ADJ	
+137	ወታደሮች	N	
+137	ላይ	PREP	
+137	እና	CONJ	
+137	በሶማሊያ	NP	
+137	መንግስት	N	
+137	ወታደሮች	N	
+137	ላይ	PREP	
+137	ተደጋጋሚ	ADJ	
+137	የደፈጣ	N	<UNK-Sጣ>
+137	ጥቃቶች	N	<UNK-Sች>
+137	ተጠናክረው	V	
+137	ቀጥለዋል	V	<UNK-Sል>
+137	።	PUNC	
+138	ሶማሊላንድ	NP	<UNK-Sድ>
+138	በግዛቷ	N	<UNK-Sቷ>
+138	በተጠለሉ	VP	<UNK-Sሉ>
+138	ኢትዮጵያውያን	N	
+138	ላይ	PREP	
+138	የህወሃት	NP	
+138	አገዛዝ	N	
+138	ያለ	VREL	
+138	ፈቃድ	N	
+138	የሚወሰደውን	NP	<UNK-Pየ-Sን>
+138	እርምጃ	N	
+138	እንዲሁም	PRONP	
+138	የመንግስቷን	NP	<UNK-Pየ-Sን>
+138	ተቃዋሚ	N	
+138	መርዳቱ	VN	<UNK-Pመ-Sቱ>
+138	ያበሳጫት	VREL	<UNK-Pያ-Sት>
+138	ሶማሊላንድ	N	<UNK-Sድ>
+138	፣	PUNC	
+138	የደህንነት	NP	
+138	አባላቱ	N	
+138	ከአገር	NP	
+138	እንዲወጡ	VP	
+138	ካዘዛች	N	<UNK-Sች>
+138	በሁዋላ	V	<UNK-Sላ>
+138	፣	PUNC	
+138	አቶ	ADJ	
+138	ሃይለማርያም	N	
+138	ደሳለኝን	N	
+138	የጨመረ	VP	<UNK-Sረ>
+138	ድርድር	N	
+138	በሁለቱ	NUMP	
+138	አገራት	N	<UNK-Pአ-Sት>
+138	መካከል	PREP	
+138	ሲካሄድ	VP	
+138	ቆይቷል	V	
+138	።	PUNC	
+139	የሕዝብና	NPC	
+139	ቤት	N	
+139	ቆጠራ	N	
+139	በ10	NUMP	
+139	ዓመት	N	
+139	አንድ	NUMCR	
+139	ጊዜ	N	
+139	የሚከናወን	VREL	
+139	ሲሆን	VP	
+139	ኮምሽኑ	VP	<UNK-Sኑ>
+139	በ1999/2000	NUMP	<UNK-NUM-AFFIX>
+139	ዓ	N	<UNK-Pአ>
+139	ም	N	<UNK-Sም>
+139	ያካሄደው	VREL	
+139	ሶስተኛው	N	<UNK-Sው>
+139	ቆጠራ	N	
+139	የብአዴን/ኢህአዴግ	VP	<UNK-Sግ>
+139	የፓርላማ	NP	
+139	አባላትን	N	
+139	ጭምሮ	NP	<UNK-Sሮ>
+139	በርካታ	ADJ	
+139	ዜጎችን	N	
+139	ያስቆጣ	VP	<UNK-Sጣ>
+139	ነበር	AUX	
+139	።	PUNC	
+140	በሶማሌ	NP	
+140	ክልል	N	
+140	በመዛመት	NP	<UNK-Pበ-Sት>
+140	ላይ	PREP	
+140	ያለውን	VREL	
+140	ይህንኑ	PRON	
+140	የበሽታ	NP	
+140	ስርጭት	N	
+140	ለመቆጣጠር	NP	
+140	የውጭ	NP	
+140	ሃገራት	N	<UNK-Sት>
+140	ድጋፍ	N	
+140	በአፋጣኝ	ADV	
+140	እንደሚያስፈልግ	VP	
+140	ግብረ	VP	<UNK-Sረ>
+140	ሰናይ	ADJ	
+140	ድርጅቱ	N	
+140	ጥሪውን	N	<UNK-Sን>
+140	አቅርቧል	V	
+140	።	PUNC	
+141	የብሄራዊ	ADJP	
+141	ባንክ	N	
+141	አዲሱ	ADJ	
+141	መመሪያ	N	
+141	የሃገሪቱን	NP	
+141	ልማት	N	
+141	ለማጠናከር	NP	
+141	የተወሰደ	VREL	
+141	ዕርምጃ	N	
+141	መሆኑን	VN	
+141	ገልጾ	V	
+141	፣	PUNC	
+141	በቀጣዩ	ADJP	
+141	ሳምንት	N	
+141	በብድሩ	NP	<UNK-Pበ-Sሩ>
+141	ዙሪያ	PREP	
+141	ማብራሪያን	VN	<UNK-Pማ-Sን>
+141	እንደሚሰጥ	VP	
+141	አስታውቋል	V	
+141	።	PUNC	
+142	በሌሎች	PRONP	
+142	በድርቅ	NP	
+142	በተጎዱ	NP	<UNK-Sዱ>
+142	አካባቢዎች	N	
+142	ተመሳሳይ	ADJ	
+142	የተረጂዎች	NP	
+142	ቁጥር	N	
+142	ይጨምራል	V	<UNK-Pይ-Sል>
+142	የሚል	VREL	
+142	ስጋት	N	
+142	በመኖሩም	NP	<UNK-Pበ-Sም>
+142	ቁጥር	N	
+142	ከሰባት	NUMP	
+142	ሚሊዮን	NUMCR	
+142	ሊበልጥ	N	<UNK-Sጥ>
+142	እንደሚችል	VP	
+142	ተሰግቷል	V	<UNK-Pተ-Sል>
+142	።	PUNC	
+143	ይህ	PRON	
+143	ዜና	N	
+143	እስከ	PREP	
+143	ተጠናከረበት	N	<UNK-Pተ-Sት>
+143	ጊዜ	N	
+143	ድረስ	PREP	
+143	ቀጥሎ	ADV	
+143	እንደሚገኝ	VP	
+143	መረጃው	N	
+143	ያመለክታል	V	
+143	።	PUNC	
+144	አቶ	ADJ	
+144	አሰፋ	N	
+144	ጫቦ	V	<UNK-Sቦ>
+144	በቀዳማዊ	ADJP	
+144	/ስላሴ	N	<UNK-P/>
+144	ዘመነ	N	
+144	መንግስት	N	
+144	በኢትዮጵያ	NP	
+144	አቪየሽ	N	<UNK-Sሽ>
+144	፣	PUNC	
+144	የአጥቢያ	NP	<UNK-Pየ-Sያ>
+144	ፍ/ቤት	N	<UNK-Sት>
+144	ጸሐፊ	N	
+144	፣	PUNC	
+144	የበጅሮንድ	NP	<UNK-Pየ-Sድ>
+144	ጽ/ቤት	N	<UNK-Sት>
+144	ሰራተኛና	NC	
+144	ጸሐፊነት	N	<UNK-Sት>
+144	፣	PUNC	
+144	የአየር	NP	
+144	ትንበያ	N	
+144	የሕግ	NP	
+144	አማካሪ	N	
+144	በመሆንም	NP	<UNK-Pበ-Sም>
+144	አገራቸውን	N	
+144	አገልግለዋል	V	
+144	።	PUNC	
+145	በሁለተኘው	NP	<UNK-Pበ-Sው>
+145	ዙር	N	
+145	ስልጠናም	N	<UNK-Pስ-Sም>
+145	ከ45	NUMP	
+145	ቀናት	N	
+145	በኋላ	PREP	
+145	እንደሚቀጥል	VP	
+145	ያገኘነው	VREL	<UNK-Pያ-Sው>
+145	መረጃ	N	
+145	የመለክታል	NP	<UNK-Pየ-Sል>
+145	።	PUNC	
+146	በማለት	NP	
+146	በምሬት	NP	<UNK-Pበ-Sት>
+146	እስከ	PREP	
+146	መግለጽ	VN	<UNK-Pመ>
+146	ደርሷል	V	
+146	ብለዋል	V	
+146	።	PUNC	
+147	የፓርላማ	NP	
+147	አባላቱ	N	
+147	ለዘርፉ	NP	
+147	ሲሰጥ	VP	
+147	የቆየው	VREL	
+147	ድጋፍ	N	
+147	ያመጣው	VREL	<UNK-Pያ-Sው>
+147	ለውጥ	N	
+147	የለም	N	
+147	በማለት	VP	
+147	የገንዘብ	NP	
+147	ልገሳው	N	<UNK-Sው>
+147	እንዲቋረጥ	VP	<UNK-Sጥ>
+147	ሰፊ	ADJ	
+147	ዘመቻ	N	
+147	ማካሄዳቸውን	VN	
+147	ዘጋርዲያን	N	<UNK-Sን>
+147	ጋዜጣ	N	
+147	ዘግቧል	V	
+147	።	PUNC	
+148	የክልሉ	NP	
+148	ማረሚያ	N	<UNK-Pማ-Sያ>
+148	ቤት	N	
+148	ለእስረኞች	NP	<UNK-Pለ-Sች>
+148	ህክምና	N	
+148	ያወጣውን	VP	
+148	ሚሊዮን	NUMCR	
+148	ሺ	NUMCR	
+148	ብር	N	
+148	ለመክፈል	VP	<UNK-Sል>
+148	አልቻለም	V	<UNK-Pአ-Sም>
+148	።	PUNC	
+149	ኮሚሽኑ	N	
+149	ሪፖርቱን	N	<UNK-Sን>
+149	ለፓርላማ	N	<UNK-Sማ>
+149	ከማቅረቡ	VP	<UNK-Sቡ>
+149	በፊት	PREP	
+149	ጠቅላይ	ADJ	
+149	ሚኒስትር	N	
+149	አቶ	ADJ	
+149	ሃይለማሪያም	NC	<UNK-Sም>
+149	ደሳለኝ	N	
+149	ከቢቢሲ	NP	<UNK-Pከ>
+149	ጋር	PREP	
+149	ባካሄዱት	VP	
+149	ቃለ	N	
+149	መጠየቅ	NP	<UNK-Sቅ>
+149	መንግስት	N	
+149	በህዝባዊ	ADJP	
+149	ተቃውሞ	N	
+149	ጋር	PREP	
+149	በተገናኘ	NP	<UNK-Pበ>
+149	የሞቱና	VPC	<UNK-Pየ-Sና>
+149	የታሰሩ	VREL	
+149	ሰዎች	N	
+149	ጉዳይ	N	
+149	በተባበሩት	VP	
+149	መንግስታት	N	
+149	ድርጅትና	NC	
+149	ከአውሮፓ	NP	
+149	ህብረት	N	
+149	ለቀረበ	NP	<UNK-Pለ>
+149	ገለልተኛ	ADJ	
+149	የማጣራት	VREL	<UNK-Pየ-Sት>
+149	ጥያቄ	N	
+149	ተባባሪ	ADJ	
+149	እንዳማይሆን	N	<UNK-Pእ-Sን>
+149	ምላሽ	N	
+149	መስጠታቸው	VN	<UNK-Pመ-Sው>
+149	ይታወሳል	V	
+149	።	PUNC	
+150	በዚህም	PRONP	
+150	መሰረት	N	
+150	በቢሾፍቱ	NP	<UNK-Pበ-Sቱ>
+150	እና	CONJ	
+150	አሰላ	N	<UNK-Sላ>
+150	የአህያ	NP	
+150	ቄራዎቹ	N	<UNK-Sቹ>
+150	ተከፍተው	VP	
+150	የአህያ	NP	
+150	ስጋ	N	
+150	ቄራዎች	N	<UNK-Sች>
+150	ስራ	N	
+150	እስኪጀምሩ	VP	<UNK-Pእ-Sሩ>
+150	ድረድ	NP	<UNK-Sድ>
+150	መንግስት	N	
+150	ጉዳዩን	N	
+150	በዝምታ	NP	<UNK-Sታ>
+150	ሲመለከት	N	<UNK-Sት>
+150	ቆይቷል	V	
+150	።	PUNC	
+151	ድርጊቱን	N	
+151	የፈጸመው	VREL	<UNK-Pየ-Sው>
+151	ኬርያ	N	<UNK-Sያ>
+151	የተባለው	VREL	
+151	ሪል	N	<UNK-Sል>
+151	ስቴት	VP	<UNK-Pስ-Sት>
+151	መሆኑ	VN	
+151	የተገለጸ	VREL	
+151	ሲሆን	AUX	
+151	፣	PUNC	
+151	ጉዳዩ	N	
+151	ወደ	PREP	
+151	ፍርድ	N	
+151	ቤት	N	
+151	ቢያመራም	VP	<UNK-Pቢ-Sም>
+151	የፍርድ	NP	
+151	ቤቱ	N	
+151	ውሳኔ	N	
+151	ይበልጥ	ADJ	
+151	አስገራሚ	N	<UNK-Sሚ>
+151	መሆኑ	VN	
+151	ተመክቷል	V	<UNK-Pተ-Sል>
+151	።	PUNC	
+152	የተለያዩ	VREL	
+152	የመንግስት	NP	
+152	ሰራተኞች	N	
+152	እንታሰር	VP	<UNK-Pእ-Sር>
+152	ይሆናል	V	
+152	በሚል	VP	
+152	ከአካባቢው	NP	
+152	መልቀቃቸውንም	NC	<UNK-Pመ-Sም>
+152	ምንጮች	N	
+152	አክለው	VN	<UNK-Pአ-Sው>
+152	ገልጸዋል	V	
+152	።	PUNC	
+153	ባንኮቹ	N	
+153	የውጭ	NP	
+153	ምንዛሪ	N	
+153	ግኝታቸውን	N	<UNK-Sን>
+153	ለማሳደግ	NP	
+153	የአሁኑ	NP	
+153	አይነት	N	
+153	ውድድር	N	
+153	ውስጥ	PREP	
+153	ከሚገቡ	VP	<UNK-Sቡ>
+153	ይልቅ	ADJ	
+153	አገልግሎታቸው	N	<UNK-Pአ-Sው>
+153	ላይ	PREP	
+153	ቢያተኩሩ	VP	<UNK-Sሩ>
+153	የተሻለ	VREL	
+153	እንደሚሆን	VP	
+153	አቶ	ADJ	
+153	አዲሱ	N	
+153	አስረድተዋል	V	
+153	።	PUNC	
+154	ስደተኞቹን	N	<UNK-Pስ-Sን>
+154	ለተለያዩ	VP	
+154	የጉልበት	NP	
+154	ስራ	N	
+154	ለመገልገል	V	<UNK-Sል>
+154	የሚፈልጉ	VREL	
+154	ደንበኞች	N	
+154	በሰው	NP	
+154	ከ200	NUMP	
+154	እስከ	PREP	
+154	ዶላር	N	
+154	ክፍያን	N	<UNK-Sን>
+154	እንደሚፈጽሙ	VP	<UNK-Sሙ>
+154	ተመልክቷል	V	
+154	።	PUNC	
+155	በዚህ	PRONP	
+155	ውጤት	N	
+155	ተፎካክረው	V	<UNK-Pተ-Sው>
+155	እና	CONJ	
+155	ቤተሰቦቹ	N	<UNK-Sቹ>
+155	ወይም	CONJ	
+155	ደጋፊዎቹ	N	<UNK-Sቹ>
+155	ምንም	PRON	
+155	ድምፅ	UNC	<UNK-Pድ>
+155	አልሰጡትም	N	<UNK-Pአ-Sም>
+155	የሚለው	VREL	
+155	የምርጫ	NP	
+155	ቦርድ	N	
+155	ሪፖርት	N	
+155	በህዝቡ	NP	
+155	ዘንድ	PREP	
+155	መሳለቂያ	N	<UNK-Pመ-Sያ>
+155	እንደነበር	VP	
+155	አይዘነጋም	V	<UNK-Pአ-Sም>
+155	።	PUNC	
+156	አዲሱ	ADJ	
+156	የአሜሪካ	NP	
+156	ፕሬዚደንት	N	<UNK-Sት>
+156	ዶናልድ	N	<UNK-Sድ>
+156	ትራምፕ	V	<UNK-Pት>
+156	፣	PUNC	
+156	የሞት	NP	
+156	ቅጣትን	N	<UNK-Sን>
+156	እንደሚደግፉ	VP	<UNK-Sፉ>
+156	ቢገልጹም	VP	<UNK-Pቢ-Sም>
+156	፣	PUNC	
+156	በሃገሪቱ	NP	
+156	የሞት	NP	
+156	ቅጣትን	N	<UNK-Sን>
+156	የሚደግፉ	VP	<UNK-Sፉ>
+156	አካላት	N	
+156	ወደ	PREP	
+156	በመቶ	NUMP	
+156	ማሽቆልቆሉን	N	<UNK-Pማ-Sን>
+156	የሰብዓዊ	ADJ	<UNK-Sዊ>
+156	መብት	N	
+156	ተሟጋቹ	N	<UNK-Sቹ>
+156	ገልጿል	V	
+156	።	PUNC	
+157	ይህንኑ	PRON	
+157	ተከትሎ	V	
+157	የአገዛዙ	VP	<UNK-Sዙ>
+157	ወታደሮች	N	
+157	በአካባቢው	NP	
+157	ነዋሪዎች	N	
+157	ላይ	PREP	
+157	እርምጃ	N	
+157	እየወሰዱ	VP	<UNK-Sዱ>
+157	መሆኑም	VN	<UNK-Pመ-Sም>
+157	ተዘግቧል	V	<UNK-Pተ-Sል>
+157	።	PUNC	
+158	ይሁንና	CONJ	
+158	የመከላከያ	NP	
+158	ሰራዊቱ	N	
+158	አባላት	N	
+158	የወሰዱት	VREL	
+158	ዕርምጃ	N	
+158	ይኑር	N	<UNK-Sር>
+158	አይኑር	N	<UNK-Sር>
+158	እስካሁን	NP	
+158	ድረስ	PREP	
+158	የታወቀ	VP	<UNK-Sቀ>
+158	ነገር	N	
+158	የሌለ	VP	<UNK-Sለ>
+158	ሲሆን	AUX	
+158	፣	PUNC	
+158	ኢትዮጵያንና	NC	<UNK-Pኢ-Sና>
+158	ደቡብ	N	
+158	ሱዳን	N	
+158	አንደኛው	NUMOR	
+158	የሌላኛውን	NP	<UNK-Pየ-Sን>
+158	ሃገር	N	
+158	ተቃዋሚ	ADJ	
+158	ላለመደገፍ	N	<UNK-Sፍ>
+158	ስምምነት	N	
+158	መፈራረማቸው	VN	<UNK-Pመ-Sው>
+158	አይዘነጋም	V	<UNK-Pአ-Sም>
+158	።	PUNC	
+159	ስደተኛ	NP	<UNK-Sኛ>
+159	ኢትዮጵያውያኑን	N	<UNK-Sን>
+159	የያዘውን	VREL	
+159	ተሽከርካሪ	N	
+159	ለማስቆም	NP	
+159	ፖሊስ	N	
+159	ጥረት	N	
+159	ባደረገ	VP	
+159	ጊዜ	N	
+159	ማንነቱ	N	<UNK-Sቱ>
+159	ለጊዜው	NP	
+159	ያልታወቀ	VP	<UNK-Sቀ>
+159	ሹፌር	N	<UNK-Sር>
+159	ተሽከርካሪውን	N	<UNK-Pተ-Sን>
+159	አቁሞ	V	<UNK-Sሞ>
+159	መሰወሩም	VN	<UNK-Pመ-Sም>
+159	ተመልክቷል	V	
+159	።	PUNC	
+160	ታዳጊዋን	N	<UNK-Sን>
+160	የደፈረው	VREL	<UNK-Pየ-Sው>
+160	ወታደርና	NC	<UNK-Sና>
+160	ባልደረባው	NP	<UNK-Pባ-Sው>
+160	በህዝቡ	NP	
+160	ግፊት	N	
+160	ተይዘው	VP	
+160	በእስር	NP	
+160	ላይ	PREP	
+160	የሚገኙ	VREL	
+160	ሲሆን	AUX	
+160	፣	PUNC	
+160	ህዝቡ	N	
+160	ግን	CONJ	
+160	ሊፈቱ	N	<UNK-Sቱ>
+160	ይችላሉ	V	
+160	የሚል	VREL	
+160	ጥርጣሬ	N	
+160	እንዳለውና	VPC	
+160	ጉዳዩን	N	
+160	በቅርበት	NP	
+160	እየተከታተለው	VP	<UNK-Pእ-Sው>
+160	መሆኑን	VN	
+160	የአካባቢው	NP	
+160	ነዋሪዎች	N	
+160	ገልጸዋል	V	
+160	።	PUNC	
+161	ሚያዝያ	N	
+161	፩	NUMCR	<UNK-NUM>
+161	(	PUNC	<UNK-PUNCT>
+161	አንድ	NUMCR	
+161	)	PUNC	<UNK-PUNCT>
+161	ቀን	N	
+161	፪፲፻፱	NUMCR	<UNK-NUM>
+161	ዓ/ም	N	<UNK-Pአ-Sም>
+161	ኢሳት	VP	<UNK-Pኢ-Sት>
+161	ዜና	N	
+161	ከአዋሽ	NP	<UNK-Sሽ>
+161	ሐራ	N	<UNK-Sራ>
+161	ገበያ	N	
+161	መቀሌ	N	
+161	እየተገነባ	VP	<UNK-Sባ>
+161	ካለው	VP	
+161	የባቡር	NP	
+161	መስመር	N	
+161	ጋር	PREP	
+161	ተያይዞ	VP	
+161	አርሶአደሮች	N	
+161	ያላ	N	<UNK-Sላ>
+161	አንዳች	N	<UNK-Pአ-Sች>
+161	የካሳ	N	<UNK-Sሳ>
+161	ክፍያ	N	
+161	ለዓመታት	NP	<UNK-Pለ-Sት>
+161	መቆየታቸውን	VN	
+161	ተናገሩ	V	<UNK-Sሩ>
+161	።	PUNC	
+162	ኤጀንሲው	N	<UNK-Sው>
+162	ተግባራዊ	ADJ	
+162	እርምጃ	N	
+162	ለመውሰድ	NP	
+162	መዘጋጀቱን	VN	
+162	በአዲስዘመን	NP	<UNK-Pበ-Sን>
+162	ጋዜጣ	N	
+162	መጋቢት	N	
+162	ቀን	N	
+162	ዓ	N	<UNK-Pአ>
+162	ም	N	<UNK-Sም>
+162	ዕትም	VP	<UNK-Pእ-Sም>
+162	በከፈለበት	NP	<UNK-Pበ-Sት>
+162	ማስታወቂያ	N	
+162	ይፋ	N	
+162	እንዳደረገው	VP	
+162	የጥፋት	NP	
+162	ዓይነቶች	N	
+162	በእርከን	NP	<UNK-Pበ-Sን>
+162	ለያይቶ	N	<UNK-Sቶ>
+162	አስቀምጧል	V	
+162	።	PUNC	
+163	በደቡብ	NP	
+163	ኮሪያ	N	
+163	የተገኙ	VREL	
+163	የኢትዮጵያ	NP	
+163	ተወካዮች	N	
+163	ከበለጸጉ	VP	<UNK-Sጉ>
+163	ሃገራት	N	<UNK-Sት>
+163	ስላቀረበው	VP	<UNK-Pስ-Sው>
+163	ተቃውሞ	V	
+163	የሰጡት	VREL	
+163	ምላሽ	N	
+163	የለም	V	
+163	።	PUNC	
+164	በቀበሌ	NP	
+164	ቤቶች	N	
+164	ውስጥ	PREP	
+164	ነዋሪ	N	
+164	ለሆኑት	VP	
+164	ለ6	NUMP	
+164	ወራት	N	
+164	የቤት	NP	
+164	ኪራይ	N	
+164	የሚሆን	VREL	
+164	ሺህ	N	<UNK-Sህ>
+164	ብር	N	
+164	፣	PUNC	
+164	ለእቃ	NP	<UNK-Sቃ>
+164	መጓጓዣ	N	<UNK-Pመ>
+164	ሺህ	N	<UNK-Sህ>
+164	ብር	N	
+164	በድምሩ	NP	
+164	ሺህ	N	<UNK-Sህ>
+164	ብር	N	
+164	የተሰጣቸው	VP	
+164	ሲሆን	VP	
+164	ተከራይተው	V	<UNK-Pተ-Sው>
+164	እና	CONJ	
+164	በቤተሰባቸው	NP	<UNK-Pበ-Sው>
+164	ግቢ	N	<UNK-Sቢ>
+164	ውስጥ	PREP	
+164	ጎጆ	N	<UNK-Pጎ>
+164	ቀልሰው	N	<UNK-Sው>
+164	የሚኖሩ	VREL	
+164	ቤተሰቦች	N	
+164	ግን	CONJ	
+164	ምንም	PRON	
+164	ዓይነት	N	
+164	ካሳ	N	
+164	ሳይሰጣቸው	N	<UNK-Sው>
+164	እንዲባረሩ	VP	<UNK-Pእ-Sሩ>
+164	ተደርገዋል	V	<UNK-Pተ-Sል>
+164	።	PUNC	
+165	በቦንኬ	NP	<UNK-Pበ>
+165	ወረዳም	N	
+165	እንደዚሁ	VP	<UNK-Pእ>
+165	በሺዎች	NP	<UNK-Pበ-Sች>
+165	የሚቆጠሩ	VREL	
+165	አርሶአደሮች	N	
+165	ከመሬታቸው	VP	<UNK-Pከ-Sው>
+165	እየተፈናቀሉ	VP	<UNK-Pእ-Sሉ>
+165	መሆኑን	VN	
+165	ከስፍራው	VP	
+165	የደረሰን	NP	<UNK-Pየ-Sን>
+165	መረጃ	N	
+165	ያመለክታል	V	
+165	።	PUNC	
+166	በቀጠናው	NP	<UNK-Pበ-Sው>
+166	ከፍተና	NPC	<UNK-Pከ-Sና>
+166	የሆነ	VREL	
+166	ሰባአዊ	ADJ	<UNK-Sዊ>
+166	ቀውስ	N	
+166	ከመከሰቱ	NP	<UNK-Pከ-Sቱ>
+166	አስቀድሞ	ADV	
+166	ለተጎጂዎች	NP	<UNK-Pለ-Sች>
+166	ልንደርስላቸው	N	<UNK-Sው>
+166	ይገባል	V	
+166	።	PUNC	
+167	በጋምቤላም	NPC	<UNK-Pበ-Sም>
+167	የመብራት	NP	<UNK-Pየ-Sት>
+167	ችግር	N	
+167	ከፍተኛ	ADJ	
+167	መሆኑ	VN	
+167	በሪፖርቱ	NP	
+167	ተመልክቷል	V	
+167	።	PUNC	
+168	የዋልድባን	NP	<UNK-Pየ-Sን>
+168	እንታደግ	N	<UNK-Sግ>
+168	ማህበር	N	
+168	በበኩሉ	PRONP	
+168	የሃይልማኖት	NP	<UNK-Pየ-Sት>
+168	አባቱ	N	<UNK-Sቱ>
+168	በጸጥታ	NP	<UNK-Sታ>
+168	ሃይሎች	N	
+168	በተያዙ	VP	<UNK-Sዙ>
+168	ጊዜ	N	
+168	ከፍተኛ	ADJ	
+168	ድብደባ	N	
+168	እንደተፈጸመባቸውና	VPC	<UNK-Pእ-Sና>
+168	ከቀናት	VP	<UNK-Pከ-Sት>
+168	በፊት	NP	
+168	ወደ	PREP	
+168	ማዕከላዊ	ADJ	
+168	የምርመራ	NP	<UNK-Pየ-Sራ>
+168	እስር	VP	<UNK-Pእ-Sር>
+168	ቤት	N	
+168	ስለመወሰዳቸው	VP	<UNK-Pስ-Sው>
+168	መረጃ	N	
+168	እንደደረሰው	VP	<UNK-Pእ-Sው>
+168	ለኢሳት	NP	<UNK-Pለ-Sት>
+168	መግለፁም	VN	<UNK-Pመ-Sም>
+168	አይዘነጋም	V	<UNK-Pአ-Sም>
+168	።	PUNC	
+169	ስድስተኛ	NP	<UNK-Sኛ>
+169	አመቱን	N	
+169	ባስቆጠረው	VP	<UNK-Pባ-Sው>
+169	የሶሪያ	NP	<UNK-Pየ-Sያ>
+169	የእርስ	NP	<UNK-Pየ-Sስ>
+169	በርስ	PRONP	
+169	ጦርነት	N	
+169	እስካሁን	NP	
+169	ድረስ	PREP	
+169	ወደ	PREP	
+169	ሺ	NUMCR	
+169	አካባቢ	N	
+169	ሰዎች	N	
+169	መሞታቸውን	VN	
+169	አምስት	NUMCR	
+169	ሚሊዮን	NUMCR	
+169	የሚሆኑ	VREL	
+169	ሶሪያውያን	N	<UNK-Sን>
+169	ደግሞ	CONJ	
+169	ሃገራቸው	N	
+169	ለቀው	V	
+169	እንደወጡ	VP	<UNK-Sጡ>
+169	የተባበሩት	ADJP	
+169	መንግስታት	N	
+169	ድርጅት	N	
+169	መረጃ	N	
+169	ያመለክታል	V	
+169	።	PUNC	
+170	የመንግስት	NP	
+170	ባለስልጣናት	N	
+170	ውሳኔው	N	
+170	ለስልት	NP	<UNK-Pለ-Sት>
+170	የተወሰደ	VREL	
+170	ዕርምጃ	N	
+170	መሆኑን	VN	
+170	በመግለፅ	NP	<UNK-Pበ>
+170	ታጣቂ	ADJ	<UNK-Pታ>
+170	ሃይሉ	N	
+170	ለኢትዮጵያ	NP	
+170	የጸጥታ	NP	
+170	ስጋት	N	
+170	አይሆንም	N	<UNK-Pአ-Sም>
+170	ሲሉ	VP	
+170	ምላሽን	N	<UNK-Sን>
+170	ሰጥተዋል	V	
+170	።	PUNC	
+171	በአጠቃላይ	ADV	
+171	የዋልድባ	NP	<UNK-Sባ>
+171	ገዳም	N	
+171	መነኩሴዎች	N	<UNK-Pመ-Sች>
+171	መታሰራቸውንም	VN	<UNK-Pመ-Sም>
+171	መረዳት	VN	
+171	ተችሏል	V	
+171	።	PUNC	
+172	የፕሬዚደንት	NP	<UNK-Pየ-Sት>
+172	ዶናልድ	N	<UNK-Sድ>
+172	ትራምፕ	N	<UNK-Pት>
+172	አስተዳደር	N	
+172	ተሻሽሎ	V	
+172	የቀረበው	VREL	
+172	መመሪያ	N	
+172	ከመጀመሪያው	VP	<UNK-Pከ-Sው>
+172	የተለየ	ADV	
+172	እንደሆነ	VP	
+172	ቢገልጽም	VP	<UNK-Pቢ-Sም>
+172	የህግ	NP	
+172	አካላት	N	
+172	ማሻሻያው	N	<UNK-Sው>
+172	አሁንም	ADV	
+172	ቢሆንም	VP	
+172	አሳማኝ	VP	<UNK-Sኝ>
+172	አይደለም	V	
+172	ሲሉ	VP	
+172	ውድቅ	N	
+172	እንዲሆን	VP	
+172	ወስነዋል	V	<UNK-Sል>
+172	።	PUNC	
+173	የተለያዩ	VREL	
+173	የስደተኛ	NP	
+173	ድርጅቶች	N	
+173	ኢትዮጵያውያኑ	NP	<UNK-Sኑ>
+173	ጦርነት	N	
+173	ወዳለባት	N	<UNK-Sት>
+173	የመን	NP	<UNK-Pየ-Sን>
+173	የመሰደዳቸው	VREL	<UNK-Pየ-Sው>
+173	ጉዳይ	N	
+173	ስጋት	N	
+173	እያሳደረ	V	
+173	መምጣቱን	VN	
+173	በተደጋጋሚ	NP	
+173	ሲገልፁ	N	<UNK-Pሲ>
+173	ቆይተዋል	V	
+173	።	PUNC	
+174	ተከሳሾቹ	N	
+174	ከመጋቢት	NP	
+174	ወር	N	
+174	አም	N	<UNK-Pአ-Sም>
+174	ጀምሮ	V	
+174	የሽብር	NP	
+174	ጥቃትን	N	<UNK-Sን>
+174	ለመፈጸም	VP	
+174	ሲንቀሳቀሱ	VP	
+174	መቆየታቸውን	VN	
+174	በክሱ	VP	<UNK-Sሱ>
+174	ቢዘረዘርም	VP	<UNK-Pቢ-Sም>
+174	ግለሰቦቹ	N	
+174	የፈጸሙት	VREL	<UNK-Pየ-Sት>
+174	ድርጊት	N	
+174	አለመኖሩ	VN	
+174	ተመልክቷል	V	
+174	።	PUNC	
+175	አዲስ	ADJ	
+175	አበባ	N	
+175	ከተማን	N	
+175	ጨምሮ	V	
+175	በተለያዩ	VP	
+175	ክልሎች	N	
+175	ለእስር	NP	<UNK-Pለ-Sር>
+175	ተዳረገው	N	<UNK-Pተ-Sው>
+175	ከቆዩት	VP	<UNK-Pከ-Sት>
+175	ከእነዚሁ	PRONP	
+175	ሰዎች	N	
+175	መካከል	PREP	
+175	20ሺ	NUMCR	
+175	የሚሆኑት	VREL	
+175	ስልጠና	N	
+175	ወስደው	V	
+175	መለቀቃቸውን	VN	<UNK-Pመ-Sን>
+175	ኮማንድ	NP	<UNK-Sድ>
+175	ፖስት	N	<UNK-Sት>
+175	አስታውቋል	V	
+175	።	PUNC	
+176	አቶ	ADJ	
+176	ካህሳይ	N	
+176	አክለውም	VP	
+176	በጀት	N	
+176	ከለጋሾች	NP	<UNK-Pከ-Sች>
+176	በተለይም	ADV	
+176	ከተባበሩት	NP	
+176	መንግስታት	N	
+176	ድርጅት	N	
+176	የልማት	NP	
+176	ፕሮግራም	N	
+176	እና	CONJ	
+176	ግሎባል	NP	<UNK-Sል>
+176	ፈንድ	N	
+176	ከመሳሰሉ	VP	<UNK-Sሉ>
+176	ለጋሾች	N	
+176	ከሚገኝ	VP	<UNK-Sኝ>
+176	እርዳታ	N	
+176	የሚመነጭ	N	<UNK-Sጭ>
+176	ቢሆንም	VP	
+176	፣	PUNC	
+176	ለ2009	NUMP	<UNK-NUM-AFFIX>
+176	ዓም	N	<UNK-Pአ-Sም>
+176	የሲቪል	ADJP	
+176	ሰርቪስ	N	
+176	ስራዎች	N	
+176	ለጋሾች	N	
+176	ከተፈጠረው	VP	<UNK-Pከ-Sው>
+176	ተቃውሞ	N	
+176	ጋር	PREP	
+176	ተያይዞ	VP	
+176	እርዳታ	N	
+176	ባለመስጠታቸው	VP	<UNK-Pባ-Sው>
+176	መንግስት	N	
+176	የበጀት	NP	
+176	እጥረት	N	
+176	አጋጥሞታል	V	<UNK-Pአ-Sል>
+176	ብለዋል	V	
+176	።	PUNC	
+177	አብዛሃኛው	N	<UNK-Pአ-Sው>
+177	በዞኑ	NP	
+177	የሚገኙ	VREL	
+177	የጤና	NP	
+177	ተቋማት	N	
+177	እና	CONJ	
+177	ትምህርት	N	
+177	ቤቶች	N	
+177	ውስጥ	PREP	
+177	የውሃ	NP	
+177	አገልግሎት	N	
+177	የለም	V	
+177	።	PUNC	
+178	የመንግስት	NP	
+178	አመራሮች	N	
+178	በባህርዳር	NP	
+178	ዲስትሪክት	N	
+178	ስር	PREP	
+178	በሚገኙ	VP	
+178	የኢትዮጵያ	NP	
+178	ንግድ	N	
+178	ባንክ	N	
+178	ቅርንጫፎች	N	
+178	እንዲሸጥ	VP	<UNK-Sጥ>
+178	የተላከው	VP	
+178	ሃያ	NUMCR	
+178	ሚሊዮን	NUMCR	
+178	ብር	N	
+178	ቢሆንም	VP	
+178	አንድ	NUMCR	
+178	አራተኛውም	N	<UNK-Pአ-Sም>
+178	አለመሸጡን	N	<UNK-Pአ-Sን>
+178	ስማቸውን	N	<UNK-Pስ-Sን>
+178	መግለጽ	N	<UNK-Pመ>
+178	ያልፈለጉ	VREL	
+178	የባህርዳር	NP	
+178	ዲስትሪክት	N	
+178	ባንክ	N	
+178	ባለሙያዎች	N	
+178	ለዘጋቢያችን	VP	<UNK-Pለ-Sን>
+178	ገልጸዋል	V	
+178	።	PUNC	
+179	ይሁንና	CONJ	
+179	ጠቅላይ	ADJ	
+179	አቃቤ	N	
+179	ህግ	N	
+179	ተጠርጣሪዎቹ	N	<UNK-Sቹ>
+179	ተልዕኮ	N	
+179	ሲቀበሉ	VP	<UNK-Sሉ>
+179	ነበር	AUX	
+179	ያለውን	VREL	
+179	ድርጅት	N	
+179	በስም	VP	<UNK-Pበ-Sም>
+179	አልጠቀሰውም	V	<UNK-Pአ-Sም>
+179	።	PUNC	
+180	ከዚህ	PRONP	
+180	የድርቅ	NP	
+180	አደጋ	N	
+180	መባባስ	N	<UNK-Sስ>
+180	ጋር	PREP	
+180	በተገናኘ	NP	<UNK-Pበ>
+180	በሶማሌ	NP	
+180	ክልል	N	
+180	በተበከለ	VP	<UNK-Sለ>
+180	ውሃ	N	
+180	በትንሹ	VP	<UNK-Sሹ>
+180	ስድስት	NUMCR	
+180	ሰዎች	N	
+180	መሞታቸውንና	NC	<UNK-Pመ-Sና>
+180	ሌሎች	PRON	
+180	በርካቶች	NP	<UNK-Pበ-Sች>
+180	ደግሞ	CONJ	
+180	ለህመም	NP	<UNK-Pለ-Sም>
+180	መዳረጋቸውን	VN	
+180	የካቶሊክ	NP	<UNK-Sክ>
+180	የዕርዳታ	NP	
+180	ድርጅት	N	
+180	ተወካዮች	N	
+180	ረቡዕ	N	
+180	ይፋ	N	
+180	ማድረጋቸው	VN	
+180	የሚታወስ	VP	
+180	ነው	AUX	
+180	።	PUNC	
+181	የብአዴን	NP	<UNK-Pየ-Sን>
+181	የወረዳ	NP	
+181	አመራሮች	N	
+181	በክልሉ	NP	
+181	በሚገኙ	VP	
+181	ወረዳዎች	N	
+181	ስላለው	VP	
+181	የግብርና	NP	
+181	እንቅስቃሴና	NC	
+181	የአርሶደሩ	NP	<UNK-Pየ-Sሩ>
+181	ሁኔታ	N	
+181	ሪፖርት	N	
+181	እንዲያቀረቡ	VP	<UNK-Sቡ>
+181	በተጠየቁበት	NP	<UNK-Pበ-Sት>
+181	ወቅት	N	
+181	፣	PUNC	
+181	ያቀረቡት	VREL	
+181	ሪፖርት	N	
+181	በገጠሩ	VP	<UNK-Pበ-Sሩ>
+181	የአገሪቱ	NP	
+181	ክፍል	N	
+181	ያለውን	VREL	
+181	ተጨባጭ	ADJ	
+181	ሁኔታ	N	
+181	የሚያሳይ	VREL	
+181	ነው	AUX	
+181	።	PUNC	
+182	ባለስልጣኑ	N	
+182	የውሃ	NP	
+182	እጥረቱ	N	<UNK-Sቱ>
+182	ጊዜያዊ	ADJ	
+182	መፍትሄ	N	
+182	እንዲያገኝ	VP	
+182	ተደርጓል	V	
+182	ሲል	VP	
+182	ከቀናት	NP	<UNK-Pከ-Sት>
+182	በፊት	PREP	
+182	መግለጫን	VN	<UNK-Pመ-Sን>
+182	ቢሰጥም	VPC	
+182	ነዋሪዎችና	NC	
+182	የተቋማት	NP	<UNK-Pየ-Sት>
+182	ባለቤቶች	N	
+182	ችግሩ	N	
+182	ዕልባት	N	
+182	አለማግኘቱን	N	<UNK-Pአ-Sን>
+182	ይገልጻሉ	V	<UNK-Pይ-Sሉ>
+182	።	PUNC	
+183	ለመንግስት	NP	
+183	ስራና	NC	
+183	ለግል	ADJP	
+183	ጉዳዩች	N	<UNK-Sች>
+183	ለመንቀሳቀስ	NP	
+183	የህዝብ	NP	
+183	ትራንስፖርት	N	
+183	የሚጠቀሙ	VP	<UNK-Sሙ>
+183	የአዲስ	NP	<UNK-Pየ-Sስ>
+183	አበባ	N	
+183	ከተማ	N	
+183	ነዋሪዎች	N	
+183	በነዳጅ	NP	
+183	እጥረቱ	N	<UNK-Sቱ>
+183	ሳቢያ	N	
+183	ለሰዓታት	VP	<UNK-Pለ-Sት>
+183	በመንገድ	NP	
+183	ላይ	PREP	
+183	ትራንስፖርት	N	
+183	ለማግኘት	NP	
+183	መንገላታታቸውን	VN	<UNK-Pመ-Sን>
+183	አስረድተዋል	V	
+183	።	PUNC	
+184	ቁፋሮ	N	
+184	የማካሄዱ	VP	<UNK-Sዱ>
+184	ስራ	N	
+184	የተጓተተ	VP	<UNK-Sተ>
+184	እንደሆነ	VP	
+184	ቅሬታቸውን	N	<UNK-Sን>
+184	ሲገልፁ	N	<UNK-Pሲ>
+184	የቆዩት	VREL	
+184	ነዋሪዎች	N	
+184	የከተማው	NP	
+184	አስተዳደርም	N	<UNK-Pአ-Sም>
+184	ሆነ	CONJ	
+184	መንግስት	N	
+184	ከአደጋው	VP	<UNK-Pከ-Sው>
+184	መገኘት	VN	
+184	ያልቻሉ	VREL	
+184	ሰዎች	N	
+184	ሙሉ	ADJ	
+184	ለሙሉ	N	<UNK-Sሉ>
+184	እስኪገኙ	VP	<UNK-Sኙ>
+184	ድረስ	PREP	
+184	ፍለጋው	VP	<UNK-Sው>
+184	ተጠናክሮ	V	
+184	እንዲቀጥል	VP	
+184	ጥሪያቸውን	N	<UNK-Sን>
+184	አቅርበዋል	V	
+184	።	PUNC	
+185	በአለም	NP	
+185	አቀፍ	N	
+185	ድርጅቶችና	NC	
+185	የውጭ	NP	
+185	መንግስታት	N	
+185	ድጋፍ	N	
+185	የሚደረግለት	VREL	<UNK-Pየ-Sት>
+185	የኢትዮጵያ	NP	
+185	መድሃኒት	N	
+185	ፈንድና	NC	<UNK-Sና>
+185	አቅርቦት	N	
+185	ኤጀንሲ	N	
+185	ከተመሰረተ	VP	<UNK-Sተ>
+185	እኤአ	NP	
+185	ከ2007	NUMP	<UNK-NUM-AFFIX>
+185	ጀምሮ	N	
+185	ከፍተኛ	ADJ	
+185	ምዝበራ	N	<UNK-Sራ>
+185	ሲካሄድበት	N	<UNK-Sት>
+185	መቆየቱም	VN	<UNK-Pመ-Sም>
+185	ተመልክቷል	V	
+185	።	PUNC	
+186	የከተማው	NP	
+186	አስተዳደር	N	
+186	የወደሙ	VP	<UNK-Sሙ>
+186	ቤቶችን	N	
+186	ቁጥር	N	
+186	ቢያረጋግጥም	VP	<UNK-Pቢ-Sም>
+186	አደጋው	N	
+186	በደረሰ	VP	<UNK-Sሰ>
+186	ጊዜ	N	
+186	ምን	PRON	
+186	ያህል	UNC	
+186	ሰው	N	
+186	በቦታው	VP	<UNK-Pበ-Sው>
+186	እንደነበር	VP	
+186	አለመታወቁን	N	<UNK-Pአ-Sን>
+186	አመልክቷል	V	
+186	።	PUNC	
+187	ኢሳት	VP	<UNK-Pኢ-Sት>
+187	መጋቢት	V	
+187	፥	PUNC	<UNK-PUNCT>
+187	ተግባራዊ	ADJ	
+187	ተደርጎ	V	
+187	የሚገኘው	VREL	
+187	የአስቸኳይ	ADJP	
+187	ጊዜ	N	
+187	አዋጅ	N	
+187	የተወሰኑ	VREL	
+187	ማሻሻያዎች	N	
+187	ተደርገውበት	V	<UNK-Pተ-Sት>
+187	እንዲቀጥል	VP	
+187	ተወሰነ	V	<UNK-Sነ>
+187	።	PUNC	
+188	መንግስት	N	
+188	በበኩሉ	PRONP	
+188	በድርጊቱ	NP	<UNK-Pበ-Sቱ>
+188	ሰዎች	N	
+188	መሞታቸውን	VN	
+188	አረጋግጦ	V	<UNK-Pአ>
+188	ለእስር	NP	<UNK-Pለ-Sር>
+188	ከተዳረጉት	NP	<UNK-Pከ-Sት>
+188	መካከል	PREP	
+188	አብዛኞቹ	ADJ	
+188	ስልጠና	N	
+188	ወስደው	V	
+188	መለቀቃቸውን	VN	<UNK-Pመ-Sን>
+188	ገልጸዋል	V	
+188	።	PUNC	
+189	በኦሮሚያ	NP	
+189	ክልል	N	
+189	እንዲሁም	PRONP	
+189	በአዲስ	ADJP	
+189	አበባ	N	
+189	ከተማ	N	
+189	ዙሪያ	PREP	
+189	ያሉ	VREL	
+189	በርካታ	ADJ	
+189	ነዋሪዎች	N	
+189	ከመኖሪያ	NP	<UNK-Sያ>
+189	ቀያቸው	N	
+189	ለልማት	NP	
+189	ተብለው	VP	
+189	ቢነሱም	VP	<UNK-Pቢ-Sም>
+189	ካሳ	N	
+189	አልተሰጠንም	N	<UNK-Pአ-Sም>
+189	ሲሉ	VP	
+189	ተቃውሞን	N	<UNK-Pተ-Sን>
+189	ሲያቀርቡ	V	
+189	መቆየታቸው	VN	
+189	ይታወሳል	V	
+189	።	PUNC	
+190	በሁለቱ	NUMP	
+190	ግዛቶች	N	<UNK-Sች>
+190	ውድቅ	N	
+190	የተደረገው	VREL	
+190	ጉዳይም	N	<UNK-Sም>
+190	ወደ	PREP	
+190	ጠቅላይ	ADJ	
+190	ፍርድ	N	
+190	ቤት	N	
+190	እንደሚወሰድ	VP	
+190	ፕሬዚደንት	N	<UNK-Sት>
+190	ትራምፕ	N	<UNK-Pት>
+190	ይፋ	N	
+190	አድርገዋል	V	
+190	።	PUNC	
+191	ኢህአዴግ	NP	<UNK-Sግ>
+191	በበኩለ	VP	<UNK-Sለ>
+191	ሁሉም	PRON	
+191	የፖለቲካ	NP	
+191	ፓርቲዎች	N	
+191	እና	CONJ	
+191	በፓርላማ	NP	<UNK-Sማ>
+191	ወንበር	N	<UNK-Sር>
+191	ያላቸው	VREL	
+191	በኢህአዴግ	NP	<UNK-Sግ>
+191	ፓርቲ	N	
+191	ውስጥ	PREP	
+191	ያልታቀፉ	VP	<UNK-Sፉ>
+191	ነገር	N	
+191	ግን	CONJ	
+191	ክልሎችን	N	
+191	የሚያስተዳድሩ	VREL	<UNK-Pየ-Sሩ>
+191	ፓርቲዎች	N	
+191	እንዲካተቱ	N	<UNK-Sቱ>
+191	ሃሳብ	N	
+191	አቅርቧል	V	
+191	።	PUNC	
+192	በአቶ	NP	
+192	ገዱ	NP	<UNK-Sዱ>
+192	ደጋፊዎች	N	
+192	በኩል	PREP	
+192	የሚመጣውን	VREL	<UNK-Pየ-Sን>
+192	ተቃውሞ	N	
+192	ለመቀነስ	NP	
+192	በሚል	VP	
+192	አቶ	ADJ	
+192	ገዱን	N	<UNK-Sን>
+192	የጠቅላይ	ADJP	
+192	ሚኒስትሩ	N	
+192	አማካሪ	N	
+192	አድርጎ	V	
+192	ለመሾም	NP	<UNK-Pለ-Sም>
+192	የታቀደ	VP	<UNK-Sደ>
+192	ሲሆን	AUX	
+192	፣	PUNC	
+192	አቶ	ADJ	
+192	ገዱም	N	<UNK-Sም>
+192	ስለ	PREP	
+192	አዲሱ	ADJ	
+192	ሹመታቸው	N	<UNK-Sው>
+192	ደብዳቤ	N	
+192	እንደደረሳቸው	VP	<UNK-Pእ-Sው>
+192	ምንጮች	N	
+192	ገልጸዋል	V	
+192	።	PUNC	
+193	ባለስልጣኖቹን	N	<UNK-Sን>
+193	ለ10	NUMP	
+193	አመታት	N	
+193	ስናስጠነቅቅ	VP	<UNK-Sቅ>
+193	ነበር	AUX	
+193	ያሉት	VREL	
+193	የ48	NUMP	<UNK-NUM-AFFIX>
+193	አመቱ	N	
+193	አቶ	ADJ	
+193	ታየ	N	<UNK-Pታ>
+193	ወለደአማኑኤል	V	<UNK-Sል>
+193	፣	PUNC	
+193	በአገዛዙ	NP	<UNK-Sዙ>
+193	በኩል	PREP	
+193	ምንም	PRON	
+193	መልስ	N	
+193	ሳይሰጣቸው	N	<UNK-Sው>
+193	መቆየቱን	VN	
+193	ተናግረዋል	V	
+193	።	PUNC	
+194	የኢትዮጵያ	NP	
+194	መንግስት	N	
+194	ለደረሰው	VP	<UNK-Pለ-Sው>
+194	አደጋ	N	
+194	ሙሉ	ADJ	
+194	ለሙሉ	N	<UNK-Sሉ>
+194	ሃላፊነትን	N	<UNK-Sን>
+194	ይወስዳል	V	<UNK-Pይ-Sል>
+194	ሲል	VP	
+194	ያስታወቀው	VREL	
+194	አምነስቲ	N	<UNK-Sቲ>
+194	ኢንተርናሽናል	N	
+194	አደጋውን	N	
+194	ቀድሞ	ADJ	
+194	መከላከል	VN	
+194	ይቻል	V	<UNK-Pይ-Sል>
+194	እንደነበር	VP	
+194	በጉዳዩ	NP	
+194	ዙሪያ	PREP	
+194	ባወጣው	VP	
+194	መግለጫ	N	
+194	አመልክቷል	V	
+194	።	PUNC	
+195	ለአምነስት	NP	<UNK-Pለ-Sት>
+195	ኢንተርናሽናል	N	
+195	አስቀድሞ	V	
+195	ከአደጋው	VP	<UNK-Pከ-Sው>
+195	የተረፉ	VP	<UNK-Sፉ>
+195	የአካባቢው	NP	
+195	ነዋሪዎች	N	
+195	መንግስትን	N	
+195	ተጠያቂ	N	
+195	ያደረጉ	VREL	
+195	ሲሆን	AUX	
+195	፣	PUNC	
+195	ለሃይል	NP	<UNK-Sል>
+195	ማመንጫ	N	<UNK-Pማ>
+195	ግንባታው	N	
+195	ሲካሄድ	VP	
+195	የነበረ	VREL	
+195	የመሬት	NP	
+195	መደልደል	VN	<UNK-Pመ-Sል>
+195	ስራ	N	
+195	የቆሻሻ	NP	<UNK-Sሻ>
+195	ክምሩ	N	<UNK-Sሩ>
+195	እንዲናድ	N	<UNK-Sድ>
+195	ምክንያት	N	
+195	መሆኑን	VN	
+195	ለአዣንስ	N	<UNK-Sስ>
+195	ፍራንስ	N	<UNK-Sስ>
+195	ፕሬስ	N	
+195	አስረድተዋል	V	
+195	።	PUNC	
+196	በሌላ	PRONP	
+196	በኩል	PREP	
+196	አዲስ	ADJ	
+196	አበባ	N	
+196	የሚገኘው	VREL	
+196	የጀርመን	NP	
+196	ኢምባሲ	V	<UNK-Pኢ>
+196	፣	PUNC	
+196	በደረሰው	VP	
+196	ጉዳት	N	
+196	የተሰማውን	NP	<UNK-Pየ-Sን>
+196	ሀዘን	N	
+196	ገልጾ	V	
+196	፣	PUNC	
+196	የአገሪቱና	NPC	<UNK-Pየ-Sና>
+196	የአውሮፓ	NP	
+196	ህብረት	N	
+196	ሰንደቅ	NP	<UNK-Sቅ>
+196	አላማዎች	N	
+196	ዝቅ	N	
+196	ብሎ	V	
+196	እንዲውለበለብ	VP	<UNK-Pእ-Sብ>
+196	አድርጓል	V	
+196	።	PUNC	
+197	አቶ	ADJ	
+197	አዲሱ	N	
+197	ኢኮኖሚው	VP	<UNK-Pኢ-Sው>
+197	በአማካኝ	ADJP	
+197	በየአመቱ	NP	
+197	ከ8	NUMP	
+197	በመቶ	NUMP	
+197	ያላነሱ	ADJP	
+197	እድገት	N	
+197	ቢያስመዘግብም	VP	<UNK-Pቢ-Sም>
+197	፣	PUNC	
+197	በአንድ	NUMP	
+197	በኩል	PREP	
+197	እድገቱ	N	
+197	ቀጣይነት	N	
+197	የሌለውና	NPC	<UNK-Pየ-Sና>
+197	አንድ	NUMCR	
+197	ጊዜ	N	
+197	ከአምስት	NUMP	
+197	በታች	PREP	
+197	ሌላ	PRON	
+197	ጊዜ	N	
+197	ከአስር	NP	<UNK-Pከ-Sር>
+197	በመቶ	NUMP	
+197	በላይ	PREP	
+197	እየወጣ	VREL	<UNK-Sጣ>
+197	አራምባና	NC	<UNK-Pአ-Sና>
+197	ቆቦ	N	<UNK-Sቦ>
+197	በመርገጥ	VP	<UNK-Sጥ>
+197	የሚዋዥቅ	VREL	<UNK-Pየ-Sቅ>
+197	እድገት	N	
+197	ነበር	AUX	
+197	።	PUNC	
+198	አዲስ	ADJ	
+198	ለስልጠና	NPC	<UNK-Pለ-Sና>
+198	የሚመደቡ	NP	<UNK-Sቡ>
+198	መምህራንም	NC	<UNK-Pመ-Sም>
+198	ተሃድሶውን	N	<UNK-Pተ-Sን>
+198	ካልወሰዱ	VP	<UNK-Sዱ>
+198	መመረጥ	VP	<UNK-Sጥ>
+198	እንደማይችሉ	VP	<UNK-Pእ-Sሉ>
+198	በደብዳቤው	NP	
+198	ላይ	PREP	
+198	ተጠቅሷል	V	
+198	።	PUNC	
+199	በሁለቱ	NUMP	
+199	ክልሎች	N	
+199	መካከል	PREP	
+199	ያለ	VREL	
+199	የድንበር	NP	
+199	ይገባኛል	VREL	<UNK-Pይ-Sል>
+199	ጥያቄ	N	
+199	በቦረናና	NPC	<UNK-Pበ-Sና>
+199	ጉጂ	NP	<UNK-Sጂ>
+199	ዞን	N	
+199	የተወሰኑ	VREL	
+199	ቦታዎች	N	
+199	በስተቀር	PREP	
+199	አብዛኞቹ	ADJ	
+199	በህዝብ	NP	
+199	ዉሳኔ	N	<UNK-Sኔ>
+199	የተከለሉ	VREL	<UNK-Pየ-Sሉ>
+199	እንደሆነም	VPC	
+199	ጠቅላይ	ADJ	
+199	ሚኒስትሩ	N	
+199	አክለው	VN	<UNK-Pአ-Sው>
+199	ገልጸዋል	V	
+199	።	PUNC	
+200	የፌደራል	NP	<UNK-Pየ-Sል>
+200	ጠቅላይ	ADJ	
+200	አቃቤ	N	
+200	ህግ	N	
+200	ተከሳሾች	N	
+200	ህገመንግስቱ	N	<UNK-Sቱ>
+200	በሃይል	NP	
+200	ለመናድ	N	<UNK-Sድ>
+200	ተንቀሳቅሰዋል	V	<UNK-Pተ-Sል>
+200	በማለት	VP	
+200	በአራት	NUMP	
+200	ክፍሎች	N	
+200	ባቀረበው	VP	
+200	የክስ	NP	
+200	ቻርጁ	N	<UNK>
+200	አቅርቧል	V	
+200	።	PUNC	
+201	የመንግስት	NP	
+201	ባለስልጣናት	N	
+201	በበኩላቸው	PRONP	
+201	በሃገሪቱ	NP	
+201	ያሉ	VREL	
+201	መምህራን	N	
+201	በአመቱ	NP	
+201	መጀመሪያ	N	
+201	የደሞዝ	NP	
+201	ማስተካከያ	N	
+201	የተደረገላቸው	VREL	
+201	በመሆኑን	NP	<UNK-Pበ-Sን>
+201	በአዲሱ	ADJP	
+201	ማስተካከያ	N	
+201	ሊካተቱ	VP	
+201	አለመቻላቸውን	N	<UNK-Pአ-Sን>
+201	አቶ	ADJ	
+201	ካሳሁን	N	
+201	አክለው	VN	<UNK-Pአ-Sው>
+201	ተናግረዋል	V	
+201	።	PUNC	
+202	የኦጋዴን	NP	
+202	ሕዝብ	N	
+202	ሕክምና	N	
+202	የማግኘት	VREL	<UNK-Pየ-Sት>
+202	መብቱን	N	
+202	ተነፍጎ	V	<UNK-Pተ>
+202	በኢትዮጵያ	NP	
+202	መንግስት	N	
+202	እንዲሞት	VP	<UNK-Pእ-Sት>
+202	እየተደረገ	V	
+202	ነው	AUX	
+202	በማለትም	NPC	<UNK-Pበ-Sም>
+202	ለዓለም	NP	
+202	የጤና	NP	
+202	ድርጅት	N	
+202	የኦጋዴን	NP	
+202	ነጻነት	N	
+202	ግንባር	N	
+202	ሪፖርት	N	
+202	አድርጓል	V	
+202	።	PUNC	
+203	ሜየር	N	<UNK-Sር>
+203	ኮህን	N	<UNK-Sን>
+203	የተባሉ	VREL	
+203	የፓርላማ	NP	
+203	አባል	N	
+203	በጎንደርና	NPC	<UNK-Pበ-Sና>
+203	አዲስ	ADJ	
+203	አበባ	N	
+203	ከተሞች	N	
+203	ባደረጉት	VP	
+203	ጉብኝት	N	
+203	የቤተ	VP	<UNK-Sተ>
+203	እስራዔላውያኑ	NP	<UNK-Sኑ>
+203	ሁኔታ	N	
+203	እጅግ	ADV	
+203	አሳዛኝ	NP	<UNK-Sኝ>
+203	መሆኑንና	NC	
+203	የእስራዔል	NP	
+203	መንግስት	N	
+203	ሊያፍር	N	<UNK-Sር>
+203	የሚገባው	VP	
+203	ነው	AUX	
+203	ሲሉ	VP	
+203	ለጋዜጣው	V	
+203	ገልጸዋል	V	
+203	።	PUNC	
+204	የበልግ	NP	
+204	ዝናብ	N	
+204	ይቀነሳል	V	<UNK-Pይ-Sል>
+204	የሚለ	VP	<UNK-Sለ>
+204	ፍርሃት	N	
+204	መኖሩ	VN	
+204	የተረጂዎቸን	VREL	<UNK-Pየ-Sን>
+204	ቁጥር	N	
+204	እንደሚጨምረው	VP	<UNK-Pእ-Sው>
+204	ተመድ	N	<UNK-Sድ>
+204	አስጠንቅቋል	V	<UNK-Pአ-Sል>
+204	።	PUNC	
+205	ነዋሪነታቸው	N	
+205	በሱዳን	NP	<UNK-Pበ-Sን>
+205	የሆነ	VREL	
+205	ኢትዮጵያውያን	N	
+205	በበኩላቸው	PRONP	
+205	የሃገሪቱ	NP	
+205	የጸጥታ	NP	
+205	ሃይሎች	N	
+205	በተለያዩ	VP	
+205	ጊዜያት	N	
+205	የሚደርሱባቸው	VREL	<UNK-Pየ-Sው>
+205	ወከባና	ADJC	<UNK-Sና>
+205	ኢሰብዓዊ	ADJ	<UNK-Sዊ>
+205	ድርጊት	N	
+205	እየተባባሰ	V	
+205	መምጣቱን	VN	
+205	ሲገልፅ	V	<UNK-Pሲ>
+205	ቆይቷል	V	
+205	።	PUNC	
+206	ሪፖርቱ	N	
+206	አምነስቲ	N	<UNK-Sቲ>
+206	ኢንተርናሽናልን	N	<UNK-Sን>
+206	ዋቢ	N	
+206	በማድረግ	NP	
+206	ከ800	NUMP	
+206	በላይ	PREP	
+206	ዜጎች	N	
+206	መገደላቸውን	VN	
+206	አስፍሯል	V	<UNK-Pአ-Sል>
+206	።	PUNC	
+207	መንግስት	N	
+207	በኦሮሚያ	NP	
+207	ክልል	N	
+207	ሲካሄድ	VP	
+207	ከቆየው	VP	<UNK-Pከ-Sው>
+207	ህዝባዊ	ADJ	
+207	ተቃውሞ	N	
+207	ጋር	PREP	
+207	በተገኛኘ	NP	<UNK-Pበ>
+207	ሰዎች	N	
+207	እንደሞቱ	N	<UNK-Sቱ>
+207	ማረጋገጡ	VP	<UNK-Sጡ>
+207	የሚታወስ	VP	
+207	ነው	AUX	
+207	።	PUNC	
+208	ተመሳሳይ	ADJ	
+208	ጥቃቶች	N	<UNK-Sች>
+208	በባሌ	NP	
+208	ዞን	N	
+208	በስወና	NPC	<UNK-Pበ-Sና>
+208	በመዳ	NP	<UNK-Sዳ>
+208	ወላቡ	N	<UNK-Sቡ>
+208	እና	CONJ	
+208	ባዳዌ	N	<UNK-Pባ>
+208	ስራር	N	<UNK-Sር>
+208	ወረዳዎች	N	
+208	የተፈጸሙ	VREL	
+208	ሲሆን	AUX	
+208	፣	PUNC	
+208	በጉጂ	NP	<UNK-Sጂ>
+208	ዞን	N	
+208	ስር	PREP	
+208	በሚገኙ	VP	
+208	የተለያዩ	VREL	
+208	ቀበሌዎች	N	
+208	ድንበርን	N	<UNK-Sን>
+208	ዘልቀው	VP	
+208	የገቡ	VREL	
+208	የሶማሌ	NP	
+208	ክልል	N	
+208	ልዩ	ADJ	
+208	ሃይሎች	N	
+208	ጉዳት	N	
+208	ማደረሳቸውንም	VN	<UNK-Pማ-Sም>
+208	አመልክቷል	V	
+208	።	PUNC	
+209	የአውሮፓ	NP	
+209	ህብረት	N	
+209	በተያዘው	VP	
+209	የፈረንጆች	NP	
+209	አም	NC	<UNK-Pአ-Sም>
+209	በአለም	NP	
+209	ዙሪያ	PREP	
+209	በተባበሩት	VP	
+209	መንግስታት	N	
+209	የሰብዓዊ	ADJ	<UNK-Sዊ>
+209	መብት	N	
+209	ኮሚሽን	N	
+209	በኩል	PREP	
+209	ልዩ	ADJ	
+209	ትኩረት	N	
+209	እንዲያገኙ	VP	
+209	ያላቸው	VREL	
+209	አጀንዳዎች	N	
+209	በባለ	VP	<UNK-Sለ>
+209	ገፅ	N	<UNK-Pገ>
+209	ሪፖርቱ	N	
+209	የዘረዘረ	VP	<UNK-Sረ>
+209	ሲሆን	AUX	
+209	፣	PUNC	
+209	የኢትዮጵያ	NP	
+209	ጉዳይ	N	
+209	አለመካተቱን	N	<UNK-Pአ-Sን>
+209	ከሪፖርቱም	NP	<UNK-Pከ-Sም>
+209	መረዳት	VN	
+209	ተችሏል	V	
+209	።	PUNC	
+210	የአውሮፓ	NP	
+210	ፓርላማ	N	<UNK-Sማ>
+210	ህብረቱ	N	<UNK-Sቱ>
+210	በኢትዮጵያ	NP	
+210	የሰብዓዊ	ADJ	<UNK-Sዊ>
+210	መብት	N	
+210	ሁኔታ	N	
+210	ላይ	PREP	
+210	ጠንካራ	ADJ	
+210	ዕርምጃን	N	<UNK-Pእ-Sን>
+210	እንዲወስድ	VP	
+210	ጥያቄን	N	<UNK-Sን>
+210	ሲያቀርብ	VP	
+210	ቆይቷል	V	
+210	።	PUNC	
+211	የፕራይቬታይዜሽኙ	VP	<UNK-Sኙ>
+211	ሒደት	N	
+211	ከሚተችባቸው	VP	<UNK-Pከ-Sው>
+211	መንገዶች	N	
+211	አንዱ	NUMCR	
+211	ድርጅቶቹ	N	
+211	የይስሙላ	N	<UNK-Sላ>
+211	ጨረታ	N	
+211	በማውጣት	NP	
+211	ለሥርዓቱ	NP	<UNK-Pለ-Sቱ>
+211	ቅርበት	N	
+211	ያላቸው	VREL	
+211	ግለሰቦችና	NC	
+211	ተቋማት	N	
+211	በግዥ	NP	
+211	ስም	N	
+211	እንዲወስዱዋቸው	VP	<UNK-Pእ-Sው>
+211	መደረጉ	VN	
+211	አንዱ	PRON	
+211	ነው	AUX	
+211	።	PUNC	
+212	ኢትዮጵያን	N	
+212	ጨምሮ	V	
+212	በሰብ	NP	<UNK-Sብ>
+212	ሰሃራ	N	<UNK-Sራ>
+212	አፍሪካ	N	
+212	ባሉ	VP	
+212	ሃገራት	N	<UNK-Sት>
+212	የኤሌክትሪክ	NP	
+212	ማመንጫ	N	<UNK-Pማ>
+212	ፕሮጄክቶች	N	<UNK-Sች>
+212	ቢከናወኑም	VPC	<UNK-Pቢ-Sም>
+212	አሁንም	ADV	
+212	ድረስ	PREP	
+212	በመቶ	NUMP	
+212	ሚሊዮን	NUMCR	
+212	የሚቆጠሩ	VREL	
+212	ሰዎች	N	
+212	መሰረታዊ	ADJ	
+212	የሚባለውን	NP	<UNK-Pየ-Sን>
+212	አገልግሎት	N	
+212	እንደማያገኙ	VP	<UNK-Sኙ>
+212	ዘጋርዲያን	N	<UNK-Sን>
+212	ጋዜጣ	N	
+212	የአለም	NP	
+212	ባንክ	N	
+212	ሪፖርትን	N	<UNK-Sን>
+212	ጠቅሶ	V	
+212	አስነብቧል	V	<UNK-Pአ-Sል>
+212	።	PUNC	
+213	አንዳንድ	PRON	
+213	ከቦታቸው	VP	<UNK-Pከ-Sው>
+213	እንዲሱ	VP	<UNK-Sሱ>
+213	የታዘዙ	VP	<UNK-Sዙ>
+213	ነዋሪዎች	N	
+213	ከ40	NUMP	
+213	አመታት	N	
+213	በላይ	PREP	
+213	ለአዲስ	N	<UNK-Sስ>
+213	አበባ	N	
+213	መስተዳደር	N	
+213	ግብር	N	<UNK-Sር>
+213	ሲገብሩ	VP	<UNK-Sሩ>
+213	መኖራቸውን	VN	
+213	ይገልጻሉ	V	<UNK-Pይ-Sሉ>
+213	።	PUNC	
+214	ይህንኑ	PRON	
+214	አዲስ	ADJ	
+214	ግጭት	N	
+214	ተከትሎ	V	
+214	ሪክ	NP	<UNK-Sክ>
+214	ማቻር	N	<UNK-Sር>
+214	ከሃገሪቱ	NP	
+214	በመኮብለል	NP	<UNK-Pበ-Sል>
+214	በደቡብ	NP	
+214	አፍሪካ	N	
+214	የሚገኙ	VREL	
+214	ሲሆን	AUX	
+214	፣	PUNC	
+214	የሰላም	NP	
+214	አደራዳሪ	N	<UNK-Sሪ>
+214	ሃገር	N	
+214	የነበረችው	VREL	<UNK-Pየ-Sው>
+214	ኢትዮጵያ	N	
+214	ማቻር	N	<UNK-Sር>
+214	ወደ	PREP	
+214	ሃገሯ	N	<UNK-Pሀ>
+214	እንዳይገቡ	VREL	
+214	እገዳን	N	<UNK-Pእ-Sን>
+214	ጥላ	N	
+214	ትገኛለች	V	
+214	።	PUNC	
+215	የሃገሪቱ	NP	
+215	የውጭ	NP	
+215	ጉዳይ	N	
+215	ሚኒስትር	N	
+215	ቦሪስ	N	<UNK-Sስ>
+215	ጆንሰን	N	<UNK-Sን>
+215	መስሪያ	N	
+215	ቤታቸው	N	
+215	ድጋፍን	N	<UNK-Sን>
+215	ለምን	NP	<UNK-Pለ-Sን>
+215	እንደቀጠለ	VREL	<UNK-Sለ>
+215	ማብራሪያ	N	
+215	እንዲሰጡ	VP	
+215	የሰብዓዊ	ADJ	<UNK-Sዊ>
+215	መብት	N	
+215	ተሟጋች	N	<UNK-Pተ-Sች>
+215	ድርጅቱ	N	
+215	ምክትል	ADJ	
+215	ሃላፊ	N	
+215	ሃሪየት	N	<UNK-Sት>
+215	ማክኩሎች	N	<UNK-Sች>
+215	መጠየቃቸውን	VN	
+215	የተሰኘ	VREL	
+215	ጋዜጣ	N	
+215	ዘግቧል	V	
+215	።	PUNC	
+216	ይኸው	PRON	
+216	ፕሮጄክት	N	<UNK-Sት>
+216	ብሪታኒያ	NP	<UNK-Sያ>
+216	ጥያቄን	N	<UNK-Sን>
+216	ሊያስነሱ	VP	<UNK-Sሱ>
+216	በሚችሉ	VP	
+216	የመብት	NP	
+216	ጥሰቶች	N	<UNK-Sች>
+216	ውስጥ	PREP	
+216	ተሳታፊ	N	
+216	እንድትሆን	N	<UNK-Pእ-Sን>
+216	የማድረግ	NP	
+216	አደጋ	N	
+216	እንዳለውም	VREL	
+216	የፓርላማ	NP	
+216	አባላት	N	
+216	ስጋታቸውን	N	<UNK-Pስ-Sን>
+216	አቅርበዋል	V	
+216	።	PUNC	
+217	በጋምቤላ	NP	
+217	ክልል	N	
+217	መሬት	N	
+217	የተረከቡ	VP	<UNK-Sቡ>
+217	ባለሃብቶች	N	
+217	ሺ	NUMCR	
+217	ሄክታር	N	
+217	መሬት	N	
+217	ለማልማት	NP	
+217	የወሰዱ	VREL	
+217	ሲሆን	VP	
+217	በአሁኑ	NP	
+217	ወቅት	N	
+217	መልማት	VN	
+217	የሚጠበቅበት	VREL	
+217	ሺ	NUMCR	
+217	ሄክታር	N	
+217	መሬት	N	
+217	ነበር	AUX	
+217	።	PUNC	
+218	የተወሰኑ	NP	
+218	ቁስለኞች	N	<UNK-Sች>
+218	ወደ	PREP	
+218	ሆስፒታን	N	<UNK-Sን>
+218	ተወስደዋል	V	<UNK-Pተ-Sል>
+218	።	PUNC	
+219	በኢትዮጵያ	NP	
+219	ስላለው	VP	
+219	ወቅታዊ	ADJ	
+219	የፖለቲካ	NP	
+219	ሁኔታ	N	
+219	ለሃገሪቱ	NP	
+219	ፓርላማ	N	<UNK-Sማ>
+219	ንግግርን	N	<UNK-Sን>
+219	ያቀረቡት	VREL	
+219	የፓርላማ	NP	
+219	አባሉ	N	<UNK-Sሉ>
+219	እንደርስ	VP	<UNK-Pእ-Sስ>
+219	አስተርበርግ	V	<UNK-Sግ>
+219	፣	PUNC	
+219	የስዊድን	NP	
+219	መንግስትና	NC	
+219	የአለም	NP	
+219	አቀፍ	N	
+219	ማህብረሰብ	NP	<UNK-Sብ>
+219	በኢትዮጵያ	NP	
+219	በመፈጸም	VP	
+219	ላይ	PREP	
+219	ይገኛል	V	
+219	ላሉት	VP	
+219	የሰብዊ	ADJ	<UNK-Sዊ>
+219	መብት	N	
+219	ጥሰቶች	N	<UNK-Sች>
+219	ትኩረትን	N	<UNK-Pት-Sን>
+219	እንዲሰጡም	VP	<UNK-Pእ-Sም>
+219	አሳስበዋል	V	
+219	።	PUNC	
+220	ከኔዘርላንድ	NP	<UNK-Sድ>
+220	ኩባንያ	N	
+220	በተጨማሪ	NP	
+220	የሃዋሳ	N	<UNK-Sሳ>
+220	የግብርና	NP	
+220	ልማት	N	
+220	ድርጅት	N	
+220	በተመሳሳይ	ADJP	
+220	መልኩ	N	
+220	ከመንግስት	NP	
+220	የተገባለት	VREL	<UNK-Pየ-Sት>
+220	የካሳ	N	<UNK-Sሳ>
+220	ክፍያ	N	
+220	ተግባራዊ	ADJ	
+220	አለመደረጉን	N	<UNK-Pአ-Sን>
+220	አስመልክቶ	V	
+220	ለጠቅላይ	ADJP	
+220	ሚኒስትር	N	
+220	ጽ/ቤት	N	<UNK-Sት>
+220	አቤቱታ	N	
+220	ማቅረቡን	VN	
+220	ለመረዳት	VP	
+220	ተችሏል	V	
+220	።	PUNC	
+221	የሶማሊ	NP	<UNK-Pየ>
+221	ክልልን	N	
+221	ልዩ	ADJ	
+221	ሃይል	N	
+221	እየመሩ	VP	<UNK-Pእ-Sሩ>
+221	ወደ	PREP	
+221	ኦሮምያ	NP	<UNK-Sያ>
+221	ክልል	N	
+221	ከገቡት	VP	
+221	አዛዦች	N	<UNK-Pአ-Sች>
+221	መካከል	PREP	
+221	አንደኛው	NUMOR	
+221	በቅጽል	NP	<UNK-Pበ-Sል>
+221	ስሙ	N	
+221	ደቂ	N	<UNK-Pደ>
+221	ላባጎሌ	N	<UNK-Sሌ>
+221	የሚባለው	VREL	
+221	የሶማሊ	NP	<UNK-Pየ>
+221	ክልል	N	
+221	ፕሬዚዳንት	N	
+221	የእህት	VREL	<UNK-Pየ-Sት>
+221	ልጅ	N	
+221	ሲሆን	VP	
+221	እሱና	VPC	<UNK-Pእ-Sና>
+221	ሌላ	PRON	
+221	አንድ	NUMCR	
+221	የጦር	NP	
+221	አዛዥ	N	
+221	ለሁለት	NUMP	
+221	ቀናት	N	
+221	በተደረገው	VP	
+221	ውጊያ	N	<UNK-Sያ>
+221	መገደላቸውን	VP	
+221	ምንጮች	N	
+221	ገልጸዋል	V	
+221	።	PUNC	
+222	የሃይል	NP	
+222	ማመንጫው	N	<UNK-Sው>
+222	ስራ	N	
+222	መጀመር	VN	
+222	እና	CONJ	
+222	በተጓዳኝ	NP	
+222	እየተካሄደ	V	
+222	ያለ	VREL	
+222	የመስኖ	NP	
+222	ስራ	N	
+222	የወንዙ	VP	<UNK-Sዙ>
+222	ውሃ	N	
+222	መጠን	N	
+222	እንዲቀንስ	VP	
+222	በማድረግ	NP	
+222	በዙሪያው	VP	<UNK-Pበ-Sው>
+222	በሚኖሩ	NP	<UNK-Pበ-Sሩ>
+222	ሰዎች	N	
+222	ላይ	PREP	
+222	ከፍተኛ	ADJ	
+222	ተፅዕኖን	N	<UNK-Pተ-Sን>
+222	ሊያሳድር	N	<UNK-Sር>
+222	እንደሚችል	VP	
+222	ሂውማን	N	<UNK-Sን>
+222	ራይትስ	N	<UNK-Sስ>
+222	ዎች	N	<UNK-Sች>
+222	ስጋቱን	N	<UNK-Pስ-Sን>
+222	ገልጿል	V	
+222	።	PUNC	
+223	የአማራ	NP	
+223	ተወላጅ	N	
+223	የደህንነት	NP	
+223	አባላት	N	
+223	ለመታገዳቸው	VP	<UNK-Pለ-Sው>
+223	ምክንያት	N	
+223	ሆኖ	V	
+223	የቀረበባቸው	VREL	<UNK-Pየ-Sው>
+223	በክልሉ	NP	
+223	ስላለው	VP	
+223	የጸጥታ	NP	
+223	ሁኔታ	N	
+223	በየጊዜው	NP	
+223	ሪፖርት	N	
+223	አያቀርቡም	V	<UNK-Pአ-Sም>
+223	፣	PUNC	
+223	በክልሉ	NP	
+223	የሚፈጸሙ	VREL	
+223	ጥቃቶችን	N	<UNK-Sን>
+223	እያወቁ	VP	<UNK-Sቁ>
+223	እንዳላወቁ	VP	<UNK-Sቁ>
+223	ሆነው	V	
+223	ያልፋሉ	VP	<UNK-Sሉ>
+223	እንዲሁም	PRONP	
+223	የሚሰጣቸውን	VREL	
+223	የክትትል	NP	<UNK-Pየ-Sል>
+223	ስራ	N	
+223	በአግባቡ	NP	
+223	መስራት	VN	
+223	አይችሉም	V	<UNK-Pአ-Sም>
+223	የሚል	VREL	
+223	ነው	AUX	
+223	።	PUNC	
+224	በኢትዮጵያ	NP	
+224	ተከታታይ	ADJ	
+224	እድገት	N	
+224	ተመዘገበ	V	<UNK-Pተ>
+224	እየተባለ	VP	<UNK-Sለ>
+224	በህወሃት/ኢህአዴግ	NP	<UNK-Sግ>
+224	አገዛዝ	N	
+224	በእየለቱ	NP	<UNK-Pበ-Sቱ>
+224	ቢለፈፍም	VP	<UNK-Pቢ-Sም>
+224	፣	PUNC	
+224	የአረብ	NP	
+224	አገራትን	N	<UNK-Pአ-Sን>
+224	ጨምሮ	V	
+224	ወደ	PREP	
+224	ተለያዩ	ADJ	
+224	የአለም	NP	
+224	ክፍሎች	N	
+224	የሚሰደዱ	VP	<UNK-Sዱ>
+224	ኢትዮጵያውያን	N	
+224	ቁጥራቸው	N	
+224	ከመቀነስ	N	<UNK-Sስ>
+224	ይለቅ	NP	<UNK-Sቅ>
+224	ሲጨምር	N	<UNK-Sር>
+224	ይታያል	V	
+224	።	PUNC	
+225	በዚሁ	PRONP	
+225	ስፍራ	N	
+225	የሚገኙት	VREL	
+225	ተቀናሽ	N	
+225	ወታደሮች	N	
+225	በአንድ	NUMP	
+225	አርብቶ	N	
+225	አደር	N	<UNK-Sር>
+225	ላይ	PREP	
+225	የፈጸሙት	VREL	<UNK-Pየ-Sት>
+225	ድብደባ	N	
+225	አለመግባባትን	N	<UNK-Pአ-Sን>
+225	ቀስቅሶ	N	<UNK-Sሶ>
+225	የመከላከያ	NP	
+225	ሰራዊት	N	
+225	አባላት	N	
+225	በከፈቱት	NP	<UNK-Pበ-Sት>
+225	ተኩስ	N	<UNK-Sስ>
+225	ሁለቱ	NUMCR	
+225	ሊሞቱ	N	<UNK-Sቱ>
+225	መቻላቸውን	VN	
+225	ሃላፊው	N	
+225	ከኢሳት	NP	<UNK-Pከ-Sት>
+225	ጋር	PREP	
+225	ባደረጉት	VP	
+225	ቃለምልልስ	N	<UNK-Sስ>
+225	አስረድተዋል	V	
+225	።	PUNC	
+226	የክልሉ	NP	
+226	የኮሚኒኬሽን	VREL	<UNK-Pየ-Sን>
+226	ቢሮ	N	
+226	ሃላፊ	N	
+226	የሆኑት	VREL	
+226	አቶ	ADJ	
+226	አዲሱ	ADJ	
+226	አረጋ	N	<UNK-Sጋ>
+226	በግጭቱ	NP	<UNK-Pበ-Sቱ>
+226	የሚሳተፉ	VREL	
+226	በመንግስት	NP	
+226	መዋቅር	N	
+226	ውስጥ	PREP	
+226	የተሰገሰጉ	VP	<UNK-Sጉ>
+226	እንዳሉ	VP	
+226	ሊታወቅ	VP	<UNK-Sቅ>
+226	ይገባል	V	
+226	ሲሉ	VP	
+226	በሳምንቱ	NP	<UNK-Pበ-Sቱ>
+226	መገባደጃ	N	<UNK-Sጃ>
+226	ለመንግስት	NP	
+226	መገናኛ	N	
+226	ብዙሃን	N	
+226	አስታውቀዋል	V	
+226	።	PUNC	
+227	በሁለቱ	NUMP	
+227	ክልሎች	N	
+227	ተቀስቅሶ	V	
+227	የነበረን	VREL	<UNK-Pየ-Sን>
+227	የይዞታ	N	<UNK-Sታ>
+227	ይገባኛል	V	<UNK-Pይ-Sል>
+227	ጥያቄ	N	
+227	በ1997	NUMP	
+227	አም	N	<UNK-Pአ-Sም>
+227	ህዝበ	N	<UNK-Pህ>
+227	ውሳኔ	N	
+227	ተካሄዶ	N	<UNK-Sዶ>
+227	እንደነበር	VP	
+227	ያወሱት	VREL	<UNK-Pያ-Sት>
+227	ሃላፊው	N	
+227	የአስተዳደር	NP	
+227	ወሰን	N	
+227	ማካለል	VN	
+227	ያልተደረገባቸው	VREL	<UNK-Pያ-Sው>
+227	ቀበሌዎች	N	
+227	የማካለል	VREL	<UNK-Pየ-Sል>
+227	ስራ	N	
+227	እንደሚካሄድባቸው	VP	<UNK-Pእ-Sው>
+227	ይፋ	N	
+227	አድርገዋል	V	
+227	።	PUNC	
+228	ሁለት	NUMCR	
+228	ታዋቂ	ADJ	
+228	የህግ	NP	
+228	አካላትን	N	
+228	ይዞ	V	
+228	ኪዳኔ	N	
+228	በሚል	VP	
+228	መጠሪያ	N	
+228	የቀረቡ	VREL	
+228	ከሳሽን	NP	<UNK-Pከ-Sን>
+228	የወከለው	VREL	<UNK-Pየ-Sው>
+228	ድርጅቱ	N	
+228	በደምበኛው	NP	<UNK-Pበ-Sው>
+228	ላይ	PREP	
+228	የተፈጸመው	VREL	
+228	ድርጊት	N	
+228	ከተጠያቂነት	NP	
+228	የማያስመልጥ	N	<UNK-Sጥ>
+228	ለመሆኑ	VP	<UNK-Sኑ>
+228	በህግ	NP	
+228	ባለሙያዎች	N	
+228	ዘንድ	PREP	
+228	ለይግባኝ	VP	<UNK-Sኝ>
+228	ፍርድ	N	
+228	ቤቱ	N	
+228	ማብራሪያ	N	
+228	መቅረብ	VN	
+228	ይገልጻል	V	<UNK-Pይ-Sል>
+228	።	PUNC	
+229	በሃገሪቱ	NP	
+229	በተደጋጋሚ	NP	
+229	በድርቅ	NP	
+229	አደጋ	N	
+229	የመመታት	VREL	<UNK-Pየ-Sት>
+229	ዕጣ	N	<UNK-Sጣ>
+229	ቢኖራትም	VP	<UNK-Pቢ-Sም>
+229	፣	PUNC	
+229	የሚደርሱ	VREL	
+229	ጉዳቶች	N	<UNK-Sች>
+229	ግን	CONJ	
+229	በአግባቡ	NP	
+229	ሊታወቅ	NP	<UNK-Sቅ>
+229	አለመቻላቸውን	N	<UNK-Pአ-Sን>
+229	ተመድ	N	<UNK-Sድ>
+229	ጥናቱን	N	
+229	ዋቢ	N	
+229	በማድረግ	NP	
+229	በኢትዮጵያ	NP	
+229	የድርቅ	NP	
+229	ሁኔታ	N	
+229	ላይ	PREP	
+229	ባወጣው	VP	
+229	ሪፖርት	N	
+229	አስፍሯል	V	<UNK-Pአ-Sል>
+229	።	PUNC	
+230	መድረክ	N	
+230	መሪው	N	
+230	በቁጣ	V	<UNK-Sጣ>
+230	፣	PUNC	
+230	ይህንን	PRON	
+230	ጥያቄ	N	
+230	የጠየቅኸው	VREL	<UNK-Pየ-Sው>
+230	ሰው	N	
+230	በቀ	VP	<UNK-Sቀ>
+230	ግንዛቢ	N	<UNK-Sቢ>
+230	ስለሌለህ	N	<UNK-Sህ>
+230	ነው	AUX	
+230	፣	PUNC	
+230	ስትደራጅ	NP	<UNK-Sጅ>
+230	ያን	VREL	<UNK-Pያ-Sን>
+230	ጊዜ	N	
+230	ይገባሃል	V	<UNK-Pይ-Sል>
+230	በማለት	VP	
+230	ለጠያቂው	NP	<UNK-Pለ-Sው>
+230	መልስ	N	
+230	ሰጥተዋል	V	
+230	።	PUNC	
+231	በኢትዮጵያ	NP	
+231	መንግስት	N	
+231	ድጋፍ	N	
+231	ለማግኘትና	NPC	
+231	በሶማሊያ	NP	
+231	መንግስት	N	
+231	ውስጥ	PREP	
+231	ስልጣን	N	
+231	ለመያዝ	NP	
+231	የሚፈልጉ	VREL	
+231	የሃገሪቱ	NP	
+231	ባለሃብቶች	N	
+231	ለእኚሁ	NP	<UNK-Pለ>
+231	ወታደራዊ	ADJ	
+231	መኮንን	N	
+231	የገንዘብ	NP	
+231	ጉርሻን	N	<UNK-Sን>
+231	እንደሚያቀርቡም	VP	<UNK-Pእ-Sም>
+231	ተመልክቷል	V	
+231	።	PUNC	
+232	ባለፈው	NP	
+232	ሳምንት	N	
+232	የፌዴራል	NP	
+232	መንግስት	N	
+232	የኦሮሚያ	NP	
+232	ክልልን	N	
+232	ከሶማሌ	NP	
+232	ክልል	N	
+232	ጋር	PREP	
+232	በሚያዋስኑ	VP	<UNK-Sኑ>
+232	አካባቢዎች	N	
+232	ግጭት	N	
+232	ተቀስቅሶ	V	
+232	በሰው	NP	
+232	ህይወትና	NC	
+232	በንብረት	NP	<UNK-Pበ-Sት>
+232	ላይ	PREP	
+232	ጉዳት	N	
+232	መድረሱን	VN	
+232	እንደገለጸ	V	<UNK-Pእ>
+232	መዘገባችን	VN	<UNK-Pመ-Sን>
+232	ይታወሳል	V	
+232	።	PUNC	
+233	የኢትዮጵያ	NP	
+233	፣	PUNC	
+233	ቻይና	N	
+233	፣	PUNC	
+233	ሆንግ	NP	<UNK-Sግ>
+233	ኮንግ	N	<UNK-Sግ>
+233	፣	PUNC	
+233	ሞዛምቢክ	NP	<UNK-Sክ>
+233	ፊሊፒንስ	N	<UNK-Sስ>
+233	፣	PUNC	
+233	ቱርክ	NP	<UNK-Sክ>
+233	፣	PUNC	
+233	ደቡብ	ADJ	
+233	ሱዳን	N	
+233	፣	PUNC	
+233	ዛምቢያ	NP	<UNK-Sያ>
+233	፣	PUNC	
+233	እና	CONJ	
+233	ፖላንድ	NP	<UNK-Sድ>
+233	ደግሞ	PREP	
+233	ባለፈው	VP	
+233	አመት	N	
+233	የሰብዓዊ	ADJ	<UNK-Sዊ>
+233	መብት	N	
+233	አያያዛቸውና	NC	<UNK-Pአ-Sና>
+233	የዴሞክራሲ	NP	
+233	ስርዓታቸው	VP	<UNK-Pስ-Sው>
+233	ማሽቆልቆልን	VN	<UNK-Pማ-Sን>
+233	ካስመዘገቡ	VP	<UNK-Sቡ>
+233	ሃገራት	N	<UNK-Sት>
+233	መካከል	PREP	
+233	ዋነኞቹ	N	<UNK-Sቹ>
+233	መሆናቸውን	VN	
+233	የሰብዓዊ	ADJ	<UNK-Sዊ>
+233	መብት	N	
+233	ተሟጋች	N	<UNK-Pተ-Sች>
+233	ድርጅቱ	N	
+233	በሪፖርቱ	NP	
+233	አስፍሯል	V	<UNK-Pአ-Sል>
+233	።	PUNC	
+234	በዚሁ	PRONP	
+234	ጥቃት	N	
+234	በትንሹ	VP	<UNK-Sሹ>
+234	ስምንት	NUMCR	
+234	ተሳፋሪዎች	N	<UNK-Pተ-Sች>
+234	ጉዳት	N	
+234	ደርሶባቸው	N	<UNK-Sው>
+234	እንደነበርም	VP	
+234	ፖሊስ	N	
+234	በወቅቱ	NP	
+234	ገልጿል	V	
+234	።	PUNC	
+235	በአሁኑ	NP	
+235	ወቅት	N	
+235	ወደ	PREP	
+235	የሚጠጉ	VREL	
+235	ሃገራት	N	<UNK-Sት>
+235	ለሰሃራ	NP	<UNK-Sራ>
+235	ሪፐብሊክ	N	
+235	ዕውቅናን	N	<UNK-Pእ-Sን>
+235	ቢሰጡም	VPC	<UNK-Pቢ-Sም>
+235	የተባበሩት	ADJP	
+235	መንግስታት	N	
+235	ድርጅት	N	
+235	ግዛቲቱን	N	<UNK-Sን>
+235	እንደሃገር	VP	<UNK-Pእ-Sር>
+235	ሳይቀበል	V	<UNK-Sል>
+235	ቀርቷል	V	
+235	።	PUNC	
+236	ከዚህ	PRONP	
+236	እርዳታ	N	
+236	ውስጥ	PREP	
+236	ሚሊዮን	NUMCR	
+236	ዶላር	N	
+236	ለስደተኞች	NP	<UNK-Pለ-Sች>
+236	እገዛ	N	
+236	ይውላል	V	
+236	።	PUNC	
+237	ዩኒሴፍ	N	
+237	በበኩሉ	PRONP	
+237	በምስራቅ	NP	
+237	ኢትዮጵያ	N	
+237	ካለው	VP	
+237	የርሃብ	NP	<UNK-Sብ>
+237	አደጋ	N	
+237	በተጨማሪ	NP	
+237	የምግብ	NP	
+237	እጥረት	N	
+237	ያጋጠማቸው	VREL	<UNK-Pያ-Sው>
+237	ሶማሊዊያን	N	<UNK-Sን>
+237	ዜጎች	N	
+237	ድንበር	N	
+237	እየጣሱ	VP	<UNK-Sሱ>
+237	መፍለስ	N	<UNK-Sስ>
+237	መጀመራቸውን	VN	
+237	ጥቅሷል	V	<UNK-Sል>
+237	።	PUNC	
+238	የዚምባብዌ	NP	<UNK-Pየ>
+238	ፖሊስ	N	
+238	ሁሉም	PRON	
+238	ኢትዮጵያውያን	N	
+238	የጉዞ	NP	
+238	ሰነድ	N	
+238	እንደሌላቸው	VP	
+238	ገልጿል	V	
+238	።	PUNC	
+239	ለህብረቱ	NP	<UNK-Pለ-Sቱ>
+239	ልዩ	ADJ	
+239	የመሪዎች	NP	<UNK-Pየ-Sች>
+239	ጉባዔ	N	
+239	ወደ	PREP	
+239	አዲስ	ADJ	
+239	አበባ	N	
+239	በመግባት	NP	
+239	ላይ	PREP	
+239	ካሉ	VP	
+239	የሃገራት	VREL	<UNK-Pየ-Sት>
+239	መሪዎች	N	
+239	በተጨማሪ	NP	
+239	የአፍሪካ	NP	
+239	ውጭ	N	
+239	ጉዳይ	N	
+239	ሚኒስትሮች	N	
+239	ቅድመ	N	
+239	የመሪዎች	NP	<UNK-Pየ-Sች>
+239	ጉባዔን	N	
+239	እያካሄዱ	V	
+239	እንደሆነም	VPC	
+239	የአፍሪካ	NP	
+239	ህብረት	N	
+239	ኮሚሽን	N	
+239	አስታውቋል	V	
+239	።	PUNC	
+240	ጥር	N	
+240	፲፱	NUMP	<UNK-NUM-AFFIX>
+240	አሥራ	N	<UNK-Sራ>
+240	ዘጠኝ	NUMCR	
+240	)	PUNC	<UNK-PUNCT>
+240	ቀን	N	
+240	፳፻፱	NUMP	<UNK-NUM-AFFIX>
+240	ዓ/ም	N	<UNK-Pአ-Sም>
+240	ኢሳት	VP	<UNK-Pኢ-Sት>
+240	ዜና	N	
+240	በሕገወጥ	VP	<UNK-Sጥ>
+240	መንገድ	N	
+240	ወደ	PREP	
+240	ዛንቢያ	N	<UNK-Sያ>
+240	ገብተዋል	V	
+240	ያላቸውን	VREL	
+240	በእስር	NP	
+240	ላይ	PREP	
+240	የነበሩ	VREL	
+240	ኢትዮጵያዊያን	N	
+240	ስደተኞችን	N	
+240	ወደ	PREP	
+240	ትውልድ	N	
+240	አገራቸው	N	
+240	እንዲመለሱ	VP	
+240	ማድረጉን	VN	
+240	የአገሪቱ	NP	
+240	የስደተኞች	NP	
+240	ባለስልጣን	N	
+240	መስሪያ	N	
+240	ቤት	N	
+240	አስታውቋል	V	
+240	።	PUNC	
+241	በመስኖ	NP	
+241	የማልማት	NP	
+241	ባህላችንን	N	<UNK-Sን>
+241	በማሳደግ	NP	
+241	ምርታማነትን	N	
+241	እንጨምርበደራ	NP	<UNK-Sራ>
+241	ወረዳ	N	
+241	በ2009	NUMP	<UNK-NUM-AFFIX>
+241	ዓ	N	<UNK-Pአ>
+241	ም	N	<UNK-Sም>
+241	1	NUMCR	
+241	9	NUMCR	
+241	ሚሊየን	NUMCR	
+241	ኩንታል	N	
+241	ምርት	N	
+241	በመስኖ	NP	
+241	ለማምረት	NP	
+241	በእቅድ	N	
+241	ተይዞ	VP	
+241	1	NUMCR	
+241	8	NUMCR	
+241	ሚሊየን	NUMCR	
+241	ኩንታል	N	
+241	ምርት	N	
+241	ማግኘት	VN	
+241	ተችሏል	V	
+241	።	PUNC	
+242	ለችግሩ	NP	
+242	መከሰት	N	<UNK-Pመ-Sት>
+242	ምክንያት	N	
+242	ህብረተሰቡ	N	
+242	በመሆኑ	NP	
+242	የግንዛቤ	NP	
+242	ፈጠራ	N	
+242	ስራ	N	
+242	መስራት	VN	
+242	እንዳለብን	VP	<UNK-Pእ-Sን>
+242	ገልፀው	V	
+242	።	PUNC	
+243	ዘመን	N	
+243	ሆነላቸው	V	<UNK-Sው>
+243	፣	PUNC	
+243	ዘመን	N	
+243	ወጣላቸው	V	<UNK-Sው>
+243	፤	PUNC	
+243	ወይም	CONJ	
+243	እድሜ	N	
+243	ልካቸውን	N	<UNK-Sን>
+243	ያው	VREL	<UNK-Pያ-Sው>
+243	ናቸው	AUX	
+243	፤	PUNC	
+243	መባሉ	VP	<UNK-Sሉ>
+243	የሌሎች	PRONP	
+243	ንፍገትና	NC	<UNK-Sና>
+243	ችሮታ	N	<UNK-Sታ>
+243	ሳይሆን	VP	
+243	እኛ	ADJ	<UNK-Sኛ>
+243	ለዘመን	N	<UNK-Pለ-Sን>
+243	የሰጠነው	VREL	<UNK-Pየ-Sው>
+243	መሻት	N	<UNK-Pመ-Sት>
+243	ምላሽ	N	
+243	እንደሆነ	VP	
+243	አስረድተዋል	V	
+243	።	PUNC	
+244	ከተማ	N	
+244	አስተዳደሩ	N	
+244	የመብራት	VREL	<UNK-Pየ-Sት>
+244	ችግሩን	N	
+244	እንደፈታ	N	<UNK-Sታ>
+244	ሁሉ	PRON	
+244	ደረጃውን	N	
+244	የጠበቀ	VREL	
+244	መንግድና	NC	<UNK-Pመ-Sና>
+244	አስተማማኝ	ADJ	
+244	የውሃ	NP	
+244	አቅርቦቱን	N	
+244	እንዲያሟላ	N	<UNK-Sላ>
+244	ጠይቀዋል	V	
+244	።	PUNC	
+245	8	NUMCR	
+245	ባለሃብቶች	N	
+245	ባለኮከብ	NP	<UNK-Sብ>
+245	ሆቴል	N	
+245	ለመገንባት	NP	
+245	ፕሮጀክት	N	
+245	አቅርበው	V	
+245	እንዲፈቀድ	VP	<UNK-Sድ>
+245	ለክልሉ	NP	
+245	መላኩን	VN	
+245	ያነሱት	VREL	<UNK-Pያ-Sት>
+245	ላፊው	N	<UNK-Sው>
+245	ሌሎች	ADJ	
+245	ባላሃብቶች	N	<UNK-Sች>
+245	50	NUMCR	
+245	ፕሮጀክቶች	N	
+245	በማቀረብ	NP	<UNK-Sብ>
+245	መሬት	N	
+245	እንዲሰጣቸው	VP	
+245	በመጠባበቅ	NP	
+245	ላይ	PREP	
+245	ናቸው	AUX	
+245	።	PUNC	
+246	በዚህ	PRONP	
+246	የተነሣ	VREL	
+246	የሃይማኖቱ	NP	<UNK-Pየ-Sቱ>
+246	ተከታዮች	N	
+246	ወርሃ	N	<UNK-Pወ>
+246	ጳጉሜን	N	<UNK-Sን>
+246	በጾም	NP	<UNK-Pበ-Sም>
+246	፣	PUNC	
+246	በጸሎትና	NPC	<UNK-Pበ-Sና>
+246	በሱባዔ	NP	<UNK-Pበ>
+246	ያሳልፏታል	V	<UNK-Pያ-Sል>
+246	።	PUNC	
+247	እስከ	PREP	
+247	ዘመነ	N	
+247	ምፅዓት	N	<UNK-Sት>
+247	እነዚህ	PRON	
+247	ስፍራዎች	N	
+247	ክፍት	ADJ	
+247	ናቸው	AUX	
+247	።	PUNC	
+248	የጥንት	NP	<UNK-Pየ-Sት>
+248	ግብጻዊያን	N	<UNK-Sን>
+248	በአባይ	NP	
+248	ወንዝ	N	
+248	አቅራቢያ	N	<UNK-Sያ>
+248	የሚገኙ	VREL	
+248	የእርሻ	NP	
+248	መሬቶች	N	<UNK-Pመ-Sች>
+248	ለምነት	N	
+248	እና	CONJ	
+248	ምርታማነት	N	
+248	እንዲጨምር	VP	
+248	በሚል	VP	
+248	የተለያዩ	VREL	
+248	ሀይማኖታዊ	ADJ	
+248	ክንዋኔዎችን	N	<UNK-Sን>
+248	ይፈፅማሉ	V	<UNK-Pይ-Sሉ>
+248	።	PUNC	
+249	በበጎ	ADJP	
+249	ፈቃድ	N	
+249	አገልግሎት	N	
+249	በመሰማራት	VP	
+249	በማህበራዊ	ADJP	
+249	ኑሮ	N	
+249	ውስጥ	PREP	
+249	የመረዳዳት	VREL	<UNK-Pየ-Sት>
+249	ባህላችንን	N	<UNK-Sን>
+249	እናስቀጥላለን	V	<UNK-Pእ-Sን>
+249	!	PUNC	
+250	አቡነ	N	
+250	ጴጥሮስ	N	<UNK-Sስ>
+250	የምሥራቅ	NP	
+250	ኢትዮጵያ	N	
+250	ጳጳስ	N	<UNK-Sስ>
+250	ነበሩ	V	
+250	።	PUNC	
+251	ወደ	PREP	
+251	አዲስ	ADJ	
+251	አበባም	N	<UNK-Pአ-Sም>
+251	እየተጠጉ	VP	<UNK-Sጉ>
+251	ሲሄዱ	VP	<UNK-Sዱ>
+251	ጥቅጥቅ	NP	<UNK-Sቅ>
+251	ካለው	VP	
+251	ደን	N	
+251	ውስጥ	PREP	
+251	ገቡ	V	<UNK-Sቡ>
+251	።	PUNC	
+252	እኔ	NP	<UNK-Sኔ>
+252	ግን	CONJ	
+252	ኢትዮጵያዊ	N	
+252	ነኝ	V	<UNK-Sኝ>
+252	፤	PUNC	
+252	ላፊነትም	NC	<UNK-Sም>
+252	ያለብኝ	N	<UNK-Sኝ>
+252	የቤተ	VP	<UNK-Sተ>
+252	ክርስቲያን	N	<UNK-Sን>
+252	አባት	N	
+252	ነኝ	V	<UNK-Sኝ>
+252	።	PUNC	
+253	ማንኛውም	PRON	
+253	ጋዜጠኛ	N	
+253	አቡኑ	VP	<UNK-Sኑ>
+253	ተገደሉ	VP	<UNK-Sሉ>
+253	ብሎ	VP	
+253	ወደጣሊያን	N	<UNK-Pወ-Sን>
+253	ቴሌግራም	N	<UNK-Sም>
+253	እንዳያደርግ	VP	<UNK-Sግ>
+253	ክልክል	V	<UNK-Sል>
+253	ነው	AUX	
+253	።	PUNC	
+254	ጥቁር	N	
+254	ካባ	VP	<UNK-Sባ>
+254	ለብሰዋል	V	<UNK-Sል>
+254	።	PUNC	
+255	ጣሊያኖችም	N	<UNK-Sም>
+255	የወጠኑት	VREL	<UNK-Pየ-Sት>
+255	ሁሉ	PRON	
+255	አልሆን	N	<UNK-Pአ-Sን>
+255	ሲላቸው	N	<UNK-Sው>
+255	በዘርና	NPC	<UNK-Pበ-Sና>
+255	በሃይማኖት	NP	<UNK-Pበ-Sት>
+255	ማናከስ	N	<UNK-Sስ>
+255	ጀመሩ	V	
+255	።	PUNC	
+256	አባት	N	
+256	ሆይ	N	<UNK-Sይ>
+256	እርስዎ	VP	<UNK-Pእ>
+256	የሞቱላት	VREL	<UNK-Pየ-Sት>
+256	የአገር	NP	
+256	ፍቅር	N	
+256	እንደምን	N	<UNK-Pእ-Sን>
+256	ያለች	N	<UNK-Sች>
+256	ነች	V	<UNK-Sች>
+256	?	PUNC	<UNK-PUNCT>
+257	ዛሬ	ADV	
+257	አደባባይ	N	
+257	የተወጣው	VREL	<UNK-Pየ-Sው>
+257	ስለበሽታው	NP	
+257	ግንዛቤ	N	
+257	ለመፍጠር	NP	
+257	ሳይሆን	VP	
+257	ከፍተኛ	ADJ	
+257	መዘናጋት	N	<UNK-Pመ-Sት>
+257	መኖሩን	VN	
+257	ለማሳወቅ	V	<UNK-Sቅ>
+257	መሆኑንም	VN	
+257	ተናግረዋል	V	
+257	።	PUNC	
+258	ችግሩ	N	
+258	አሳሳቢ	ADJ	
+258	ነው	AUX	
+258	፤	PUNC	
+258	እነእገሌ	NP	<UNK-Sሌ>
+258	ትኩረት	N	
+258	ሊሰጡት	VP	<UNK-Pሊ-Sት>
+258	ይገባል	V	
+258	እያሉ	V	
+258	እየጠፉ	VP	<UNK-Sፉ>
+258	ካለው	VP	
+258	ሐይቅ	N	
+258	ተጠምደው	VP	<UNK-Pተ-Sው>
+258	ተጠብሰው	V	<UNK-Pተ-Sው>
+258	የቀረቡላቸውን	VREL	<UNK-Pየ-Sን>
+258	የመጨረሻዎቹ	NP	<UNK-Pየ-Sቹ>
+258	ዓሳዎች	N	<UNK-Pአ-Sች>
+258	ሞቱ	V	
+258	፤	PUNC	
+258	አእዋፍ	N	
+258	ተሰደዱ	V	<UNK-Sዱ>
+258	፤	PUNC	
+258	ምስጢራዊያን	N	<UNK-Sን>
+258	ቅርሶችም	N	<UNK-Sም>
+258	ተጋልጠው	VP	<UNK-Pተ-Sው>
+258	ጠፉ	V	<UNK-Sፉ>
+258	።	PUNC	
+259	ታዲያ	NP	<UNK-Sያ>
+259	ይህንን	PRON	
+259	ሐይቅ	N	
+259	ለማዳን	NP	<UNK-Pለ-Sን>
+259	እርስዎ	VP	<UNK-Pእ>
+259	ምን	PRON	
+259	አስተዋጽኦ	N	<UNK-Pአ>
+259	ለማድረግ	VP	
+259	አስበዋል	V	<UNK-Pአ-Sል>
+259	?	PUNC	<UNK-PUNCT>
+260	ህብረተሰቡ	N	
+260	በተቀናጀ	VP	
+260	መንገድ	N	
+260	ጽዳትን	N	<UNK-Sን>
+260	የዘወትር	NP	<UNK-Pየ-Sር>
+260	ተግባሩ	N	<UNK-Sሩ>
+260	በማድረግ	NP	
+260	በበሽታ	N	<UNK-Sታ>
+260	ከመጠቃቱ	NP	<UNK-Pከ-Sቱ>
+260	በፊት	PREP	
+260	አስቀድሞ	V	
+260	መካላከልን	VN	<UNK-Pመ-Sን>
+260	ሊተገብር	VN	<UNK-Sር>
+260	ይገባል	V	
+260	ብለዋል	V	
+260	።	PUNC	
+261	ቫይረሱ	N	
+261	በምርመራ	NP	
+261	የተገኘባቸው	VREL	<UNK-Pየ-Sው>
+261	ሰዎች	N	
+261	116	NUMCR	
+261	ወንድ	N	
+261	እና	CONJ	
+261	60	NUMCR	
+261	ሴት	N	
+261	ሲሆኑ	VP	
+261	፣	PUNC	
+261	የዕድሜ	NP	
+261	ክልላቸው	N	<UNK-Sው>
+261	ከ5	NUMP	
+261	ዓመት	N	
+261	እስከ	PREP	
+261	90	NUMCR	
+261	ዓመት	N	
+261	ውስጥ	PREP	
+261	ይገኛል	V	
+261	።	PUNC	
+262	ያሉትን	VREL	
+262	የባህል	NP	
+262	መድ	N	<UNK-Sድ>
+262	ኒቶች	N	<UNK-Sች>
+262	ማጥናት	VN	
+262	እንደሚገባ	VP	
+262	ያመለከቱት	VREL	
+262	ሎሬት	N	<UNK-Sት>
+262	ዓለሙ	N	
+262	ባህላዊ	ADJ	
+262	መሠረታቸውን	N	<UNK-Pመ-Sን>
+262	ሳይለቅቁ	VP	<UNK-Sቁ>
+262	የሚዘጋጁበትን	NP	<UNK-Pየ-Sን>
+262	መንገድ	N	
+262	ማጥናት	VN	
+262	መቻል	V	<UNK-Pመ-Sል>
+262	አለብን	VN	<UNK-Pአ-Sን>
+262	ብለዋል	V	
+262	።	PUNC	
+263	ከዚህ	PRONP	
+263	ባለፈም	VPC	<UNK-Pባ-Sም>
+263	ባለፉት	VP	
+263	24	NUMCR	
+263	ሰአታት	N	<UNK-Sት>
+263	12	NUMCR	
+263	ሰዎች	N	
+263	ከቫይረሱ	NP	
+263	ሲያገግሙ	V	<UNK-Sሙ>
+263	፥	PUNC	<UNK-PUNCT>
+263	ከዚህ	PRONP	
+263	ውስጥ	PREP	
+263	10	NUMCR	
+263	ከአማራ	NP	
+263	ክልል	N	
+263	እንዲሁም	PRONP	
+263	2ቱ	NUMCR	<UNK-NUM>
+263	ከቤኒሻንጉል	N	<UNK-Sል>
+263	ጉሙዝ	N	
+263	ክልል	N	
+263	ናቸው	AUX	
+263	ተብሏል	V	<UNK-Pተ-Sል>
+263	።	PUNC	
+264	ከአሰሪ	NP	<UNK-Sሪ>
+264	ኮሚቴው	N	
+264	አባላት	N	
+264	መካከል	PREP	
+264	አቶ	ADJ	
+264	ኡመር	N	
+264	ሀሰን	N	
+264	የመስዲጅ	NP	<UNK-Sጅ>
+264	አሰሪ	N	<UNK-Sሪ>
+264	ኮሚቴው	N	
+264	ከአሁን	NP	<UNK-Pከ-Sን>
+264	በፊት	PREP	
+264	ለ45	NUMP	<UNK-NUM-AFFIX>
+264	ድጋፍ	N	
+264	የሚያስፈልጋቸው	VREL	
+264	አካላት	N	
+264	በአይነትም	NPC	<UNK-Pበ-Sም>
+264	በገንዘብም	NP	<UNK-Pበ-Sም>
+264	ድጋፍ	N	
+264	ተደርጓል	V	
+264	።	PUNC	
+265	አራት	NUMCR	
+265	መምህራን	N	
+265	የተካተቱበት	VREL	<UNK-Pየ-Sት>
+265	ይህ	PRON	
+265	የቴክኖሎጅ	NP	<UNK-Sጅ>
+265	ፈጠራ	N	
+265	ቡድን	N	
+265	ሁለት	NUMCR	
+265	ሰዎችን	N	
+265	በአንድ	NUMP	
+265	ጊዜ	N	
+265	ማስተናገድ	VN	
+265	የሚችል	VREL	
+265	ማስታጠቢያ	N	<UNK-Pማ-Sያ>
+265	ነው	AUX	
+265	የሠሩት	VREL	<UNK-Pየ-Sት>
+265	።	PUNC	
+266	ባሕር	N	
+266	ዳር	N	<UNK-Sር>
+266	ግንቦት	N	
+266	09/2012	NUMCR	<UNK-NUM>
+266	ዓ	N	<UNK-Pአ>
+266	ም	V	<UNK-Sም>
+266	(	PUNC	<UNK-PUNCT>
+266	አብመድ	N	<UNK-Sድ>
+266	)	PUNC	<UNK-PUNCT>
+266	የአማራ	NP	
+266	ክልል	N	
+266	ከተማ	N	
+266	ልማት	N	
+266	፣	PUNC	
+266	ቤቶችና	NC	
+266	ኮንስትራክሽን	N	
+266	ቢሮ	N	
+266	የሥራ	NP	
+266	ላፊዎች	N	<UNK-Sች>
+266	በምዕራብ	NP	
+266	ጎጃም	N	
+266	ዞን	N	
+266	ፍኖተ	VP	<UNK-Sተ>
+266	ሰላም	N	
+266	ከተማ	N	
+266	አስተዳደር	N	
+266	የሚገኙ	VREL	
+266	የተለያዩ	VREL	
+266	መሠረተ	N	
+266	ልማቶችን	N	
+266	ጎብኝተዋል	V	<UNK-Sል>
+266	።	PUNC	
+267	በምዕራብ	NP	
+267	ጎጃም	N	
+267	ዞን	N	
+267	በፍኖተ	VP	<UNK-Sተ>
+267	ሰላም	N	
+267	ከተማ	N	
+267	አስተዳደር	N	
+267	የአካባቢው	NP	
+267	ተወላጅ	N	
+267	በሆኑ	VP	
+267	ባለሃብት	N	
+267	ለፍኖተ	VP	<UNK-Sተ>
+267	ሰላም	N	
+267	ሆስፒታል	N	
+267	የሙቀት	VREL	<UNK-Pየ-Sት>
+267	መለኪያ/ኢንፍራይድ/	N	<UNK-Pመ>
+267	ድጋፍ	N	
+267	አደረጉ	V	
+267	።	PUNC	
+268	የጤና	NP	
+268	ሚኒስትሯ	ADJC	<UNK-Pሚ>
+268	ዶክተር	ADJ	
+268	ሊያ	N	<UNK-Sያ>
+268	ታደሰ	N	
+268	እንደገለፁት	VP	
+268	፥	PUNC	<UNK-PUNCT>
+268	ታማሚው	N	<UNK-Sው>
+268	በለይቶ	VP	<UNK-Sቶ>
+268	ማቆያ	N	
+268	ከመጋቢት	NP	
+268	24	NUMCR	
+268	ጀምሮ	V	
+268	ህክምና	N	
+268	ሲደረግላቸው	N	<UNK-Sው>
+268	የነበርና	NPC	<UNK-Pየ-Sና>
+268	ከገባበት	NP	<UNK-Pከ-Sት>
+268	ቀን	N	
+268	ጀምሮ	V	
+268	በጽኑ	NP	<UNK-Sኑ>
+268	ህሙማን	N	
+268	ክፍል	N	
+268	ክትትል	N	
+268	ላይ	PREP	
+268	የነበረ	VREL	
+268	ነው	AUX	
+268	።	PUNC	
+269	በሁለት	NUMP	
+269	ቀናት	N	
+269	ውስጥም	PREP	
+269	250	NUMCR	
+269	865	NUMCR	<UNK-NUM>
+269	ብር	N	
+269	በጥሬ	NP	<UNK-Sሬ>
+269	ገንዘብ	N	
+269	ከከተማው	NP	
+269	የንግድ	NP	
+269	ማህበረሰብ	N	
+269	አባላት	N	
+269	መሰብሰቡን	VN	<UNK-Pመ-Sን>
+269	ገልጸዋል	V	
+269	።	PUNC	
+270	ምእመኑ	NP	<UNK-Sኑ>
+270	በጥንቃቄ	NP	
+270	ጉድለት	N	
+270	በበሽታው	NP	
+270	እንዳይጠቃና	VPC	<UNK-Pእ-Sና>
+270	በእንዝላልነት	NP	<UNK-Pበ-Sት>
+270	እግዚአብሔርን	N	<UNK-Pእ-Sን>
+270	እንዳያስቀይም	VP	<UNK-Pእ-Sም>
+270	ጠይቀዋል	V	
+270	።	PUNC	
+271	ድጋፉ	N	
+271	በገንዘብ	NP	
+271	ሲተመን	N	<UNK-Sን>
+271	1320	NUMCR	<UNK-NUM>
+271	ብር	N	
+271	ይሆናል	V	
+271	።	PUNC	
+272	በአገልግሎት	NP	
+272	ላይ	PREP	
+272	ያሉ	VREL	
+272	አገልጋይ	NP	<UNK-Sይ>
+272	ካህናትም	N	<UNK-Sም>
+272	በቤተ	VP	<UNK-Sተ>
+272	ክርስቲያኑ	NP	<UNK-Sኑ>
+272	ቅጥር	N	
+272	ግቢ	N	<UNK-Sቢ>
+272	እንዲወሰኑ	VP	<UNK-Sኑ>
+272	ሆኖ	V	
+272	አስፈላጊው	ADJ	
+272	ሰርክ	N	<UNK-Sክ>
+272	ህብስት	N	<UNK-Sት>
+272	የምግብ	NP	
+272	አቅርቦት	N	
+272	እንዲዘጋጅላቸውም	VP	<UNK-Pእ-Sም>
+272	ወስኗል	V	
+272	።	PUNC	
+273	ሁለተኛው	NUMOR	
+273	ታማሚ	N	<UNK-Sሚ>
+273	የ26	NUMP	<UNK-NUM-AFFIX>
+273	ዓመት	N	
+273	ወንድ	N	
+273	ሲሆን	VP	
+273	የስራ	NP	
+273	ባህሪው	VP	<UNK-Pባ-Sው>
+273	ከተለያዩ	VP	
+273	ተጓዥ	ADJ	
+273	መንገደኞች	N	<UNK-Pመ-Sች>
+273	ጋር	PREP	
+273	ግንኙነት	N	
+273	ያለው	VREL	
+273	ሲሆን	VP	
+273	የበሽታውን	NP	
+273	ምልክት	N	
+273	በማሳየቱ	NP	<UNK-Pበ-Sቱ>
+273	በለይቶ	N	<UNK-Sቶ>
+273	ማቆያ	N	
+273	ውስጥ	PREP	
+273	ሆኖ	V	
+273	በተደረገላት	VP	<UNK-Pበ-Sት>
+273	የላብራቶሪ	NP	<UNK-Sሪ>
+273	ምርመራ	N	
+273	በኮሮና	NPC	<UNK-Pበ-Sና>
+273	ቫይረስ	N	
+273	መያዙ	VP	<UNK-Sዙ>
+273	ተረጋግጧል	V	
+273	።	PUNC	
+274	በተባበረ	NP	<UNK-Sረ>
+274	ጥረት	N	
+274	የገጠመንን	NP	<UNK-Pየ-Sን>
+274	ችግር	N	
+274	እናልፈዋለን	V	<UNK-Pእ-Sን>
+274	!	PUNC	
+275	አደጋዉ	N	<UNK-Pአ>
+275	የደረሰዉ	VREL	<UNK-Pየ>
+275	በምሥራቅ	NP	
+275	ጎጃም	N	
+275	ዞን	N	
+275	ደጀን	N	<UNK-Sን>
+275	ወረዳ	N	
+275	ጢቅ	VP	<UNK-Sቅ>
+275	የትኖራ	NP	<UNK-Pየ-Sራ>
+275	ቀበሌ	N	
+275	ዛሬ	ADV	
+275	ሌሊት	VP	<UNK-Sት>
+275	8	NUMCR	
+275	00	NUMCR	<UNK-NUM>
+275	ላይ	PREP	
+275	ነው	AUX	
+275	፤	PUNC	
+275	ከዋቻሞ	NP	<UNK-Sሞ>
+275	ዩኒቨርሲቲ	N	
+275	ተማሪዎችን	N	
+275	ይዞ	V	
+275	ወደ	PREP	
+275	አማራ	N	
+275	ክልል	N	
+275	በመግባት	NP	
+275	ላይ	PREP	
+275	የነበረ	VREL	
+275	የሕዝብ	NP	
+275	ማመላለሻ	NP	<UNK-Sሻ>
+275	መኪና	N	
+275	ነው	AUX	
+275	የትራፊክ	NP	
+275	አደጋ	N	
+275	ያጋጠመው	V	<UNK-Pያ-Sው>
+275	።	PUNC	
+276	በርካቶች	NP	<UNK-Pበ-Sች>
+276	እስከ	PREP	
+276	ወዲያኛው	N	<UNK-Sው>
+276	እንዲያሸልቡ	VP	<UNK-Sቡ>
+276	ምክንያት	N	
+276	ሁኗል	V	<UNK-Sል>
+276	።	PUNC	
+277	እስከዛሬም	VP	<UNK-Pእ-Sም>
+277	860	NUMCR	
+277	ሰዎች	N	
+277	ሕይወታቸው	N	
+277	አልፏል	V	<UNK-Pአ-Sል>
+277	፤	PUNC	
+277	2ሺህ	NUMCR	<UNK-NUM>
+277	200	NUMCR	
+277	ሰዎች	N	
+277	ደግሞ	PREP	
+277	ከሕመሙ	VP	<UNK-Sሙ>
+277	አገግመዋል	V	<UNK-Pአ-Sል>
+277	።	PUNC	
+278	ይሁን	CONJ	
+278	እንጅ	NP	<UNK-Sጅ>
+278	አዲስ	ADJ	
+278	በቫይረሱ	NP	
+278	የተያዘ	NP	<UNK-Pየ>
+278	ሰው	N	
+278	ዛሬ	ADV	
+278	እንደሌለ	VP	
+278	ነው	AUX	
+278	የተገለጸው	V	<UNK-Pየ-Sው>
+278	።	PUNC	
+279	በሲቪል	ADJP	
+279	ሰርቪስ	N	
+279	መስሪያ	N	
+279	ቤቶች	N	
+279	የኮሮና	NPC	<UNK-Pየ-Sና>
+279	ቫይረስ	N	
+279	ስርጭትን	N	
+279	ለመከላከል	NP	
+279	ያስቀመጣቸውን	VREL	<UNK-Pያ-Sን>
+279	አካሄዶች	N	<UNK-Pአ-Sች>
+279	መተግበር	VN	
+279	ግዴታ	N	
+279	ነውም	N	<UNK-Sም>
+279	ተብሏል	V	<UNK-Pተ-Sል>
+279	።	PUNC	
+280	ኮሮና	NC	<UNK-Sና>
+280	ቫይረስ	N	
+280	በዋነኛነት	NP	
+280	የመተንፈሻ	NP	<UNK-Sሻ>
+280	አካልን	N	<UNK-Pአ-Sን>
+280	የሚያጠቃ	VP	<UNK-Sቃ>
+280	ነው	AUX	
+280	።	PUNC	
+281	ግብጽ	N	<UNK-Pግ>
+281	ኢትዮጵያ	N	
+281	በመካከለኛው	ADJP	
+281	ምሥራቅ	N	
+281	እያደገ	V	
+281	የመጣውን	VREL	
+281	ተሰሚነቷን	N	<UNK-Pተ-Sን>
+281	ለመቀነስ	NP	
+281	የፈጠረችው	VREL	<UNK-Pየ-Sው>
+281	ሴራ	N	<UNK-Sራ>
+281	እንደሚሆንም	VN	
+281	ይጠበቃል	V	
+281	።	PUNC	
+282	እናንተም	PRONP	<UNK-Pእ-Sም>
+282	ከልጄ	NP	<UNK-Pከ>
+282	ጋራ	N	<UNK-Sራ>
+282	ሆናችሁ	V	<UNK>
+282	፣	PUNC	
+282	ተስማምታችሁ	V	<UNK-Pተ>
+282	፣	PUNC	
+282	የኢትዮጵያ	NP	
+282	ድንበር	N	
+282	እንዲሰፋ	N	<UNK-Sፋ>
+282	እንጂ	CONJ	
+282	አንድም	ADJ	
+282	ጋት	N	<UNK-Sት>
+282	መሬት	N	
+282	እንዳይጠብ	VP	<UNK-Pእ-Sብ>
+282	አድርጉ	V	<UNK-Sጉ>
+282	፤	PUNC	
+282	ጠብቁ	VP	<UNK-Sቁ>
+282	አልሙ	V	<UNK-Sሙ>
+282	።	PUNC	
+283	እምዬ	PRONP	<UNK-Pእ>
+283	የገዘቱህ	N	<UNK-Sህ>
+283	ራዕይ	N	
+283	ስላላቸው	VP	
+283	ነው	AUX	
+283	፤	PUNC	
+283	ራስ	PRON	
+283	ወዳድ	N	
+283	ቢሆኑማ	NP	<UNK-Sማ>
+283	ኖሮ	N	<UNK-Sሮ>
+283	እርሳቸው	VP	<UNK-Pእ-Sው>
+283	ሲያልፉ	VP	<UNK-Sፉ>
+283	ቀሪው	ADJ	
+283	ኢትዮጵያዊ	N	
+283	ባላሳሰባቸው	VP	<UNK-Pባ-Sው>
+283	ነበር	AUX	
+283	።	PUNC	
+284	ኢትዮጵያ	N	
+284	ግድቡን	N	<UNK-Sን>
+284	በተመለከተ	VP	
+284	ሰፊ	ADJ	
+284	ምክክር	N	
+284	ማድረግ	VN	
+284	እና	CONJ	
+284	ብሔራዊ	ADJ	
+284	ጥቅሟን	N	<UNK-Sን>
+284	በዘላቂነት	NP	
+284	የሚያስጠብቅ	VREL	<UNK-Pየ-Sቅ>
+284	አቋም	N	
+284	መያዝ	VP	<UNK-Sዝ>
+284	በሚያስችላት	NP	<UNK-Pበ-Sት>
+284	ሐሳብ	N	
+284	ላይ	PREP	
+284	መምከርን	VN	<UNK-Pመ-Sን>
+284	ማስቀደም	VN	<UNK-Pማ-Sም>
+284	ስላለባት	VP	<UNK-Pስ-Sት>
+284	በድርድሩ	NP	
+284	እንደማትሳተፍ	N	<UNK-Sፍ>
+284	መግለጧ	VN	<UNK-Pመ>
+284	ይታወሳል	V	
+284	።	PUNC	
+285	ዓድዋ	NP	<UNK-Sዋ>
+285	የኢትዮጵያን	NP	
+285	ብቻ	ADV	
+285	ሳይሆን	VP	
+285	ለመላው	ADJP	
+285	ጥቁር	N	
+285	አፍሪካውያን	N	<UNK-Pአ-Sን>
+285	ነፃነት	N	
+285	የፈነጠቀ	VP	<UNK-Sቀ>
+285	ነው	AUX	
+285	።	PUNC	
+286	የትግራይን	NP	<UNK-Pየ-Sን>
+286	ህዝብ	N	
+286	ያገለለ	VP	<UNK-Sለ>
+286	መንግስት	N	
+286	በኢትዮጵያ	NP	
+286	ውስጥ	PREP	
+286	ሊፈጠር	VN	<UNK-Sር>
+286	አይችልም	V	
+286	፤	PUNC	
+286	የትግራይ	NP	
+286	ህዝብ	N	
+286	የካቢኔ	NP	
+286	ውክልና	N	
+286	በፊት	PREP	
+286	ከነበረው	VP	
+286	ጋር	PREP	
+286	ተመሳሳይ	ADJ	
+286	ነው	AUX	
+286	።	PUNC	
+287	አዋጁ	N	
+287	የፀደቀበትን	NP	<UNK-Pየ-Sን>
+287	ሂደት	N	
+287	ከቦርዱ	VP	<UNK-Sዱ>
+287	ባልተናነሰ	NP	<UNK-Sሰ>
+287	መንገድ	N	
+287	ፓርቲዎቹም	N	<UNK-Sም>
+287	ያውቁታል	V	<UNK-Pያ-Sል>
+287	ያሉት	VREL	
+287	ምክትል	ADJ	
+287	ሰብሳቢው	N	
+287	ረጅም	ADJ	
+287	ጊዜ	N	
+287	ተወስዶ	V	
+287	እና	CONJ	
+287	በርካታ	ADJ	
+287	ውይይቶች	N	
+287	ተደርገውበት	N	<UNK-Pተ-Sት>
+287	በመጨረሻ	NP	<UNK-Sሻ>
+287	በፓርላማ	N	<UNK-Sማ>
+287	የፀደቀ	VP	<UNK-Sቀ>
+287	አዋጅ	N	
+287	እንደሆነ	VP	
+287	አስረድተዋል	V	
+287	።	PUNC	
+288	በመሆኑም	NPC	
+288	የዓለም	NP	
+288	የጤና	NP	
+288	ድርጅት	N	
+288	አዲሱ	ADJ	
+288	ኮሮና	NC	<UNK-Sና>
+288	ቫይረስ	N	
+288	የዓለም	NP	
+288	አቀፉ	VREL	<UNK-Sፉ>
+288	ማኅበረሰብ	N	
+288	የጤና	NP	
+288	ስጋት	N	
+288	እንደሆነ	VP	
+288	አውጇል	V	<UNK-Pአ-Sል>
+288	።	PUNC	
+289	ንቅናቄው	N	
+289	ለሕዝብ	NP	
+289	ጥቅም	N	
+289	ከሚሠሩ	VP	<UNK-Sሩ>
+289	የፖለቲካ	NP	
+289	ድርጅቶች	N	
+289	ጋር	PREP	
+289	ለመሥራት	NP	
+289	ዝግጁ	N	
+289	መሆኑንም	VP	
+289	ነው	AUX	
+289	የተናገሩት	V	
+289	።	PUNC	
+290	ረዳት	ADJ	
+290	ሳጅን	N	<UNK-Sን>
+290	ስማቸውም	N	<UNK-Pስ-Sም>
+290	የተቀበለው	VREL	<UNK-Pየ-Sው>
+290	ከራሱ	VP	<UNK-Sሱ>
+290	ላብ	NP	<UNK-Sብ>
+290	ውጭ	N	
+290	የሆነ	VREL	
+290	ገንዘብ	N	
+290	መሆኑን	VN	
+290	ሲያረጋግጥ	VP	<UNK-Sጥ>
+290	ገንዘቡን	N	
+290	ለባንኩ	NP	
+290	መመለሱን	VN	
+290	በኢትዮጵያ	NP	
+290	ንግድ	N	
+290	ባንክ	N	
+290	የደብረማርቆስ	NP	
+290	ሸዋ	N	
+290	በር	N	
+290	ቅርንጫፍ	N	
+290	ዋና	ADJ	
+290	ሥራ	N	
+290	አስኪያጅ	N	
+290	ደንበሩ	VP	<UNK-Sሩ>
+290	ተፈራ	N	
+290	ለአብመድ	N	<UNK-Sድ>
+290	ተናግረዋል	V	
+290	።	PUNC	
+291	በአሰልጣኞች	NP	<UNK-Pበ-Sች>
+291	ዘርፍ	N	
+291	ኢትዮጵያዊው	VP	<UNK-Pኢ-Sው>
+291	አሰልጣኝ	N	
+291	ሁሴን	N	
+291	ሺቦ	V	<UNK-Sቦ>
+291	የአፍሪካ	NP	
+291	የአመቱ	NP	
+291	ምርጥ	ADJ	
+291	አሰልጣኝ	N	
+291	ሆነው	V	
+291	ተመርጠዋል	V	
+291	።	PUNC	
+292	ይህን	PRON	
+292	የታማኝነት	NP	<UNK-Pየ-Sት>
+292	ጥግ	N	<UNK-Sግ>
+292	ከቤተሰቦቻቸው	VP	<UNK-Pከ-Sው>
+292	እና	CONJ	
+292	ከሚከተሉት	NP	<UNK-Pከ-Sት>
+292	ሃይማኖታዊ	ADJ	
+292	አስተምህሮ	N	<UNK-Sሮ>
+292	ያገኙት	VREL	
+292	ግብረ	VP	<UNK-Sረ>
+292	ገባዊ	ADJ	<UNK-Sዊ>
+292	እሴት	N	
+292	እንደሆነ	VP	
+292	ወይዘሮ	ADJ	
+292	መዓዛ	N	
+292	ነግረውናል	V	<UNK-Sል>
+292	።	PUNC	
+293	ኢትዮጲያ	NP	<UNK-Sያ>
+293	እንዲሁም	PRONP	
+293	አማራ	N	
+293	ክልል	N	
+293	ከ3ቱ	NUMP	<UNK-NUM-AFFIX>
+293	90ዎች	NUMCR	<UNK-NUM>
+293	ወደ	PREP	
+293	3ቱ	NUMCR	<UNK-NUM>
+293	95ዎች	NUMCR	<UNK-NUM>
+293	ኢላማን	N	<UNK-Sን>
+293	በመቀበልና	NPC	<UNK-Pበ-Sና>
+293	የሥትራቴጂክ	NP	<UNK-Sክ>
+293	እቅድ	N	
+293	አካል	N	
+293	በማድረግ	NP	
+293	ወደ	PREP	
+293	እንቅስቃሴ	N	
+293	ተገብቷል	V	<UNK-Pተ-Sል>
+293	።	PUNC	
+294	ፀረ	ADJ	
+294	ሰላም	N	
+294	ሀይሎች	N	
+294	የህዝቡን	NP	
+294	ሰላም	N	
+294	ለማወክ	NP	<UNK-Sክ>
+294	ሌት	N	<UNK-Sት>
+294	ተቀን	N	<UNK-Pተ-Sን>
+294	የሚሰሩትን	NP	<UNK-Pየ-Sን>
+294	ስራ	N	
+294	ለመቆጣጠር	NP	
+294	የህብረተሰቡ	VP	<UNK-Sቡ>
+294	ተሳትፎ	N	
+294	ወሳኝ	ADJ	
+294	ነው	AUX	
+294	ያለው	VREL	
+294	ፖሊስ	N	
+294	መምሪያው	N	
+294	፤	PUNC	
+294	ህብረተሰቡ	N	
+294	አጠራጣሪ	ADJ	
+294	ነገሮችን	N	<UNK-Sን>
+294	ሲመለከት	N	<UNK-Sት>
+294	በአካባቢው	NP	
+294	ለሚገኙ	VP	
+294	የፀጥታ	NP	
+294	አካላት	N	
+294	እንዲያሳውቅም	VP	<UNK-Pእ-Sም>
+294	ጥሪውን	N	<UNK-Sን>
+294	አቅርቧል	V	
+294	።	PUNC	
+295	12	NUMCR	
+295	2019	NUMCR	<UNK-NUM>
+295	5:12	NUMCR	<UNK-NUM>
+295	በደንቢ	N	<UNK-Sቢ>
+295	ዶሎ	N	<UNK-Sሎ>
+295	ዩኒቨርሲቲ	N	
+295	ያሉ	VREL	
+295	ተማሪዎች	N	
+295	በስጋት	NP	<UNK-Pበ-Sት>
+295	ውስጥ	PREP	
+295	መሆናቸውኖ	VN	<UNK-Pመ>
+295	ተናገሩ	V	<UNK-Sሩ>
+295	።	PUNC	
+296	ባልሞተ	NP	<UNK-Sተ>
+296	፣	PUNC	
+296	ባለና	NC	<UNK-Pባ-Sና>
+296	በሚቀጥል	NP	<UNK-Pበ-Sል>
+296	አስተሳሰብ	N	
+296	እናስባለን	N	<UNK-Pእ-Sን>
+296	እንጂ	CONJ	
+296	።	PUNC	
+297	የአማራ	NP	
+297	ክልል	N	
+297	ስፖርት	N	
+297	ኮሚሽን	N	
+297	ምክትል	ADJ	
+297	ኮሚሽነር	N	
+297	አቶ	ADJ	
+297	አዱኛ	ADJ	<UNK-Sኛ>
+297	ይግዛው	N	<UNK-Sው>
+297	የዳሞት	VREL	<UNK-Pየ-Sት>
+297	ከነማ	ADJ	<UNK-Sማ>
+297	ደጋፊ	N	
+297	ማህበር	N	
+297	አባላት	N	
+297	፣	PUNC	
+297	አሰሪ	NP	<UNK-Sሪ>
+297	ኮሚቴዎችና	NC	<UNK-Sና>
+297	የክለቡ	NP	<UNK-Sቡ>
+297	የቦርድ	NP	
+297	አባላት	N	
+297	የክለቡን	NP	<UNK-Pየ-Sን>
+297	ችግር	N	
+297	በዘላቂነት	NP	
+297	ለመፍታት	NP	
+297	ያደረጉትን	VREL	<UNK-Pያ-Sን>
+297	የተቀናጀ	VREL	
+297	አሰራር	N	
+297	አድንቀዋል	V	
+297	።	PUNC	
+298	ድርጊቱ	N	
+298	በአስቸኳይ	ADV	
+298	እንዲቆምም	VP	<UNK-Pእ-Sም>
+298	ጠይቀዋል	V	
+298	።	PUNC	
+299	በባለፉት	NP	<UNK-Pበ-Sት>
+299	3	NUMCR	
+299	ወራት	N	
+299	ህፃናቱን	N	
+299	ለመርዳትና	NPC	<UNK-Pለ-Sና>
+299	ለመንከባከብ	NP	
+299	ፈቃደኛ	N	
+299	ለሆኑ	VP	
+299	የግልና	NPC	
+299	የመንግስት	NP	
+299	ተቋማት	N	
+299	8	NUMCR	
+299	ህፃናትን	N	
+299	ማስረከቡን	VN	
+299	አቶ	ADJ	
+299	አበበ	N	
+299	ተናግረዋል	V	
+299	።	PUNC	
+300	ባሕር	N	
+300	ዳር	N	<UNK-Sር>
+300	ጥቅምት	N	
+300	11/2012	NUMCR	<UNK-NUM>
+300	ዓ	N	<UNK-Pአ>
+300	ም	V	<UNK-Sም>
+300	(	PUNC	<UNK-PUNCT>
+300	አብመድ	N	<UNK-Sድ>
+300	)	PUNC	<UNK-PUNCT>
+300	ከተያዙት	NP	<UNK-Pከ-Sት>
+300	ወጣቶች	N	
+300	መካከል	PREP	
+300	አንድ	NUMCR	
+300	ግለሰብ	N	
+300	አራት	NUMCR	
+300	መታዎቂያዎችን	N	<UNK-Pመ-Sን>
+300	፣	PUNC	
+300	ሌላ	PRON	
+300	አንድ	NUMCR	
+300	ወጣት	N	
+300	ደግሞ	CONJ	
+300	7	NUMCR	
+300	የውጭ	NP	
+300	ሀገር	N	
+300	ሲም	NC	<UNK-Sም>
+300	ካርዶችን	N	<UNK-Sን>
+300	እንደያዘ	VP	<UNK-Pእ>
+300	አረጋግጫለሁ	N	<UNK-Pአ>
+300	ብሏል	V	
+300	የከተማ	NP	
+300	አስተዳድሩ	N	<UNK-Sሩ>
+300	የሰላምና	NPC	
+300	ደኅንነት	N	
+300	መምሪያ	N	
+300	።	PUNC	
+301	የችግሩ	NP	
+301	ዘላቂ	ADJ	
+301	መፍትሔችግሮቻችን	N	<UNK-Pመ-Sን>
+301	የሚፈቱ	NP	<UNK-Pየ-Sቱ>
+301	ናቸውን	N	<UNK-Sን>
+301	?	PUNC	<UNK-PUNCT>
+302	ልጆች	N	
+302	የጠፉ	VP	<UNK-Sፉ>
+302	መስሏት	VN	<UNK-Pመ-Sት>
+302	እየፈለገች	V	<UNK-Pእ-Sች>
+302	የመጣችው	VREL	<UNK-Pየ-Sው>
+302	የመሠረት	NP	<UNK-Pየ-Sት>
+302	እናት	VP	<UNK-Pእ-Sት>
+302	ልጇን	N	<UNK-Sን>
+302	በክፍሉ	VP	<UNK-Sሉ>
+302	ግድግዳ	NP	<UNK-Sዳ>
+302	ቀዳዳ	N	<UNK-Sዳ>
+302	አጮልቃ	N	<UNK-Sቃ>
+302	ክፍል	N	
+302	ውስጥ	PREP	
+302	ተቀምጦ	V	<UNK-Pተ>
+302	አየችው	V	<UNK-Pአ-Sው>
+302	።	PUNC	
+303	መማር	N	<UNK-Sር>
+303	እፈልጋለሁ	VP	<UNK-Pእ>
+303	በማለት	NP	
+303	የማታውቀውን	VREL	<UNK-Pየ-Sን>
+303	የፈረንጅ	NP	<UNK-Sጅ>
+303	ቃል	N	
+303	በአንድ	NUMP	
+303	ረፋድ	N	<UNK-Sድ>
+303	እየለፈለፈ	VP	<UNK-Sፈ>
+303	ወደ	PREP	
+303	ቤታቸው	N	
+303	ይሄዳሉ	V	<UNK-Pይ-Sሉ>
+303	።	PUNC	
+304	በእናቱ	NP	<UNK-Pበ-Sቱ>
+304	እጅ	N	
+304	መብላት	VN	<UNK-Pመ-Sት>
+304	የለመደው	VREL	<UNK-Pየ-Sው>
+304	ታዳጊ	ADJ	
+304	ድስት	N	<UNK-Sት>
+304	ጥዶ	NP	<UNK-Sዶ>
+304	ወጥ	N	
+304	መሥራት	VN	
+304	ጀመረ	V	
+304	።	PUNC	
+305	52	NUMCR	
+305	ጊዜያዊ	ADJ	
+305	የሕክምና	NP	
+305	መስጫ	N	
+305	ጤና	N	
+305	ጣቢያዎች	N	
+305	ተቋቁመዋል	V	
+305	።	PUNC	
+306	በቀጣይ	NP	
+306	ጥቂት	ADJ	
+306	ቀናት	N	
+306	የደረሰውን	NP	<UNK-Pየ-Sን>
+306	ሰሊጥ	N	
+306	ሙሉ	N	
+306	በሙሉ	ADJP	
+306	ለመሰብሰብ	NP	
+306	እንዲቻል	VP	
+306	በአካባቢው	NP	
+306	የተስተዋለውን	VREL	<UNK-Pየ-Sን>
+306	ችግር	N	
+306	ሙሉ	N	
+306	በሙሉ	ADJP	
+306	ተቆጣጥሮ	N	<UNK-Sሮ>
+306	የትራንስፖርት	NP	
+306	አገልግሎቱ	N	
+306	ይጀምራል	V	
+306	ብለዋል	V	
+306	።	PUNC	
+307	ተዋሕዶ	N	
+307	ብረሳሽ	N	<UNK-Sሽ>
+307	ቀኜ	ADJ	<UNK-Pቀ>
+307	ትርሳኝ	N	<UNK-Sኝ>
+307	ባላስብሽም	VP	<UNK-Pባ-Sም>
+307	ምላሴ	N	<UNK-Pም>
+307	ከጉረሮየ	VP	<UNK-Pከ>
+307	ይጣበቅ	V	<UNK-Sቅ>
+307	!	PUNC	
+308	ስለ	PREP	
+308	ኢትዮጵያ	N	
+308	ዝም	N	<UNK-Sም>
+308	አልልም	V	<UNK-Pአ-Sም>
+308	፤	PUNC	
+308	ስለ	PREP	
+308	ቤተ	VP	<UNK-Sተ>
+308	ክርስቲያንም	N	<UNK-Sም>
+308	ጸጥ	VP	<UNK-Sጥ>
+308	አልልም	V	<UNK-Pአ-Sም>
+308	!	PUNC	
+309	18	NUMCR	
+309	2019	NUMCR	<UNK-NUM>
+309	5:52	NUMCR	<UNK-NUM>
+309	የክልሉ	NP	
+309	ቴክኒክ	N	
+309	ሙያ	N	
+309	እና	CONJ	
+309	ኢንተርፕራይዝ	NP	<UNK-Sዝ>
+309	ልማት	N	
+309	ቢሮ	N	
+309	በዲፕሎማ	NP	
+309	መርሀ	N	<UNK-Pመ>
+309	ግብር	N	<UNK-Sር>
+309	ለማስተማር	VP	
+309	ከተሰጣቸው	VP	
+309	ዕውቅና	N	
+309	ውጪ	PREP	
+309	ሲያስተምሩ	VP	<UNK-Sሩ>
+309	የተገኙ	VREL	
+309	ዘጠኝ	NUMCR	
+309	ካምፓስ	N	<UNK-Sስ>
+309	እና	CONJ	
+309	ኮሌጆችን	N	<UNK-Sን>
+309	መዝጋቱን	VN	<UNK-Pመ-Sን>
+309	መዘገባችን	VN	<UNK-Pመ-Sን>
+309	ይታወሳል	V	
+309	።	PUNC	
+310	ለሚለው	VP	
+310	ጥያቄም	NC	<UNK-Sም>
+310	ተገቢ	ADJ	
+310	ምላሽ	N	
+310	እንዲቀርብላቸው	VP	<UNK-Pእ-Sው>
+310	ጠይቀዋል	V	
+310	።	PUNC	
+311	የትምህርት	NP	
+311	ፖሊሲው	N	
+311	እየተከለሰ	V	<UNK-Sሰ>
+311	መሆኑን	VN	
+311	ያነሱት	VREL	<UNK-Pያ-Sት>
+311	ጠቅላይ	ADJ	
+311	ሚኒስትሩ	N	
+311	በትምህርት	NP	
+311	ላይ	PREP	
+311	የሚነሱ	VREL	
+311	ጥያቄወችን	N	<UNK-Sን>
+311	እንደሚፈታ	VP	
+311	እና	CONJ	
+311	ከግብረ	NP	<UNK-Sረ>
+311	ገብነት	N	<UNK-Sት>
+311	ጀምሮ	V	
+311	የክህሎት	VREL	<UNK-Pየ-Sት>
+311	ሰልጠናዎችን	N	<UNK-Sን>
+311	እንደሚያካትትም	VP	<UNK-Pእ-Sም>
+311	አስታውቀዋል	V	
+311	።	PUNC	
+312	ኢትዮጲያ	NP	<UNK-Sያ>
+312	የራሷን	VREL	<UNK-Pየ-Sን>
+312	ፊደል	N	<UNK-Sል>
+312	ቀርፃ	V	<UNK-Pቀ>
+312	፣	PUNC	
+312	ብራና	NC	<UNK-Sና>
+312	ፍቃና	NC	<UNK-Sና>
+312	ቀለም	N	
+312	ዳምጣ	VP	<UNK-Sጣ>
+312	የሀገሪቱን	NP	
+312	ኢኮኖሚያዊ	N	
+312	፣	PUNC	
+312	ማህበራዊ	ADJ	
+312	፣	PUNC	
+312	ሃይማኖታዊ	ADJ	
+312	፣	PUNC	
+312	ባህላዊና	ADJC	
+312	ትውፊታዊ	ADJ	<UNK-Sዊ>
+312	ክንዋኔዎች	N	<UNK-Sች>
+312	ተጠብቀው	V	<UNK-Pተ-Sው>
+312	እንዲኖሩ	VP	<UNK-Pእ-Sሩ>
+312	የጥንት	NP	<UNK-Pየ-Sት>
+312	አያቶቻችንና	NC	<UNK-Pአ-Sና>
+312	አባቶቻችን	N	<UNK-Pአ-Sን>
+312	ያደረጉት	VREL	
+312	አስተዋጽኦ	N	<UNK-Pአ>
+312	ዓለምን	N	<UNK-Pአ-Sን>
+312	ያስደመመ	VP	<UNK-Sመ>
+312	ነው	AUX	
+312	።	PUNC	
+313	በተራራው	NP	<UNK-Pበ-Sው>
+313	አካባቢ	N	
+313	የነበሩት	VREL	
+313	እረኞችም	VP	<UNK-Pእ-Sም>
+313	በሚያዩት	NP	<UNK-Pበ-Sት>
+313	ብርሀን	N	<UNK-Sን>
+313	ተደንቀው	V	<UNK-Pተ-Sው>
+313	መምሸቱን	VN	<UNK-Pመ-Sን>
+313	እንኳን	N	
+313	ረስተው	N	<UNK-Sው>
+313	ወደ	PREP	
+313	ቤታቸው	N	
+313	ሳይሄዱ	VP	<UNK-Sዱ>
+313	ቀርተዋል	V	<UNK-Sል>
+313	።	PUNC	
+314	ሚኒስቴሩ	N	
+314	በተካሄደው	VP	
+314	የስርዓተ	NP	<UNK-Sተ>
+314	ትምህርት	N	
+314	ክለሳና	NC	<UNK-Sና>
+314	በዩኒቨርስቲዎች	NP	<UNK-Pበ-Sች>
+314	አደረጃጀት	N	
+314	ዙሪያ	PREP	
+314	በዛሬው	NP	
+314	ዕለት	N	
+314	ለጋዜጠኞች	NP	
+314	መግለጫ	N	
+314	ሰጥቷል	V	
+314	።	PUNC	
+315	ህብረተሰቡም	N	<UNK-Sም>
+315	የፓልም	NP	<UNK-Pየ-Sም>
+315	ዘይትን	N	<UNK-Sን>
+315	መጠቀም	VN	
+315	እንደሌለበት	VP	<UNK-Pእ-Sት>
+315	እና	CONJ	
+315	አቅም	N	
+315	በፈቀደ	VP	<UNK-Sደ>
+315	መጠን	N	
+315	ጥራት	N	
+315	ያላቸውን	VREL	
+315	ዘይቶች	N	<UNK-Sች>
+315	እንዲጠቀም	VP	
+315	የኢትዮጵያ	NP	
+315	ህብረተሰብ	N	
+315	ጤና	N	
+315	ኢንስቲትዩት	N	
+315	አስጠንቅቋል	V	<UNK-Pአ-Sል>
+315	።	PUNC	
+316	የፍኖተ	NP	<UNK-Sተ>
+316	ሰላም	N	
+316	ጤና	N	
+316	ጣቢያ	N	
+316	ላፊ	V	<UNK-Pላ>
+316	አቶ	ADJ	
+316	ሀብታሙ	N	
+316	እንዳለው	VP	
+316	ነፍሰጡር	N	<UNK-Sር>
+316	እናቶች	N	
+316	በእርግዝናና	NPC	<UNK-Pበ-Sና>
+316	በወሊድ	NP	<UNK-Sድ>
+316	ወቅት	N	
+316	ከሚፈጠሩ	VP	<UNK-Sሩ>
+316	የጤና	NP	
+316	ስጋቶች	N	<UNK-Sች>
+316	ነፃ	N	
+316	ለመሆን	VP	
+316	በጤና	NP	
+316	ተቋም	N	
+316	የሚያደርጉትን	VREL	
+316	ክትትል	N	
+316	አጠናክረው	ADV	
+316	እንዲቀጥሉ	VP	
+316	አሳስበዋል	V	
+316	።	PUNC	
+317	የክልሉ	NP	
+317	መንግሥት	N	
+317	ጉዳት	N	
+317	የደረሰባቸዉን	NP	<UNK-Pየ-Sን>
+317	ዜጎችን	N	
+317	ለመደገፍ	NP	
+317	የክልሉ	NP	
+317	አደጋ	N	
+317	መከላክልና	NC	<UNK-Pመ-Sና>
+317	ምግብ	N	
+317	ዋስትና	N	
+317	ማስተባበሪ	N	<UNK-Sሪ>
+317	ከሚያደርገው	VP	<UNK-Pከ-Sው>
+317	ርብርብ	N	
+317	በተጨማሪ	NP	
+317	በምክትል	ADJP	
+317	ርዕሰ	N	
+317	መስተዳድር	N	
+317	ዶ/ር	ADJ	
+317	ፈንታ	N	<UNK-Sታ>
+317	ማንደፍሮ	N	<UNK-Sሮ>
+317	የሚመራ	VREL	
+317	ጊዜዊ	ADJ	<UNK-Sዊ>
+317	ኮሚቴ	N	
+317	አቋቁሞ	V	
+317	እየተንቀሳቀሰ	V	
+317	ይገኛል	AUX	
+317	ብለዋል	V	
+317	።	PUNC	
+318	በጎርፍ	NP	
+318	አደጋ	N	
+318	ወቅት	N	
+318	የክልል	NP	
+318	፣	PUNC	
+318	የፈደራልና	NPC	<UNK-Pየ-Sና>
+318	የፀጥታ	NP	
+318	ይሎችና	NC	<UNK-Sና>
+318	ሌሎች	PRON	
+318	ሕይወት	N	
+318	እንዳይጠፋ	N	<UNK-Sፋ>
+318	ላደረጉት	VP	
+318	ርብርብ	N	
+318	ምሥጋና	N	
+318	ማቅረባቸውን	VN	
+318	የሰላም	NP	
+318	ሚኒስቴር	N	
+318	በፌስቡክ	NP	<UNK-Sክ>
+318	ገጹ	N	<UNK-Pገ>
+318	አመልክቷል	V	
+318	።	PUNC	
+319	የኢትዮጵያ	NP	
+319	ብር	N	
+319	ኖቶች	N	<UNK-Sች>
+319	መቀየር	VN	
+319	ባለሀብቶች	N	
+319	በኢትዮጵያ	NP	
+319	የሚያካሂዱትን	VREL	
+319	ኢንቨስትመንት	N	
+319	በማስፋፋት	NP	
+319	ኢኮኖሚያዊ	ADJ	
+319	አመኔታን	N	<UNK-Pአ-Sን>
+319	እንደሚያሳድግ	VP	<UNK-Sግ>
+319	ተገልጿል	V	
+319	።	PUNC	
+320	በዓሉ	N	
+320	ከኮሮና	NPC	<UNK-Pከ-Sና>
+320	ጋር	PREP	
+320	በተያያዘ	VP	
+320	በፓናል	NP	<UNK-Pበ-Sል>
+320	ዉይይትና	NC	<UNK-Sና>
+320	በሌሎችም	ADJPC	
+320	መሰል	ADJ	
+320	ሁነቶች	N	<UNK-Sች>
+320	ተከብሯል	V	<UNK-Pተ-Sል>
+320	።	PUNC	
+321	ሰሜን	ADV	
+321	አፍሪካዊቷ	NP	<UNK-Sቷ>
+321	አልጄሪያም	NC	<UNK-Pአ-Sም>
+321	ትምህርት	N	
+321	ቤቶችን	N	
+321	መልሳ	N	<UNK-Sሳ>
+321	ለመክፈት	NP	
+321	የኮሮናቫይረስ	NP	<UNK-Pየ-Sስ>
+321	ወረርሽን	N	<UNK-Pወ-Sን>
+321	ስርጭት	N	
+321	ሁኔታ	N	
+321	እንደሚወሰን	N	<UNK-Pእ-Sን>
+321	ጠቅላይ	ADJ	
+321	ሚኒስትሩ	N	
+321	አስታወቁ	V	
+321	።	PUNC	
+322	ምንጭ	N	
+322	አብመድከአማራ	NP	<UNK-Sራ>
+322	ክልል	N	
+322	ትምህርት	N	
+322	ቢሮ	N	
+322	የተላለፈ	VREL	
+322	መልእክት	N	
+322	!	PUNC	
+323	ቤተሰብም	N	<UNK-Sም>
+323	እራስዋን	N	<UNK-Pእ-Sን>
+323	ከማነጋገር	NP	<UNK-Pከ-Sር>
+323	ውጪ	N	
+323	ምንም	PRON	
+323	ማድረግ	VN	
+323	እንደማይችሉ	VP	<UNK-Pእ-Sሉ>
+323	ሲነግሩት	N	<UNK-Sት>
+323	የሚስትን	VREL	<UNK-Pየ-Sን>
+323	እናት	V	<UNK-Pእ-Sት>
+323	፣	PUNC	
+323	የሚስትን	NP	<UNK-Pየ-Sን>
+323	የእንጀራ	NP	<UNK-Pየ-Sራ>
+323	አባት	N	
+323	፣	PUNC	
+323	የእህት	NP	<UNK-Pየ-Sት>
+323	ባል	V	<UNK-Sል>
+323	፣	PUNC	
+323	እንዲሁም	PRONP	
+323	ከተቀጠረች	NP	<UNK-Pከ-Sች>
+323	ሶስት	NUMCR	
+323	ቀናት	N	
+323	የሆናትን	VREL	<UNK-Pየ-Sን>
+323	የቤት	NP	
+323	ሰራተኛ	N	
+323	በጥይት	NP	<UNK-Pበ-Sት>
+323	ተኩሶ	N	<UNK-Sሶ>
+323	ገድሏል	VP	<UNK-Sል>
+323	ብለዋል	V	
+323	አቶ	ADJ	
+323	ጄይላን	N	<UNK-Sን>
+323	።	PUNC	
+324	ለመላው	ADJP	
+324	የአማራ	NP	
+324	ሕዝብ	N	
+324	እና	CONJ	
+324	ኢትዮጵያውያንም	PRON	<UNK-Sም>
+324	እንኳን	UNC	
+324	ለ2013	NUMP	<UNK-NUM-AFFIX>
+324	አዲስ	ADJ	
+324	ዓመት	N	
+324	አደረሳችሁ	N	<UNK-Pአ>
+324	ብለዋል	V	
+324	።	PUNC	
+325	ብሄራዊ	ADJ	
+325	ባንክ	N	
+325	የመመሪያውን	NP	<UNK-Pየ-Sን>
+325	አፈጻጸም	N	
+325	ይከታተላል	V	<UNK-Pይ-Sል>
+325	፣	PUNC	
+325	ይገመግማል	V	<UNK-Pይ-Sል>
+325	ያሉት	VREL	
+325	ዶክተር	ADJ	
+325	ይናገር	N	<UNK-Sር>
+325	፣	PUNC	
+325	መመሪያው	N	
+325	ሲፈጸም	VPC	<UNK-Sም>
+325	አንዳንድ	PRON	
+325	ተግዳሮቶች	N	<UNK-Pተ-Sች>
+325	ሊያጋጥሙ	VP	
+325	ቢችሉም	VP	<UNK-Pቢ-Sም>
+325	ባንኮች	N	
+325	መመሪያውን	N	
+325	መፈጸም	VN	
+325	ግዴታቸው	N	
+325	እንደሆነ	VP	
+325	አሳስበዋል	V	
+325	።	PUNC	
+326	ከአረንጓዴ	NP	<UNK-Pከ>
+326	አሻራ	N	<UNK-Sራ>
+326	መርሃ	N	<UNK-Pመ>
+326	ግብር	N	<UNK-Sር>
+326	ጋር	PREP	
+326	ሲዳመር	N	<UNK-Sር>
+326	ደግሞ	CONJ	
+326	አዲስ	ADJ	
+326	አበባን	N	<UNK-Pአ-Sን>
+326	እንደ	PREP	
+326	ስሟ	NP	<UNK-Pስ>
+326	አዲስና	NC	<UNK-Pአ-Sና>
+326	አበባ	N	
+326	የሚያደርጋት	VREL	<UNK-Pየ-Sት>
+326	ነው	AUX	
+326	።	PUNC	
+327	አንድ	NUMCR	
+327	ዓመት	N	
+327	ጨርሰህ	N	<UNK-Sህ>
+327	ሌላ	ADJ	
+327	ዓመት	N	
+327	ለማዬት	NP	<UNK-Pለ-Sት>
+327	ከታደልክ	N	<UNK-Sክ>
+327	አመስግን	V	<UNK-Pአ-Sን>
+327	፤	PUNC	
+327	በአሮጌው	NP	<UNK-Pበ-Sው>
+327	ዘመን	N	
+327	የቀሩት	VREL	
+327	ብዙ	ADJ	
+327	ናቸውና	N	<UNK-Sና>
+327	።	PUNC	
+328	የአማራ	NP	
+328	ክልል	N	
+328	ምክር	N	
+328	ቤት	N	
+328	በ2012	NUMP	<UNK-NUM-AFFIX>
+328	ዓ	N	<UNK-Pአ>
+328	ም	N	<UNK-Sም>
+328	ለላቀ	VP	<UNK-Sቀ>
+328	የሕዝብ	NP	
+328	ተጠቃሚነት	N	
+328	፣	PUNC	
+328	ለሰላም	NP	
+328	መስፈን	VN	
+328	፣	PUNC	
+328	ለሕግ	NP	<UNK-Sግ>
+328	የበላይነት	NP	
+328	መረጋገጥ	VP	<UNK-Sጥ>
+328	ያከናወናቸውን	VREL	<UNK-Pያ-Sን>
+328	መልካም	ADJ	
+328	ሥራዎች	N	
+328	በማስቀጠል	NP	<UNK-Pበ-Sል>
+328	በ2013	NUMP	<UNK-NUM-AFFIX>
+328	ዓ	N	<UNK-Pአ>
+328	ም	N	<UNK-Sም>
+328	የተሻለ	VREL	
+328	ሥራ	N	
+328	እንደሚሠራም	VP	<UNK-Pእ-Sም>
+328	ገልጸዋል	V	
+328	።	PUNC	
+329	በመሆኑም	NPC	
+329	የገቢ	NP	
+329	ማስገኛ	N	
+329	ስራ	N	
+329	ላይ	PREP	
+329	ባለመሰማራቴ	VP	<UNK-Pባ>
+329	የልጄን	NP	<UNK-Pየ-Sን>
+329	ፍላጎት	N	
+329	ለማሟላት	NP	
+329	እየተቸገርኩ	NP	<UNK-Sኩ>
+329	ነዉ	N	<UNK-Pነ>
+329	ያሉት	VREL	
+329	እማዉራዉ	VP	<UNK-Pእ>
+329	ለተደረገላቸዉ	NP	<UNK-Pለ>
+329	ድጋፍ	N	
+329	አመስግነዋል	V	<UNK-Pአ-Sል>
+329	።	PUNC	
+330	የጥናቱ	NP	
+330	ውጤት	N	
+330	ሙሉ	ADJ	
+330	ለሙሉ	N	<UNK-Sሉ>
+330	እንደተጠናቀቀም	VP	<UNK-Pእ-Sም>
+330	ሊወሰድ	N	<UNK-Sድ>
+330	የሚችለው	VREL	
+330	ዘላቂ	ADJ	
+330	መፍትሄ	N	
+330	ለመንግስት	NP	
+330	ቀርቦ	V	
+330	በቀጣይ	NP	
+330	ውሳኔ	N	
+330	እንደሚያገኝም	VP	<UNK-Pእ-Sም>
+330	ይጠበቃል	V	
+330	ሲለል	V	<UNK-Sል>
+330	የዘገበው	VREL	<UNK-Pየ-Sው>
+330	ኢቢሲ	V	<UNK-Pኢ>
+330	ነው	AUX	
+330	።	PUNC	
+331	መልዕክቶችም	N	<UNK-Pመ-Sም>
+331	የኮሮና	NPC	<UNK-Pየ-Sና>
+331	ቫረስ	NP	<UNK-Sስ>
+331	ወረርሽን	N	<UNK-Pወ-Sን>
+331	በጋራ	ADV	
+331	እንከላከል	VP	<UNK-Pእ-Sል>
+331	!	PUNC	
+332	የፓርቲው	NP	<UNK-Pየ-Sው>
+332	የውጭ	NP	
+332	እና	CONJ	
+332	አለም	N	
+332	አቀፍ	ADJ	
+332	ግንኙነት	N	
+332	ሃላፊ	N	
+332	ዶክተር	ADJ	
+332	ቢቂላ	N	<UNK-Sላ>
+332	ሁሪሳ	N	<UNK-Sሳ>
+332	ከፋና	NC	
+332	ብሮድካስቲንግ	NP	<UNK-Sግ>
+332	ኮርፖሬት	N	<UNK-Sት>
+332	ጋር	PREP	
+332	ባደረጉት	VP	
+332	ቆይታ	N	
+332	፥	PUNC	<UNK-PUNCT>
+332	በተጠናቀቀው	VP	
+332	ዓመት	N	
+332	የብልጽግና	NPC	<UNK-Pየ-Sና>
+332	ፓርቲ	N	
+332	አለም	N	
+332	አቀፍና	NC	<UNK-Pአ-Sና>
+332	ሃገራዊ	ADJP	<UNK-Sዊ>
+332	ፈተናዎቹን	N	<UNK-Sን>
+332	አልፎ	V	
+332	ድንቅ	NP	<UNK-Sቅ>
+332	ውጤት	N	
+332	አስመዝግቧል	V	<UNK-Pአ-Sል>
+332	ብለዋል	V	
+332	።	PUNC	
+333	የለውጥ	NP	
+333	ጉዞውን	N	<UNK-Sን>
+333	ለመጎተት	NP	<UNK-Pለ-Sት>
+333	የሞከሩ	VREL	<UNK-Pየ-Sሩ>
+333	የብሄርና	NPC	<UNK-Pየ-Sና>
+333	የሃይማኖትን	NP	<UNK-Pየ-Sን>
+333	ፅንፈኝነት	N	<UNK-Sት>
+333	ያስከተሉት	VREL	<UNK-Pያ-Sት>
+333	መፈናቀልና	NC	<UNK-Pመ-Sና>
+333	ጉዳት	N	
+333	መከሰቱን	VN	
+333	ጠቁመው	V	
+333	፤	PUNC	
+333	በለውጡ	NP	<UNK-Sጡ>
+333	የተመዘገቡ	VREL	
+333	ድንቅ	NP	<UNK-Sቅ>
+333	ስኬቶችን	N	<UNK-Pስ-Sን>
+333	ለማደብዘዝ	N	<UNK-Sዝ>
+333	መሞከራቸውን	VN	<UNK-Pመ-Sን>
+333	አንስተዋል	V	<UNK-Pአ-Sል>
+333	።	PUNC	
+334	ሚኒስቴሩ	N	
+334	እንዳለው	VP	
+334	በአንድ	NUMP	
+334	ክፍል	N	
+334	የሚማሩ	VREL	<UNK-Pየ-Sሩ>
+334	ተማሪዎችን	N	
+334	ቁጥር	N	
+334	በመመጠንና	VPC	<UNK-Pበ-Sና>
+334	ሌሎች	PRON	
+334	አማራጮችን	N	
+334	በመጠቀም	NP	
+334	ትምህርት	N	
+334	ማስጀመር	N	<UNK-Sር>
+334	በሚቻልበት	NP	
+334	መንገድ	N	
+334	ላይ	PREP	
+334	ጥናት	N	
+334	ተደርጓል	V	
+334	።	PUNC	
+335	በሁለተኛ	NUMP	
+335	ደረጃ	N	
+335	ትምህርት	N	
+335	ቤቶች	N	
+335	19	NUMCR	
+335	በመቶ	NUMP	
+335	ተማሪዎች	N	
+335	ወይም	CONJ	
+335	ከ20	NUMP	
+335	እስከ	PREP	
+335	25	NUMCR	
+335	የሚሆኑት	VREL	
+335	በአንድ	NUMP	
+335	ክፍል	N	
+335	ውስጥ	PREP	
+335	እንዲማሩ	VP	
+335	እንዲሁም	PRONP	
+335	50	NUMCR	
+335	በመቶ	NUMP	
+335	የሚሆኑት	VREL	
+335	ደግሞ	CONJ	
+335	በፈረቃ	N	<UNK-Sቃ>
+335	የሚማሩ	VREL	<UNK-Pየ-Sሩ>
+335	ይሆናል	V	
+335	።	PUNC	
+336	የምስራቅ	NP	
+336	ጎጃም	N	
+336	ዞን	N	
+336	አስተባባሪ	N	
+336	አመራሮች	N	
+336	ሴቶችን	N	
+336	ህጻናትንና	NC	
+336	ወጣቶችን	N	
+336	ተጠቃሚ	N	
+336	ለማድረግ	NP	
+336	ባቀድነው	VP	<UNK-Pባ-Sው>
+336	እቅድ	N	
+336	እቅዱን	N	
+336	በማዳበር	NP	
+336	በኦሬንቴሽን	NP	<UNK-Pበ-Sን>
+336	እና	CONJ	
+336	በመሥክ	NP	
+336	ሥራ	N	
+336	ጉብኝትና	NC	<UNK-Sና>
+336	ተሞክሮ	N	
+336	ልውውጥ	N	
+336	ከመገኘትና	NPC	<UNK-Pከ-Sና>
+336	እቅዱ	N	
+336	ተፈጻሚ	N	<UNK-Sሚ>
+336	እንዲሆን	VP	
+336	የአመራርነት	VREL	<UNK-Pየ-Sት>
+336	ድጋፋችሁ	N	<UNK-Pድ>
+336	ሁሌም	NC	<UNK-Sም>
+336	ስላልተለየን	N	<UNK-Pስ-Sን>
+336	ከሁሉም	PRONP	
+336	ዞኖች	N	
+336	ቀዳሚ	ADJ	
+336	ሆነናል	N	<UNK-Sል>
+336	እናመሠግናለን	V	<UNK-Pእ-Sን>
+336	!	PUNC	
+337	የሕዝባችንም	NP	<UNK-Pየ-Sም>
+337	ፍላጎት	N	
+337	በሕገ	NP	
+337	ወጥ	ADJ	
+337	መንገድ	N	
+337	ተደራጅቶ	V	
+337	የሠላም	NP	
+337	ጠንቅ	N	<UNK-Sቅ>
+337	የሆነውን	VREL	
+337	ቡድን	N	
+337	በሠለጠነና	NPC	<UNK-Pበ-Sና>
+337	በሠላማዊ	ADJP	
+337	መንገድ	N	
+337	መልክ	N	
+337	ማስያዝና	NC	<UNK-Pማ-Sና>
+337	ሕዝባችን	N	<UNK-Sን>
+337	እንደፈለገ	VP	<UNK-Pእ>
+337	እንዲንቀሳቀስ	VP	
+337	፣	PUNC	
+337	የክልሉ	NP	
+337	አመራርም	N	<UNK-Pአ-Sም>
+337	ተረጋግቶ	VP	<UNK-Sቶ>
+337	ሕዝቡን	N	
+337	እንዲያገለግል	VP	<UNK-Pእ-Sል>
+337	ምቹ	ADJ	
+337	ሁኔታ	N	
+337	መፍጠር	VN	
+337	ነው	V	
+337	።	PUNC	
+338	ግድቡ	NP	<UNK-Sቡ>
+338	ለአገሮቹ	NP	<UNK-Pለ-Sቹ>
+338	ከሚያስገኝላቸው	NP	<UNK-Pከ-Sው>
+338	ጥቅሞች	N	<UNK-Sች>
+338	አንዱ	NUMCR	
+338	የጎርፍ	NP	
+338	አደጋ	N	
+338	መቀነስ	VN	
+338	መሆኑንም	VN	
+338	ስታስታውቅ	V	<UNK-Sቅ>
+338	ነበር	AUX	
+338	።	PUNC	
+339	ችግር	N	
+339	ሲፈጥሩ	VP	<UNK-Sሩ>
+339	የነበሩ	VREL	
+339	አደረጃጀቶች	N	
+339	ፈቃደኞ	N	<UNK-Pፈ>
+339	የሆኑት	VREL	
+339	በሠላም	NP	
+339	እና	CONJ	
+339	በምህረት	NP	<UNK-Pበ-Sት>
+339	እንዲገቡ	VP	
+339	መደረጋቸውን	VN	<UNK-Pመ-Sን>
+339	አቶ	ADJ	
+339	ሲሳይ	N	
+339	ገልፀዋል	V	
+339	።	PUNC	
+340	ኮሮናቫይረስ	NP	<UNK-Sስ>
+340	ጠፋም	NC	<UNK-Sም>
+340	አልጠፋ	N	<UNK-Sፋ>
+340	በሚቀጥለው	VP	
+340	ዓመት	N	
+340	ኦሊምፒክ	N	<UNK-Sክ>
+340	ይካሄዳል	V	
+340	ተባለ	V	
+340	በኮሮናቫይረስ	NP	<UNK-Pበ-Sስ>
+340	ምክንያት	N	
+340	ላልተወሰነ	VREL	<UNK-Sነ>
+340	ጊዜ	N	
+340	ተራዝሞ	V	<UNK-Sሞ>
+340	የነበረው	VREL	
+340	የቶኪዮ	NP	<UNK-Pየ>
+340	ኦሊምፒክ	N	<UNK-Sክ>
+340	በሚቀጥለው	VP	
+340	ዓመት	N	
+340	በማንኛውም	PRONP	
+340	ሁኔታ	N	
+340	እንደሚካሄድ	VP	
+340	ዓለም	N	
+340	አቀፉ	VP	<UNK-Sፉ>
+340	የኦሎምፒክ	NP	
+340	ኮሚቴ	N	
+340	አስታወቀ	V	
+340	።	PUNC	
+341	የፌደራል	NP	<UNK-Pየ-Sል>
+341	ትራንስፖርት	N	
+341	ባለሥልጣን	N	
+341	የአዋጁ	NP	<UNK-Pየ>
+341	ጊዜ	N	
+341	መጠናቀቁንበማስመልከት	VN	<UNK-Pመ-Sት>
+341	ዕገዳው	VP	<UNK-Pእ-Sው>
+341	የተነሳ	VP	
+341	መሆኑን	VN	
+341	ዛሬ	ADV	
+341	ለቢሮው	VP	<UNK-Pለ-Sው>
+341	በላከውደብዳቤ	NP	<UNK-Pበ>
+341	ማሳወቁን	VN	<UNK-Pማ-Sን>
+341	ገልጸዋል	V	
+341	።	PUNC	
+342	፦	PUNC	<UNK-PUNCT>
+342	ከሁሉም	PRONP	
+342	ተቋም	N	
+342	ቡድን	N	
+342	መሪዎች	N	
+342	ጋር	PREP	
+342	ነገ	ADV	
+342	የጋራ	NP	
+342	ይደረጋል	V	
+342	።	PUNC	
+343	ከብዙ	NP	<UNK-Sዙ>
+343	ደም	N	
+343	መፋሰስና	NC	<UNK-Pመ-Sና>
+343	ፍጥጫ	N	<UNK-Pፍ>
+343	መሃል	PREP	<UNK-Pመ-Sል>
+343	አንዱ	NUMCR	
+343	ሌላውን	N	<UNK-Sን>
+343	ይቅር	VN	<UNK-Sር>
+343	ብሎ	V	
+343	የኖሩበት	VREL	<UNK-Pየ-Sት>
+343	ዘመን	N	
+343	አለም	N	
+343	ብለዋል	V	
+343	።	PUNC	
+344	ህዝቡ	N	
+344	የሚደርስበትን	NP	<UNK-Pየ-Sን>
+344	ጫና	N	
+344	እና	CONJ	
+344	እንግልት	VP	<UNK-Pእ-Sት>
+344	ተቋቁሞ	V	
+344	በተረጋጋ	VP	
+344	ሁኔታ	N	
+344	ህይወቱን	N	<UNK-Sን>
+344	እንዲቀጥል	VP	
+344	ፓርቲያቸው	N	<UNK-Sው>
+344	በዘረጋው	NP	<UNK-Pበ-Sው>
+344	መዋቅር	N	
+344	ተጠቅሞ	VP	
+344	መልዕክት	N	
+344	እያስተላለፈ	VP	<UNK-Sፈ>
+344	መሆኑን	VN	
+344	የገለጹት	VREL	
+344	አቶ	ADJ	
+344	አግዘው	V	<UNK-Pአ-Sው>
+344	፤	PUNC	
+344	በትግራይ	NP	
+344	ያለውን	VREL	
+344	የመብት	NP	
+344	ጥሰት	N	<UNK-Sት>
+344	ለፌዴራል	NP	
+344	መንግስት	N	
+344	እና	CONJ	
+344	ለመገናኛ	NP	
+344	ብዙሃን	N	
+344	በማሳወቅ	NP	<UNK-Sቅ>
+344	መፍትሄ	N	
+344	እንዲገኝ	VP	
+344	እየጣሩ	VP	<UNK-Pእ-Sሩ>
+344	መሆኑን	VN	
+344	አስታውቀዋል	V	
+344	።	PUNC	
+345	ልጃገረዶች	N	
+345	እግራቸውና	VPC	<UNK-Pእ-Sና>
+345	እጃቸውን	NP	
+345	እንሶስላ	N	<UNK-Sላ>
+345	ይሞቃሉ	V	<UNK-Pይ-Sሉ>
+345	፣	PUNC	
+345	አይናቸውን	N	<UNK-Pአ-Sን>
+345	ይኳኳላሉ	V	<UNK-Pይ-Sሉ>
+345	፣	PUNC	
+345	የተለያዩ	VREL	
+345	ጌጣጌጦችን	N	<UNK-Sን>
+345	ማለትም	CONJ	
+345	ድሪ	NP	<UNK-Sሪ>
+345	፣	PUNC	
+345	አልቦ	V	<UNK-Sቦ>
+345	፣	PUNC	
+345	አምባር	N	<UNK-Sር>
+345	፣	PUNC	
+345	ጨረቃ	NP	<UNK-Sቃ>
+345	ጠልሰም	N	<UNK-Sም>
+345	፣	PUNC	
+345	ጠገራ	NP	<UNK-Sራ>
+345	ብር	N	
+345	፣	PUNC	
+345	የጆሮ	NP	<UNK-Sሮ>
+345	ጉትቻ	N	<UNK-Sቻ>
+345	የመሳሰሉትን	VREL	<UNK-Pየ-Sን>
+345	በመጠቀም	NP	
+345	ይዋባሉ	V	<UNK-Pይ-Sሉ>
+345	።	PUNC	
+346	በምስራቅ	NP	
+346	ጎጃም	N	
+346	ዞን	N	
+346	በእናርጅ	NP	<UNK-Sጅ>
+346	እናውጋ	N	<UNK-Sጋ>
+346	ወረዳ	N	
+346	በደብረ	VP	<UNK-Sረ>
+346	ወርቅ	N	
+346	ከተማ	N	
+346	02	NUMCR	
+346	እና	CONJ	
+346	03	NUMCR	<UNK-NUM>
+346	ቀበሌ	N	
+346	ላይ	PREP	
+346	ለተጋላጭ	VREL	<UNK-Sጭ>
+346	የህብረተሰብ	NP	
+346	ክፍሎች	N	
+346	የመኖሪያ	NP	
+346	ቤት	N	
+346	ግንባታ	N	
+346	እየተካሄደ	V	
+346	መሆኑን	VN	
+346	የሁለቱ	NUMP	
+346	ቀበሌ	N	
+346	አስተዳዳሪዎች	N	
+346	ገልጸዋል	V	
+346	።	PUNC	
+347	አሁን	ADV	
+347	ያሉት	VREL	
+347	መሪዎች	N	
+347	ይህንን	PRON	
+347	ውለታ	NP	<UNK-Sታ>
+347	ሊውሉልን	N	<UNK-Sን>
+347	ይገባል	V	
+347	፣	PUNC	
+347	ይህ	PRON	
+347	ካልሆነ	VP	
+347	ግን	CONJ	
+347	አገሪቷ	N	
+347	ተመሳሳይ	ADJ	
+347	አዙሪት	N	<UNK-Pአ-Sት>
+347	ውስጥ	PREP	
+347	መውደቋ	VN	<UNK-Pመ>
+347	የማይቀር	VREL	<UNK-Pየ-Sር>
+347	ነው	AUX	
+347	ሲሉ	VP	
+347	ስጋታቸውን	N	<UNK-Pስ-Sን>
+347	ገልጸዋል	V	
+347	።	PUNC	
+348	በሴረኞች	NP	<UNK-Pበ-Sች>
+348	የተተበተበ	NP	<UNK-Pየ>
+348	ሴራ	N	<UNK-Sራ>
+348	የተጨናገፈውና	NPC	<UNK-Pየ-Sና>
+348	ተመልሶ	N	<UNK-Sሶ>
+348	ለህዝባችን	NP	<UNK-Pለ-Sን>
+348	ሸክም	N	<UNK-Sም>
+348	የሆነውና	NPC	<UNK-Pየ-Sና>
+348	እስከዚህች	N	<UNK-Pእ-Sች>
+348	ሰከንድ	N	<UNK-Sድ>
+348	ድረስ	PREP	
+348	ዋጋ	N	
+348	እያስከፈለን	N	<UNK-Pእ-Sን>
+348	ያለው	VREL	
+348	ለምንድ	N	<UNK-Sድ>
+348	ነው	AUX	
+348	?	PUNC	<UNK-PUNCT>
+349	ሀገራቸው	N	
+349	እንድትጠፋ	VP	<UNK-Sፋ>
+349	የሚመጸውቱ	NP	<UNK-Pየ-Sቱ>
+349	፣	PUNC	
+349	በክብሯ	NP	<UNK-Pበ>
+349	የሚዋረዱ	V	<UNK-Sዱ>
+349	፣	PUNC	
+349	በአንድነቷ	NP	<UNK-Sቷ>
+349	መሠረቶች	N	<UNK-Pመ-Sች>
+349	ሁሉ	PRON	
+349	የልዩነት	NP	<UNK-Pየ-Sት>
+349	መለዮ	N	<UNK-Pመ>
+349	ብቻ	ADV	
+349	እያበጁ	VP	<UNK-Pእ>
+349	የሚበለጽጉ	VP	<UNK-Sጉ>
+349	መኖራቸው	VN	
+349	ልብ	NP	<UNK-Sብ>
+349	የሚነካ	N	<UNK-Sካ>
+349	ሲሉ	VP	
+349	ገልጸውታል	V	<UNK-Sል>
+349	።	PUNC	
+350	እናም	VPC	<UNK-Pእ-Sም>
+350	ይህ	PRON	
+350	ሁሉ	PRON	
+350	እልቆ	VP	<UNK-Pእ>
+350	መሳፍርት	VN	<UNK-Pመ-Sት>
+350	ጸጋ	VP	<UNK-Sጋ>
+350	ብዙ	ADJ	
+350	ጠላቶች	N	<UNK-Sች>
+350	እንድታፈራ	N	<UNK-Sራ>
+350	አድርጓል	V	
+350	።	PUNC	
+351	ምክንያቱም	N	<UNK-Sም>
+351	ሀገርን	N	
+351	ማፍቀር	N	<UNK-Sር>
+351	እና	CONJ	
+351	ማክበር	N	<UNK-Sር>
+351	ራሱን	PRON	
+351	የቻለ	VREL	
+351	ግብ	N	
+351	ነው	AUX	
+351	ባይ	VREL	<UNK-Sይ>
+351	ናቸው	AUX	
+351	።	PUNC	
+352	አቶ	ADJ	
+352	አየለ	VP	<UNK-Sለ>
+352	የአምበር	NP	<UNK-Pየ-Sር>
+352	ከተማ	N	
+352	ዋና	ADJ	
+352	ስራአስኪያጅ	N	
+352	በመሆን	NP	
+352	ህዝብና	NC	
+352	መንግስትን	N	
+352	ሲያገለግሉ	VP	
+352	ቆይተዋል	V	
+352	።	PUNC	
+353	የኤሌክትሪክ	NP	
+353	ይል	V	<UNK-Pይ-Sል>
+353	በዋነኛነት	NP	
+353	ቴክኒካል	N	<UNK-Sል>
+353	እና	CONJ	
+353	ቴክኒካል	N	<UNK-Sል>
+353	ባልሆነ	VP	
+353	በሁለት	NUMP	
+353	አይነት	N	
+353	መንገዶች	N	
+353	ብክነት	N	
+353	ሊከሰት	VP	
+353	እንደሚችል	VP	
+353	ተገልጿል	V	
+353	።	PUNC	
+354	ተቋሙ	N	
+354	ቴክኒካል	VP	<UNK-Sል>
+354	የሃይል	NP	
+354	ብክነትን	N	<UNK-Sን>
+354	ለመቀነስም	NP	<UNK-Pለ-Sም>
+354	የተለያዩ	VREL	
+354	ስራዎች	N	
+354	ሲያከናውን	N	<UNK-Sን>
+354	መቆየቱን	VN	
+354	በመግለፅ	NP	<UNK-Pበ>
+354	፤	PUNC	
+354	በ2013	NUMP	<UNK-NUM-AFFIX>
+354	በጀት	N	
+354	አመትም	N	
+354	ሊከሰቱ	V	
+354	የሚችሉ	VREL	
+354	ቴክኒካልና	NC	<UNK-Sና>
+354	ቴክኒካል	N	<UNK-Sል>
+354	ያልሆኑ	VREL	
+354	የሃይል	NP	
+354	ብክነቶችን	N	<UNK-Sን>
+354	ለመቀነስ	NP	
+354	ሰፊ	ADJ	
+354	እቅድ	N	
+354	ይዞ	V	
+354	እየተንቀሳቀሰ	V	
+354	እንደሚገኝ	VP	
+354	ተጠቁሟል	V	
+354	።	PUNC	
+355	እነዚህ	PRONP	
+355	አካላት	N	
+355	በጊዜያቸው	NP	<UNK-Pበ-Sው>
+355	ወቅቱ	N	<UNK-Sቱ>
+355	የሚጠይቀውን	NP	<UNK-Pየ-Sን>
+355	መንገድ	N	
+355	ሂደው	N	<UNK-Sው>
+355	ብዙ	ADJ	
+355	ሠርተዋል	V	
+355	፤	PUNC	
+355	ለአገርም	NPC	<UNK-Pለ-Sም>
+355	ያበረከቱት	NP	<UNK-Pያ-Sት>
+355	ነገር	N	
+355	አለ	V	
+355	።	PUNC	
+356	የቀደሙት	NP	<UNK-Pየ-Sት>
+356	የትናንት	VREL	<UNK-Pየ-Sት>
+356	ፖለቲከኞች	N	<UNK-Sች>
+356	ሌላ	ADJ	
+356	ሰው	N	
+356	እንዲመጣባቸው	VP	<UNK-Pእ-Sው>
+356	አይፈልጉም	V	<UNK-Pአ-Sም>
+356	፤	PUNC	
+356	ወጣት	N	
+356	ፖለቲከኛን	N	<UNK-Sን>
+356	ማየት	N	<UNK-Sት>
+356	ያማቸዋል	V	<UNK-Pያ-Sል>
+356	ያሉት	VREL	
+356	አቶ	ADJ	
+356	ሙሳ	N	
+356	፤	PUNC	
+356	ይህ	PRON	
+356	ደግሞ	ADV	
+356	በሀገሪቱ	NP	
+356	ፖለቲከኛም	N	<UNK-Sም>
+356	ሆነ	V	
+356	ፖለቲካው	VP	<UNK-Sው>
+356	እንዳይፈጠር	VP	<UNK-Pእ-Sር>
+356	ከማድረጉም	NPC	<UNK-Pከ-Sም>
+356	በላይ	NP	
+356	ወጣቱን	N	
+356	የእሳት	NP	
+356	እራት	VP	<UNK-Pእ-Sት>
+356	እንጂ	CONJ	
+356	ባለተስፋ	NP	<UNK-Sፋ>
+356	አላደረጉትም	N	<UNK-Pአ-Sም>
+356	ብለዋል	V	
+356	።	PUNC	
+357	ህዝቡም	N	<UNK-Sም>
+357	ከፓርቲው	VP	<UNK-Pከ-Sው>
+357	የሚጠብቀውን	NP	<UNK-Pየ-Sን>
+357	እያገኘ	VP	
+357	አይደለም	V	
+357	።	PUNC	
+358	በመሆኑም	NP	
+358	ዓለም	N	
+358	ከደረሰበት	VP	<UNK-Pከ-Sት>
+358	ተለዋዋጭ	N	<UNK-Sጭ>
+358	የሳይንስ	NP	
+358	እና	CONJ	
+358	ቴክኖሎጂ	N	
+358	ሥራዎች	N	
+358	ጋር	PREP	
+358	አብሮ	V	
+358	የሚሄድ	NP	<UNK-Pየ-Sድ>
+358	፣	PUNC	
+358	የልማት	NP	
+358	እና	CONJ	
+358	ምጣኔ	N	
+358	ሀብት	N	
+358	እድገትን	N	
+358	ለማፋጠን	NP	
+358	ክለሳ	N	
+358	ማድረግ	VN	
+358	ማስፈለጉንም	VN	<UNK-Pማ-Sም>
+358	ጠቅሰዋል	V	
+358	።	PUNC	
+359	የተወደዳችሁ	NP	<UNK-Pየ>
+359	የሀገራችን	VREL	<UNK-Pየ-Sን>
+359	ሕዝቦችሀገራዊ	ADJ	<UNK-Sዊ>
+359	ለውጡ	N	
+359	ባለፉት	VP	
+359	ሁለት	NUMCR	
+359	ዓመታት	N	
+359	ድልን	N	<UNK-Sን>
+359	፣	PUNC	
+359	ፈተናን	N	
+359	እና	CONJ	
+359	ተስፋን	N	<UNK-Pተ-Sን>
+359	እያፈራረቀ	VP	<UNK-Sቀ>
+359	በዓይነቱና	NPC	<UNK-Pበ-Sና>
+359	በፍጥነቱ	NP	<UNK-Pበ-Sቱ>
+359	ወደተለየ	N	<UNK-Pወ>
+359	አዲስ	ADJ	
+359	ምእራፍ	N	
+359	እየተሸጋገረ	VP	<UNK-Sረ>
+359	ይገኛል	V	
+359	።	PUNC	
+360	የኮሮና	NPC	<UNK-Pየ-Sና>
+360	ወረሽን	N	<UNK-Pወ-Sን>
+360	በኢኮኖሚው	NP	
+360	ላይ	PREP	
+360	የሚያሳድረውን	VREL	<UNK-Pየ-Sን>
+360	ተጽዕኖ	N	<UNK-Pተ>
+360	ለመከላከል	VP	
+360	10	NUMCR	
+360	ቢሊዮን	N	<UNK-Sን>
+360	ብር	N	
+360	ለግሉ	ADJP	
+360	ዘርፍ	N	
+360	ፈሰስ	N	<UNK-Sስ>
+360	ተደርጓል	V	
+360	።	PUNC	
+361	አዲስ	ADJ	
+361	እናት	N	<UNK-Pእ-Sት>
+361	ሊያመታላችሁ	VP	<UNK-Pሊ>
+361	እኮ	V	<UNK-Pእ>
+361	ነው	AUX	
+361	፣	PUNC	
+361	ሰብልዬ	N	<UNK-Pሰ>
+361	።	PUNC	
+362	የህክምና	NP	
+362	ባለሙያ	N	
+362	መሆናቸውን	VN	
+362	የነገሩንና	NPC	<UNK-Pየ-Sና>
+362	ስማቸውን	N	<UNK-Pስ-Sን>
+362	መጥቀስ	N	<UNK-Sስ>
+362	ያልፈለጉት	VREL	<UNK-Pያ-Sት>
+362	ወይዘሮም	NC	<UNK-Sም>
+362	በሳምንት	NP	
+362	አንድ	NUMCR	
+362	ቀን	N	
+362	ውሃ	N	
+362	ለመቅዳት	NP	<UNK-Pለ-Sት>
+362	ስል	N	<UNK-Sል>
+362	ብቻ	ADV	
+362	ሳልወድ	NP	<UNK-Sድ>
+362	በግድ	N	<UNK-Sድ>
+362	ከሥራ	NP	
+362	እቀራለሁ	N	<UNK-Pእ>
+362	ሲሉ	VP	
+362	ነው	AUX	
+362	የነገሩን	NP	<UNK-Pየ-Sን>
+362	።	PUNC	
+363	ነገር	N	
+363	ግን	CONJ	
+363	አሁን	ADV	
+363	ጥሬ	ADJ	
+363	ዕቃ	N	
+363	ማቅረብ	VN	
+363	የምንችልባቸው	VREL	<UNK-Pየ-Sው>
+363	አጋጣሚዎች	N	<UNK-Pአ-Sች>
+363	አሉ	V	
+363	።	PUNC	
+364	እርግጥ	NP	<UNK-Sጥ>
+364	ነው	AUX	
+364	አሳታሚዎች	N	<UNK-Pአ-Sች>
+364	የደራሲውን	NP	<UNK-Pየ-Sን>
+364	የአጻጻፍ	N	<UNK-Sፍ>
+364	ሥርዓት	VP	<UNK-Pስ-Sት>
+364	ላለመቀየር	N	<UNK-Sር>
+364	እንደዚያው	VP	<UNK-Pእ-Sው>
+364	መጻፋቸው	VN	<UNK-Pመ-Sው>
+364	ልክ	NP	<UNK-Sክ>
+364	ነው	AUX	
+364	።	PUNC	
+365	እስከ	PREP	
+365	2003	NUMCR	<UNK-NUM>
+365	ዓ	N	<UNK-Pአ>
+365	ም	NC	<UNK-Sም>
+365	ልዩ	ADJ	
+365	ዞን	N	
+365	ሆኖ	V	
+365	የቆየው	VREL	
+365	ኮንሶ	N	<UNK-Sሶ>
+365	ባለፉት	VP	
+365	አምስት	NUMCR	
+365	ዓመታት	N	
+365	የሰገን	NP	<UNK-Pየ-Sን>
+365	ዞን	N	
+365	አንድ	NUMCR	
+365	አካል	N	
+365	ሆኖ	V	
+365	ቆይቷል	V	
+365	።	PUNC	
+366	ጆሮአችን	N	<UNK-Sን>
+366	ውጪያዊ	ADJ	<UNK-Sዊ>
+366	አካሉ	N	
+366	በቆዳ	N	<UNK-Sዳ>
+366	የተሸፈነ	VREL	
+366	ነው	AUX	
+366	።	PUNC	
+367	የአሁኗን	NP	<UNK-Pየ-Sን>
+367	በእንግሊዝ	NP	
+367	እጅ	N	
+367	የወደቀችውን	NP	<UNK-Pየ-Sን>
+367	ምስኪን	N	<UNK-Sን>
+367	ሀገር	N	
+367	ሳይን	N	<UNK-Sን>
+367	ታላቅ	ADJ	
+367	ሀገር	N	
+367	!	PUNC	
+368	አነ	NP	<UNK-Sነ>
+368	ዳህን	N	<UNK-Sን>
+368	ወሰላም	NC	<UNK-Sም>
+368	በጸጋሁ	NP	<UNK-Pበ>
+368	ለእግዚነ	VREL	<UNK-Sነ>
+368	ፀባኦት	N	<UNK-Sት>
+368	ወበስዕለት	N	<UNK-Sት>
+368	ለእግዚእትነ	VP	<UNK-Sነ>
+368	ወላዲተ	NP	<UNK-Sተ>
+368	ሕይወት	N	
+368	።	PUNC	
+369	የኢሕአዴግ	NP	<UNK-Sግ>
+369	መንግሥት	N	
+369	የብሔር	NP	
+369	/	PUNC	
+369	ብሔረሰቦች	N	
+369	ሌጣ	VP	<UNK-Sጣ>
+369	መብት	N	
+369	ብቻውን	ADV	
+369	ያለ	VP	
+369	ሐሳብ	N	
+369	ለመግዛት	VP	
+369	እንዳላበቃውና	VPC	<UNK-Pእ-Sና>
+369	በውድቀት	NP	<UNK-Pበ-Sት>
+369	ዳር	N	<UNK-Sር>
+369	ላይ	PREP	
+369	መሆኑን	VN	
+369	፣	PUNC	
+369	ብቸኛ	ADJ	
+369	መዳኛውም	NC	<UNK-Pመ-Sም>
+369	ልማት	N	
+369	መሆኑን	VN	
+369	በስተመጨረሻ	VN	<UNK-Sሻ>
+369	ተረድቶ	V	
+369	መንደፋደፍ	VN	<UNK-Sፍ>
+369	ጀምሯል	V	
+369	።	PUNC	
+370	ማለዳ	NP	<UNK-Sዳ>
+370	ከእንቅልፌ	VP	<UNK-Pከ>
+370	ቀስቅሳኝ	V	<UNK-Sኝ>
+370	፤	PUNC	
+370	ቁርስ	N	<UNK-Sስ>
+370	ደርሷል	V	
+370	ቡናም	NC	<UNK-Sም>
+370	ወርዷል	N	<UNK-Sል>
+370	እንግዶች	N	
+370	አሉብኝ	VP	<UNK-Sኝ>
+370	እንግዶች	N	
+370	የተባሉትን	VREL	<UNK-Pየ-Sን>
+370	ሁለት	NUMCR	
+370	ሴቶች	N	
+370	እጅ	N	
+370	ነስቼ	N	<UNK-Pነ>
+370	ተቀመጥኩ	V	<UNK-Sኩ>
+370	።	PUNC	
+371	በእርግጥም	NPC	<UNK-Pበ-Sም>
+371	የቤርሉስኮኒን	NP	<UNK-Pየ-Sን>
+371	ነገረ	N	<UNK-Sረ>
+371	ስራ	N	
+371	በቅርብ	NP	
+371	የሚያውቅ	VREL	<UNK-Pየ-Sቅ>
+371	ወይም	CONJ	
+371	ነገሬ	NP	<UNK-Sሬ>
+371	ብሎ	VP	
+371	ለሚከታተል	V	<UNK-Sል>
+371	ይህን	PRON	
+371	አባባል	NP	
+371	አሌ	N	<UNK-Sሌ>
+371	ብሎ	VP	
+371	አይሟገትም	V	<UNK-Pአ-Sም>
+371	።	PUNC	
+372	ይህ	PRON	
+372	በእንዲህ	PRONP	
+372	እንዳለ	VP	
+372	የመደወላቦ	NP	<UNK-Sቦ>
+372	ዩኒቨርሲቲ	N	
+372	ማህበረሰብ	N	
+372	አባላት	N	
+372	የድርጅቱን	NP	
+372	በዓል	N	
+372	ትናንት	ADV	
+372	በባሌሮቤ	NP	<UNK-Pበ>
+372	ከተማ	N	
+372	በፓናል	NP	<UNK-Pበ-Sል>
+372	ውይይት	N	
+372	አክብረዋል	V	<UNK-Pአ-Sል>
+372	።	PUNC	
+373	በዓለም	NP	
+373	የምታውቀው	VREL	<UNK-Pየ-Sው>
+373	ታላቅ	ADJ	
+373	ነገር	N	
+373	ሹመት	N	
+373	ብቻ	ADV	
+373	ሲሆን	VP	
+373	በሀብትም	NP	<UNK-Pበ-Sም>
+373	ምንጭነት	N	
+373	በኩል	PREP	
+373	የምታውቃቸው	VREL	<UNK-Pየ-Sው>
+373	ነገሮች	N	
+373	ደግሞ	CONJ	
+373	የቤት	NP	
+373	ኪራይ	N	
+373	መሰብሰብና	NC	<UNK-Pመ-Sና>
+373	ከርስት	NP	<UNK-Pከ-Sት>
+373	ብዙ	ADJ	
+373	ሀብት	N	
+373	ማግኘት	VN	
+373	ነበር	V	
+373	።	PUNC	
+374	ኩራቱም	N	<UNK-Sም>
+374	ክብሩ	VP	<UNK-Sሩ>
+374	ነው	AUX	
+374	።	PUNC	
+375	ጥያቄ	N	
+375	ወደ	PREP	
+375	ላፊነት	N	<UNK-Sት>
+375	ከመጡ	VP	
+375	ጀምሮ	V	
+375	ትክክለኛውን	ADJ	
+375	ቁጥር	N	
+375	መናገር	N	<UNK-Sር>
+375	ባይቻልም	VP	<UNK-Pባ-Sም>
+375	ወደ	PREP	
+375	80	NUMCR	
+375	የሚደርሱ	VREL	
+375	ተጨዋቾችን	N	<UNK-Pተ-Sን>
+375	ተመልክተዋል	V	<UNK-Pተ-Sል>
+375	።	PUNC	
+376	እኔ	NP	<UNK-Sኔ>
+376	የምለው	VREL	<UNK-Pየ-Sው>
+376	ቤተመንግስት	N	<UNK-Sት>
+376	የኪራይ	NP	
+376	ቤት	N	
+376	ዓይነት	N	
+376	መሆኑን	VN	
+376	የሚያውቁ	VP	<UNK-Sቁ>
+376	የአፍሪካ	NP	
+376	መሪዎች	N	
+376	ያሉ	VP	
+376	ይመስላችኋል	V	<UNK-Pይ-Sል>
+376	?	PUNC	<UNK-PUNCT>
+377	በዚህ	PRONP	
+377	ዘመን	N	
+377	ድንገት	N	<UNK-Sት>
+377	ሳይታሰብ	NP	<UNK-Sብ>
+377	ሚሊየነር	N	<UNK-Sር>
+377	የሆኑ	VREL	
+377	ሰዎች	N	
+377	ሲፈጠሩ	VP	<UNK-Sሩ>
+377	ለምን	NP	<UNK-Pለ-Sን>
+377	ካልተባለ	V	<UNK-Sለ>
+377	፣	PUNC	
+377	የሚወቀሱት	NP	<UNK-Pየ-Sት>
+377	ሰዎቹ	N	<UNK-Sቹ>
+377	ሳይሆኑ	VP	
+377	መንግሥት	N	
+377	ነው	AUX	
+377	።	PUNC	
+378	አንዳንድ	PRON	
+378	ወላጆች	N	
+378	ከልጆቻቸው	NP	<UNK-Pከ-Sው>
+378	ጋር	PREP	
+378	የሚያሳልፉት	VREL	<UNK-Pየ-Sት>
+378	ተጨማሪ	ADJ	
+378	ጊዜ	N	
+378	ለማግኘት	NP	
+378	ሲሉ	VP	
+378	በአኗኗር	NP	<UNK-Pበ-Sር>
+378	ዘይቤያቸው	N	<UNK-Sው>
+378	ላይ	PREP	
+378	የተወሰኑ	VREL	
+378	ለውጦች	N	
+378	ማድረግ	VN	
+378	ችለዋል	V	
+378	።	PUNC	
+379	ብዙዎቻችን	N	<UNK-Sን>
+379	ትኩረት	N	
+379	ባንሰጣቸውም	VPC	<UNK-Pባ-Sም>
+379	አካላዊ	ADJP	<UNK-Sዊ>
+379	ቋንቋዎቻችን	N	<UNK-Sን>
+379	ከቃል	N	<UNK-Sል>
+379	በላይ	PREP	
+379	ይናገራሉ	V	<UNK-Pይ-Sሉ>
+379	፤	PUNC	
+379	ደግሞም	NC	<UNK-Sም>
+379	የማይዋሹ	N	<UNK-Sሹ>
+379	መልዕክታቸውም	VN	<UNK-Pመ-Sም>
+379	የሚታመን	VREL	<UNK-Pየ-Sን>
+379	ነው	AUX	
+379	።	PUNC	
+380	ኢየሱስ	N	
+380	ደሙ	VP	<UNK-Sሙ>
+380	እየፈሰሰ	V	<UNK-Sሰ>
+380	ነበር	AUX	
+380	።	PUNC	
+381	(	PUNC	<UNK-PUNCT>
+381	ለ	PREP	
+381	)	PUNC	<UNK-PUNCT>
+381	ስሜታችንን	N	<UNK-Pስ-Sን>
+381	መቆጣጠር	VN	
+381	የሚያስፈልገን	VREL	<UNK-Pየ-Sን>
+381	በየትኞቹ	NP	<UNK-Pበ-Sቹ>
+381	ሁኔታዎች	N	
+381	ሥር	PREP	
+381	ነው	AUX	
+381	?	PUNC	<UNK-PUNCT>
+382	ስለዚህ	PRONP	
+382	በአገራችን	NP	
+382	የጠበቆች	NP	<UNK-Pየ-Sች>
+382	ድርጅቶች	N	
+382	ወይም	CONJ	
+382	ፈርሞች	N	<UNK-Sች>
+382	እንዲቋቋሙ	VP	
+382	የሚያስችል	VREL	
+382	ሕግ	N	
+382	ቢወጣ	VP	<UNK-Sጣ>
+382	ቀደም	V	
+382	ብዬ	N	<UNK-Pብ>
+382	እንደጠቀሱት	VP	<UNK-Pእ-Sት>
+382	በርካታ	ADJ	
+382	ችግሮችን	N	
+382	በመፍታት	VP	<UNK-Pበ-Sት>
+382	ለፍትሕ	NP	
+382	ሥርአቱ	N	<UNK-Sቱ>
+382	መጠናከር	VN	
+382	ከፍተኛ	ADJ	
+382	አስተዋጽኦ	N	<UNK-Pአ>
+382	ይኖረዋል	V	
+382	የሚል	VREL	
+382	እምነት	N	
+382	አለኝ	V	<UNK-Sኝ>
+382	።	PUNC	
+383	አንዳንዶች	N	<UNK-Pአ-Sች>
+383	ግን	CONJ	
+383	የሴቶቹ	NP	<UNK-Pየ-Sቹ>
+383	በዓለም	NP	
+383	ዋንጫ	N	
+383	አካባቢ	N	
+383	መገኘት	VN	
+383	ተጨዋቾች	N	<UNK-Pተ-Sች>
+383	በሞራል	NP	<UNK-Pበ-Sል>
+383	እንዲነቃቁ	VP	<UNK-Sቁ>
+383	ያደርጋል	V	
+383	በሚል	VP	
+383	እምነት	N	
+383	ሰርተዋል	V	
+383	።	PUNC	
+384	የትናንትናዎቹ	NP	<UNK-Pየ-Sቹ>
+384	፣	PUNC	
+384	ዛሬን	N	<UNK-Sን>
+384	በእነርሱ	VP	<UNK-Sሱ>
+384	የትናንት	VREL	<UNK-Pየ-Sት>
+384	ሚዛን	N	
+384	ላይ	PREP	
+384	ሲያስቀምጡት	V	<UNK-Sት>
+384	፣	PUNC	
+384	ውሀ	N	
+384	ላይ	PREP	
+384	እንደተጣለ	VP	<UNK-Sለ>
+384	ሰሀን	N	<UNK-Sን>
+384	ተንሳፋፊ	V	<UNK-Pተ>
+384	ነው	AUX	
+384	ይሉናል	V	<UNK-Pይ-Sል>
+384	።	PUNC	
+385	ይህ	PRON	
+385	ሲሆን	VP	
+385	ጅምሩ	VP	<UNK-Sሩ>
+385	ከዳር	NP	<UNK-Pከ-Sር>
+385	ደርሶ	V	
+385	ወደ	PREP	
+385	ላቀና	ADJC	<UNK-Sና>
+385	የተሻለ	ADJ	
+385	ጥርጊያ	N	<UNK-Sያ>
+385	መንገድ	N	
+385	መውጣት	VN	
+385	የሚቻለው	VREL	
+385	።	PUNC	
+386	ስለዚህ	PRONP	
+386	ሕክምናው	N	
+386	ይሰጣል	VP	
+386	አይሰጥም	V	<UNK-Pአ-Sም>
+386	ለሚለው	VP	
+386	በዚህ	PRONP	
+386	ሀገር	N	
+386	ባለው	VP	
+386	የህክምና	NP	
+386	አሰጣጥ	N	
+386	ደረጃ	N	
+386	ታክመው	N	<UNK-Sው>
+386	መፍትሔ	N	
+386	የሚያገኙ	VP	
+386	የመኖራቸውን	VREL	<UNK-Pየ-Sን>
+386	ያህል	UNC	
+386	ወደውጭም	N	<UNK-Sም>
+386	ሄደው	N	<UNK-Sው>
+386	መፍትሔ	N	
+386	የሚያገኙ	VP	
+386	አሉ	V	
+386	።	PUNC	
+387	እሷማ	NP	<UNK-Sማ>
+387	ክኒናውን	N	<UNK-Sን>
+387	ልግዛ	PREP	<UNK-Pል>
+387	ማለቴን	VN	<UNK-Pማ-Sን>
+387	ስትሰማ	N	<UNK-Sማ>
+387	እምብኝ	VP	<UNK-Sኝ>
+387	ብላ	V	
+387	ነበር	AUX	
+387	።	PUNC	
+388	መንገድ	N	
+388	የሚወጣበትን	NP	<UNK-Pየ-Sን>
+388	ቦታ	N	
+388	እንዴት	ADV	
+388	ግዙ	VP	<UNK-Sዙ>
+388	ትሉናላችሁ	V	<UNK-Pት>
+388	?	PUNC	<UNK-PUNCT>
+389	ይሁንና	CONJ	
+389	በሕጋዊም	NP	<UNK-Pበ-Sም>
+389	ሆነ	CONJ	
+389	በሕገወጥ	NP	<UNK-Sጥ>
+389	መንገድ	N	
+389	ከአገር	NP	
+389	እየወጡ	VP	<UNK-Sጡ>
+389	ባሉ	VP	
+389	ኢትዮጵያዊያን	N	
+389	ላይ	PREP	
+389	እየደረሰ	V	
+389	ያለው	VREL	
+389	አደጋ	N	
+389	የመብት	NP	
+389	ጥሰት	N	<UNK-Sት>
+389	፣	PUNC	
+389	የጉልበት	NP	
+389	ብዝበዛ	N	
+389	፣	PUNC	
+389	የአካል	NP	
+389	ጉዳትና	NC	<UNK-Sና>
+389	መጉደል	V	<UNK-Pመ-Sል>
+389	፣	PUNC	
+389	እንግልትና	NC	<UNK-Pእ-Sና>
+389	ሞት	N	
+389	በዜጎች	NP	<UNK-Pበ-Sች>
+389	ላይ	PREP	
+389	ሲደርስ	VP	
+389	መቆየቱም	NC	<UNK-Pመ-Sም>
+389	የአደባባይ	N	<UNK-Sይ>
+389	እውነት	VP	<UNK-Pእ-Sት>
+389	ነው	AUX	
+389	።	PUNC	
+390	በዚሁ	PRONP	
+390	በምረቃ	NP	<UNK-Sቃ>
+390	ወቅት	N	
+390	ሀሳቤን	N	<UNK-Sን>
+390	የሚያጠናክሩልኝ	VP	<UNK-Sኝ>
+390	አስር	NUMCR	
+390	አገር	N	
+390	ወዳድ	ADJ	
+390	ቆነጃጂት	N	<UNK-Sት>
+390	ትኩረቴን	N	<UNK-Pት-Sን>
+390	ስበውታል	V	<UNK-Sል>
+390	።	PUNC	
+391	አይሁዶች	N	<UNK-Pአ-Sች>
+391	ከአሕዛብ	NP	<UNK-Sብ>
+391	ጋር	PREP	
+391	እንዲህ	N	<UNK-Sህ>
+391	ያለ	VREL	
+391	ግንኙነት	N	
+391	ማድረግ	VN	
+391	እንደሚያረክሳቸው	VP	<UNK-Pእ-Sው>
+391	ያምናሉ	V	<UNK-Sሉ>
+391	።	PUNC	
+392	የአንተ	NP	<UNK-Sተ>
+392	ብቻ	ADV	
+392	ነው	AUX	
+392	ወይስ	PUNC	<UNK-Sስ>
+392	ሌሎቹም	PRONC	
+392	ተከልክለዋል	V	<UNK-Pተ-Sል>
+392	?	PUNC	<UNK-PUNCT>
+393	ኢየሱስ	N	
+393	ይህን	PRON	
+393	ምሳሌ	N	<UNK-Sሌ>
+393	ለመናገር	NP	<UNK-Pለ-Sር>
+393	የተነሳሳው	VREL	<UNK-Pየ-Sው>
+393	ጢአተኞችን	N	<UNK-Sን>
+393	በመቀበሉ	VP	<UNK-Sሉ>
+393	ትችት	N	<UNK-Sት>
+393	ስለሰነዘሩበት	VP	<UNK-Pስ-Sት>
+393	ነው	AUX	
+393	።	PUNC	
+394	አሁን	ADV	
+394	የጠራህልኝ	VP	<UNK-Sኝ>
+394	እኮ	VP	<UNK-Pእ>
+394	ምግቦችን	N	<UNK-Sን>
+394	ነው	AUX	
+394	።	PUNC	
+395	የጥንቱ	NP	<UNK-Pየ-Sቱ>
+395	ፊደል	N	<UNK-Sል>
+395	ተራ	ADJ	
+395	አበገደ	VP	<UNK-Sደ>
+395	ነበር	AUX	
+395	።	PUNC	
+396	ጻድቅ	NP	<UNK-Sቅ>
+396	ግን	PREP	
+396	እልል	VP	<UNK-Pእ-Sል>
+396	ይላል	V	
+396	፤	PUNC	
+396	ሐሴትም	N	<UNK-Sም>
+396	ያደርጋል	V	
+396	።	PUNC	
+397	ደረትዋ	NP	<UNK-Sዋ>
+397	መከዳ	N	<UNK-Sዳ>
+397	የመሰለ	V	<UNK-Sለ>
+397	፤	PUNC	
+397	ሽንጥዋ	NP	<UNK-Sዋ>
+397	እንደ	PREP	
+397	ተሳበ	V	<UNK-Pተ>
+397	አረግ	NP	<UNK-Sግ>
+397	ዳሌና	NC	<UNK-Sና>
+397	አቋቋመ	V	
+397	።	PUNC	
+398	ግን	CONJ	
+398	ሁሉንም	PRON	
+398	ያሳተፈና	VPC	<UNK-Pያ-Sና>
+398	መደማመጥ	NP	<UNK-Sጥ>
+398	የተላበሰ	N	<UNK-Sሰ>
+398	ሲሆን	VP	
+398	ይበልጥ	ADJ	
+398	መልካም	ADJ	
+398	ነው	AUX	
+398	።	PUNC	
+399	ወይም	CONJ	
+399	አንድ	NUMCR	
+399	የጉባኤህ	N	<UNK-Sህ>
+399	አባል	N	
+399	በግለሰብ	NP	<UNK-Sብ>
+399	ደረጃ	N	
+399	አንተን	N	<UNK-Pአ-Sን>
+399	ቢበድልህ	N	<UNK-Sህ>
+399	ምን	PRON	
+399	ታደርጋለህ	N	<UNK-Sህ>
+399	?	PUNC	<UNK-PUNCT>
+400	የህዝብ	NP	
+400	ምክር	N	
+400	ቤቶች	N	
+400	ከአስፈጻሚው	VP	<UNK-Pከ-Sው>
+400	አካል	N	
+400	ጋር	PREP	
+400	በመሆን	VP	
+400	በሚወጡ	VP	<UNK-Sጡ>
+400	ረቂቅ	ADJ	
+400	አዋጆች	N	
+400	ላይ	PREP	
+400	የህዝብ	NP	
+400	የውይይት	NP	
+400	መድረኮችን	N	
+400	በማዘጋጀት	NP	
+400	ህብረተሰቡ	N	
+400	እንዲሳተፍ	VP	
+400	አያደርጉም	V	<UNK-Pአ-Sም>
+400	።	PUNC	
+401	ማርያም	VC	<UNK-Pማ-Sም>
+401	በማህፀኗ	NP	<UNK-Pበ>
+401	የምትሸከመው	VREL	<UNK-Pየ-Sው>
+401	ከፍጥረታት	VP	<UNK-Pከ-Sት>
+401	ሁሉ	PRON	
+401	እጅግ	ADV	
+401	ታላቅ	ADJ	
+401	የሆነውን	VREL	
+401	የአምላክን	NP	<UNK-Pየ-Sን>
+401	ውድ	ADJ	
+401	ልጅ	N	
+401	ነው	AUX	
+401	!	PUNC	
+402	ለእነዚህ	PRONP	<UNK-Sህ>
+402	ችግሮች	N	
+402	ምሳሌ	NP	<UNK-Sሌ>
+402	መጥቀስ	N	<UNK-Sስ>
+402	ቢያስፈልግ	VP	<UNK-Sግ>
+402	በአንድ	NUMP	
+402	ወቅት	N	
+402	የተለያዩ	VREL	
+402	አይነት	N	
+402	ኢንፌክሽኖችን	N	<UNK-Sን>
+402	ለማዳን	NP	<UNK-Pለ-Sን>
+402	ከፍተኛ	ADJ	
+402	ጠቀሜታ	N	
+402	የነበረውና	NPC	<UNK-Pየ-Sና>
+402	በስፋት	NP	
+402	ጥቅም	N	
+402	ላይ	PREP	
+402	ይውል	V	<UNK-Pይ-Sል>
+402	የነበረው	VREL	
+402	ፔኒሲሊን	N	<UNK-Sን>
+402	የተባለው	VREL	
+402	መድሃኒት	N	
+402	የማዳን	NP	<UNK-Pየ-Sን>
+402	ችሎታው	N	<UNK-Sው>
+402	አጠራጣሪ	N	
+402	ሆኗል	V	
+402	ይህም	PRON	
+402	መድሃኒቱን	N	
+402	ሊቋቋሙ	VP	<UNK-Sሙ>
+402	የሚችሉ	VREL	
+402	ባክቴሪያዎች	N	<UNK-Sች>
+402	እየተባዙ	VP	<UNK-Sዙ>
+402	በመምጣታቸው	NP	<UNK-Pበ-Sው>
+402	ምክንያት	N	
+402	የተፈጠረ	VREL	
+402	ችግር	N	
+402	ነው	AUX	
+402	።	PUNC	
+403	በአማካይ	NP	
+403	፤	PUNC	
+403	በአመት	NP	
+403	ውስጥ	PREP	
+403	አንድ	NUMCR	
+403	በግ	N	<UNK-Sግ>
+403	ወይም	CONJ	
+403	ፍየል	N	
+403	ለሶስት	NUMP	
+403	ቤተሰቦች	N	
+403	እንደማለት	VP	<UNK-Pእ-Sት>
+403	ነው	AUX	
+403	።	PUNC	
+404	ሳኔ	NP	<UNK-Sኔ>
+404	ማሲሌላ	N	<UNK-Sላ>
+404	የተባለው	VREL	
+404	ይህ	PRON	
+404	ታዳጊ	N	
+404	ከመቶ	NUMP	
+404	በላይ	PREP	
+404	ሰዎች	N	
+404	በታደሙበት	NP	<UNK-Pበ-Sት>
+404	የሰርግ	N	<UNK-Sግ>
+404	ሥነ	VP	<UNK-Sነ>
+404	ስርዓት	VP	<UNK-Pስ-Sት>
+404	ላይ	PREP	
+404	ያለምንም	PRONP	
+404	ፍርሃትና	NC	<UNK-Sና>
+404	ድንጋጤ	N	<UNK-Pድ>
+404	ሄለን	N	<UNK-Sን>
+404	ሻቡንጉ	VP	<UNK-Sጉ>
+404	የተባለችውን	VREL	<UNK-Pየ-Sን>
+404	የ62	NUMP	<UNK-NUM-AFFIX>
+404	ዓመት	N	
+404	አሮጊት	N	<UNK-Pአ-Sት>
+404	ከንፈር	NP	<UNK-Pከ-Sር>
+404	ሲስም	N	<UNK-Sም>
+404	ታይቷል	V	<UNK-Sል>
+404	።	PUNC	
+405	ከእነዚህ	PRONP	<UNK-Sህ>
+405	መካከል	PREP	
+405	አንዱ	NUMCR	
+405	የጨርቃ	N	<UNK-Sቃ>
+405	ጨርቅ	NP	<UNK-Sቅ>
+405	ኢንዱስትሪ	N	
+405	ነው	AUX	
+405	።	PUNC	
+406	የእቅዱን	NP	<UNK-Pየ-Sን>
+406	ተግባራዊነት	N	
+406	ለማረጋገጥ	NP	
+406	አምስት	NUMCR	
+406	ቅርጫፍ	NP	<UNK-Sፍ>
+406	ማዕከላት	N	
+406	የሚቋቋሙ	VREL	
+406	ሲሆን	VP	
+406	በሰሜን	NP	
+406	አፍሪካ	N	
+406	ግብጽ	N	<UNK-Pግ>
+406	፣	PUNC	
+406	በምዕራብ	NP	
+406	አፍሪካ	N	
+406	ናይጄሪያ	N	<UNK-Sያ>
+406	፣	PUNC	
+406	በመካካለኛው	NP	<UNK-Pበ-Sው>
+406	አፍሪካ	N	
+406	ጋቦን	N	<UNK-Sን>
+406	፣	PUNC	
+406	በደቡብ	NP	
+406	አፍሪካ	N	
+406	ዛምቢያና	NC	<UNK-Sና>
+406	በምስራቅ	NP	
+406	አፍሪካ	N	
+406	ኬኒያ	NP	<UNK-Sያ>
+406	ማዕከሉ	N	
+406	የሚቋቋምባቸው	VREL	<UNK-Pየ-Sው>
+406	አገራት	N	<UNK-Pአ-Sት>
+406	ናቸው	V	
+406	።	PUNC	
+407	ድጋጤዬ	UNC	<UNK-Pድ>
+407	ጠፍቶ	NP	<UNK-Sቶ>
+407	ወዲያው	N	<UNK-Sው>
+407	ስረጋጋ	VP	<UNK-Sጋ>
+407	ይሰማኛል	V	<UNK-Pይ-Sል>
+407	።	PUNC	
+408	ከወትሮው	NP	<UNK-Pከ-Sው>
+408	ጠንከር	N	<UNK-Sር>
+408	ብሎ	VP	
+408	እየተካሄደ	V	
+408	በሚገኘው	VP	
+408	ግምገማ	N	
+408	አመራሮቹ	N	<UNK-Sቹ>
+408	ሂስና	NC	<UNK-Sና>
+408	ግለሂስ	N	<UNK-Sስ>
+408	እያደረጉ	V	
+408	ሲሆን	AUX	
+408	፣	PUNC	
+408	በርካታ	ADJ	
+408	አመራሮች	N	
+408	ራሳቸውን	PRON	
+408	መከላከል	VN	
+408	ሳይችሉ	VP	<UNK-Sሉ>
+408	እንደቀሩ	VP	<UNK-Pእ-Sሩ>
+408	ምንጮች	N	
+408	ገልጸዋል	V	
+408	።	PUNC	
+409	ምክንያቱም	N	<UNK-Sም>
+409	አስፈጻሚ	N	
+409	አካሉም	N	<UNK-Pአ-Sም>
+409	በእጁ	NP	<UNK-Pበ>
+409	ያለውን	VREL	
+409	የመንግሥት	NP	
+409	ሰራተኛ	N	
+409	ደመወዝ	VP	<UNK-Sዝ>
+409	ከመሰብሰብ	NP	<UNK-Sብ>
+409	ባለፈ	N	<UNK-Sፈ>
+409	በባለሃብቱና	NPC	<UNK-Pበ-Sና>
+409	በንግዱ	NP	<UNK-Sዱ>
+409	ማህበረሰብ	N	
+409	ላይ	PREP	
+409	የሰራው	VREL	<UNK-Pየ-Sው>
+409	የማነሳሳትም	NP	<UNK-Pየ-Sም>
+409	ሆነ	CONJ	
+409	ቃል	N	
+409	የተገባውን	NP	<UNK-Pየ-Sን>
+409	ገንዘብ	N	
+409	የማሰባሰብ	NP	
+409	ሥራ	N	
+409	አነስተኛ	ADJ	
+409	በመሆኑ	VP	
+409	ነው	AUX	
+409	።	PUNC	
+410	በአበባው	NP	<UNK-Pበ-Sው>
+410	ወርቃማዎቹ	N	<UNK-Sቹ>
+410	ዓመታት	N	
+410	ወቅት	N	
+410	ከተገኘው	VP	<UNK-Pከ-Sው>
+410	ገቢ	N	
+410	ባሻገር	PREP	
+410	ለ50	NUMP	<UNK-NUM-AFFIX>
+410	ሺሕ	N	<UNK-Sህ>
+410	ሰዎች	N	
+410	የሥራ	NP	
+410	ዕድል	N	
+410	የፈጠሩ	VREL	<UNK-Pየ-Sሩ>
+410	120	NUMCR	
+410	የአገር	NP	
+410	ውስጥና	NC	
+410	የውጭ	NP	
+410	ባለሀብቶች	N	
+410	አበባ	N	
+410	ያለሙ	VP	<UNK-Sሙ>
+410	ነበር	AUX	
+410	።	PUNC	
+411	እንዲያውም	CONJ	
+411	፤	PUNC	
+411	በስልጣኔ	N	<UNK-Sኔ>
+411	የዘለቁ	VP	<UNK-Sቁ>
+411	ከተሞች	N	
+411	፣	PUNC	
+411	ብዙም	N	<UNK-Sም>
+411	አይገኙም	V	<UNK-Pአ-Sም>
+411	።	PUNC	
+412	20	NUMCR	
+412	ዳንኤልም	N	<UNK-Sም>
+412	እንዲህ	N	<UNK-Sህ>
+412	አለ	V	
+412	፦	PUNC	<UNK-PUNCT>
+412	አንዳንድ	PRON	
+412	ወንዶችማ	N	<UNK-Sማ>
+412	ነፍሠ	VP	<UNK-Sሰ>
+412	ጡሯን	N	<UNK-Sን>
+412	እንዳይነኩ	VP	<UNK-Sኩ>
+412	ሲሣቀቁ	VP	<UNK-Sቁ>
+412	ሁሉ	PRON	
+412	ይስተዋላሉ	V	<UNK-Pይ-Sሉ>
+412	።	PUNC	
+413	በሌላ	PRONP	
+413	በኩል	PREP	
+413	የኤርትራ	NP	
+413	ሕዝብ	N	
+413	የለውጥ	NP	
+413	መሻት	VN	<UNK-Pመ-Sት>
+413	ጠንካራ	ADJ	
+413	አመራር	N	
+413	ባለመግኘቱ	N	<UNK-Sቱ>
+413	ሻዕቢያ	N	
+413	በተፅዕኖ	NP	<UNK-Pበ>
+413	ቢገፈተር	N	<UNK-Sር>
+413	እንኳን	UNC	
+413	፣	PUNC	
+413	የኤርትራን	NP	
+413	አንድነት	N	
+413	አስጠብቆ	N	<UNK-Pአ>
+413	መሄድ	VN	
+413	ላይ	PREP	
+413	ዋስትና	N	
+413	ማግኘት	VN	
+413	ማስቸገሩ	VP	<UNK-Sሩ>
+413	አይቀርም	V	<UNK-Pአ-Sም>
+413	።	PUNC	
+414	26	NUMCR	
+414	በያህዌም	NP	<UNK-Pበ-Sም>
+414	ፊት	N	
+414	መጥፎ	N	<UNK-Pመ>
+414	የሆነውን	VREL	
+414	ነገር	N	
+414	ማድረጉን	VN	
+414	ገፋበት	V	<UNK-Sት>
+414	፤	PUNC	
+414	የአባቱንም	NP	<UNK-Pየ-Sም>
+414	መንገድ	N	
+414	ተከተለ	V	<UNK-Sለ>
+414	፤	PUNC	
+414	እንዲሁም	PRONP	
+414	አባቱ	N	<UNK-Sቱ>
+414	እስራኤላውያን	N	<UNK-Pእ-Sን>
+414	እንዲፈጽሙ	VP	<UNK-Sሙ>
+414	ባደረገው	VP	
+414	ጢአት	N	<UNK-Sት>
+414	ተመላለሰ	V	<UNK-Sሰ>
+414	።	PUNC	
+415	ማሪያ	N	<UNK-Pማ-Sያ>
+415	ምክንያቱ	VP	<UNK-Sቱ>
+415	ምንም	PRON	
+415	ይሁን	V	
+415	ምን	PRON	
+415	ሰው	N	
+415	ሲያለቅስ	N	<UNK-Sስ>
+415	ካየሁ	VP	<UNK-Pካ>
+415	እኔም	VP	<UNK-Pእ-Sም>
+415	እንባዬን	N	<UNK-Pእ-Sን>
+415	መቆጣጠር	VN	
+415	ያቅተኛል	V	<UNK-Pያ-Sል>
+415	ብላለች	V	<UNK-Sች>
+415	።	PUNC	
+416	ለቀጣዩ	ADJP	
+416	ዓመት	N	
+416	የተያዘው	VREL	
+416	የ320	NUMP	<UNK-NUM-AFFIX>
+416	8	NUMCR	
+416	ቢሊዮን	N	<UNK-Sን>
+416	ብር	N	
+416	በጀት	N	
+416	፤	PUNC	
+416	በቋሚ	ADJP	
+416	ኮሚቴው	N	
+416	ታይቶ	V	
+416	ሲቀርብ	VP	
+416	እንደሚፀድቅ	VP	<UNK-Pእ-Sቅ>
+416	በመግለፅ	NP	<UNK-Pበ>
+416	የዕለቱ	VREL	<UNK-Pየ-Sቱ>
+416	የምክር	NP	
+416	ቤት	N	
+416	ውሎ	V	
+416	ተጠናቋል	V	
+416	።	PUNC	
+417	ኮሌጅ	N	
+417	ውስጥ	PREP	
+417	የነበረኝ	VP	<UNK-Sኝ>
+417	ተሞክሮ	N	
+417	ያሳየኝ	VP	<UNK-Sኝ>
+417	ልጆች	N	
+417	ትምህርት	N	
+417	በሚጀምሩበት	NP	<UNK-Pበ-Sት>
+417	ሰዓት	N	
+417	መሠረቱ	V	
+417	ላይ	PREP	
+417	ካልተሠራ	NP	<UNK-Sራ>
+417	ኮሌጅ	N	
+417	ወይም	CONJ	
+417	ዩኒቨርሲቲ	N	
+417	ደርሰው	V	
+417	ቢለፋባቸው	VP	<UNK-Sው>
+417	አጥጋቢ	ADJ	
+417	ለውጥ	N	
+417	እንደማያመጡ	VP	<UNK-Sጡ>
+417	ነው	AUX	
+417	።	PUNC	
+418	ሁኔታዎችን	N	
+418	እንደ	PREP	
+418	ህዝብ	N	
+418	ስሜት	N	
+418	መከተል	VN	
+418	፤	PUNC	
+418	ትላንትም	N	<UNK-Sም>
+418	፣	PUNC	
+418	ዛሬም	NP	
+418	፣	PUNC	
+418	ነገም	N	<UNK-Sም>
+418	ያለና	VPC	<UNK-Pያ-Sና>
+418	የሚቀጥል	VREL	<UNK-Pየ-Sል>
+418	ዕውነታዊ	ADJ	<UNK-Sዊ>
+418	ግዴታ	N	
+418	ነው	AUX	
+418	።	PUNC	
+419	እንደ	PREP	
+419	ስራ	N	
+419	አስፈጻሚ	N	
+419	ኮሚቴው	N	
+419	ገለፃ	V	
+419	፤	PUNC	
+419	አትሌቶቹ	N	<UNK-Sቹ>
+419	ከእዚህ	N	<UNK-Sህ>
+419	ቀደምም	NC	<UNK-Sም>
+419	ከአቶ	NP	
+419	ዱቤ	N	<UNK>
+419	ጋር	PREP	
+419	በተያያዘ	VP	
+419	በተደጋጋሚ	NP	
+419	ጥያቄ	N	
+419	አቅርበው	V	
+419	የነበረ	VREL	
+419	ቢሆንም	AUX	
+419	፤	PUNC	
+419	አቶ	ADJ	
+419	ዱቤ	N	<UNK>
+419	በመመሪያው	NP	
+419	መሰረት	N	
+419	በድጋሚ	NP	
+419	ወደ	PREP	
+419	ፌዴሬሽኑ	VP	<UNK-Sኑ>
+419	መመለስ	VN	
+419	እንደማይችሉ	VP	<UNK-Pእ-Sሉ>
+419	ለማስረዳት	VP	<UNK-Pለ-Sት>
+419	ተሞክሯል	V	<UNK-Pተ-Sል>
+419	።	PUNC	
+420	የተቀመጡበት	NP	<UNK-Pየ-Sት>
+420	ቦታዎች	N	
+420	ሁሉ	PRON	
+420	አሉ	V	
+420	።	PUNC	
+421	እንግዲያው	NP	<UNK-Pእ-Sው>
+421	በቃልህ	N	<UNK-Sህ>
+421	ስትናገርም	N	<UNK-Pስ-Sም>
+421	ይሁን	V	
+421	ከጽሑፍ	VP	<UNK-Sፍ>
+421	ስታነብብ	NP	<UNK-Sብ>
+421	ወይም	CONJ	
+421	አድማጮች	N	<UNK-Pአ-Sች>
+421	ቀና	ADJ	
+421	ብለው	VP	
+421	እያዩህም	VP	<UNK-Pእ-Sም>
+421	ይሁን	V	
+421	መጽሐፍ	NP	<UNK-Sፍ>
+421	ቅዱሳቸውን	N	<UNK-Sን>
+421	እያነበቡ	VP	<UNK-Sቡ>
+421	በማንኛውም	PRONP	
+421	ጊዜ	N	
+421	አካላዊ	ADJ	<UNK-Sዊ>
+421	መግለጫዎችን	N	<UNK-Pመ-Sን>
+421	መጠቀምህ	N	<UNK-Sህ>
+421	በጣም	ADV	
+421	አስፈላጊ	ADJ	
+421	ነው	AUX	
+421	።	PUNC	
+422	በእንግሊዝ	NP	
+422	ፕሪሚዬር	N	<UNK-Sር>
+422	ሊግ	VP	<UNK-Sግ>
+422	718	NUMCR	<UNK-NUM>
+422	፤	PUNC	
+422	በጀርመን	NP	
+422	ቡንደስ	N	<UNK-Sስ>
+422	ሊጋ	VP	<UNK-Sጋ>
+422	316	NUMCR	<UNK-NUM>
+422	፤	PUNC	
+422	በስፔን	NP	<UNK-Pበ-Sን>
+422	ላሊጋ	N	<UNK-Sጋ>
+422	264	NUMCR	<UNK-NUM>
+422	፤	PUNC	
+422	በጣሊያን	NP	
+422	ሴሪኤ	N	<UNK>
+422	133	NUMCR	<UNK-NUM>
+422	እንዲሁም	PRONP	
+422	በፈረንሳይ	N	<UNK-Sይ>
+422	ሊግ	VP	<UNK-Sግ>
+422	35	NUMCR	
+422	ሚሊዮን	NUMCR	
+422	ዩሮ	N	
+422	ተንቀሳቃሽ	ADJ	
+422	ትርፍ	N	
+422	ይጠበቃል	V	
+422	።	PUNC	
+423	ከእነዚህም	NP	<UNK-Pከ-Sም>
+423	ሕንፃዎች	N	
+423	መካከል	PREP	
+423	በአለርት	VP	<UNK-Pበ-Sት>
+423	ሆስፒታል	N	
+423	የሚገኘው	VREL	
+423	ባለሁለት	VP	<UNK-Pባ-Sት>
+423	ፎቅ	N	
+423	የሕክምና	NP	
+423	መስጫ	N	
+423	እና	CONJ	
+423	የላብራቶሪ	NP	<UNK-Sሪ>
+423	ሕንፃ	N	
+423	በዕለቱ	NP	
+423	ተመርቋል	V	<UNK-Pተ-Sል>
+423	።	PUNC	
+424	እነሱም	PRONP	<UNK-Pእ-Sም>
+424	የፈጠራ	NP	
+424	ጥበብ	N	
+424	(	PUNC	<UNK-PUNCT>
+424	ኢኖቬሽን	N	<UNK-Sን>
+424	)	PUNC	<UNK-PUNCT>
+424	፣	PUNC	
+424	የሥራ	NP	
+424	ፈጠራ	N	
+424	ጥበብ	N	
+424	(	PUNC	<UNK-PUNCT>
+424	ኢንተርፕረነርሽፕ	V	<UNK-Pኢ>
+424	)	PUNC	<UNK-PUNCT>
+424	እጅግ	ADV	
+424	የመጠቁ	VP	<UNK-Sቁ>
+424	የሌሎች	PRONP	
+424	የፈጠራ	NP	
+424	ሞዴሎች	N	<UNK-Sች>
+424	ልምድ	N	
+424	የመማር	NP	
+424	ጥበብ	N	
+424	(	PUNC	<UNK-PUNCT>
+424	ሜንደርሽፕ	N	<UNK>
+424	)	PUNC	<UNK-PUNCT>
+424	እና	CONJ	
+424	የቀሰሙትን	VREL	
+424	እውቀትና	NC	
+424	ልምድ	N	
+424	ለጀማሪዎች	NP	<UNK-Pለ-Sች>
+424	ማስተማርና	NC	<UNK-Pማ-Sና>
+424	ማካፈል	V	<UNK-Sል>
+424	(	PUNC	<UNK-PUNCT>
+424	ሱፐር	N	<UNK-Sር>
+424	ሜንደርሸፕ	V	<UNK>
+424	)	PUNC	<UNK-PUNCT>
+424	ናቸው	AUX	
+424	።	PUNC	
+425	ይኼ	PRON	<UNK-Pይ>
+425	ብቻ	ADV	
+425	ሳይሆን	VP	
+425	አገሪቱ	N	
+425	ውስጥ	PREP	
+425	ካለው	VP	
+425	ሕገ	N	<UNK-Pህ>
+425	መንግሥትና	NC	
+425	የተለያዩ	VREL	
+425	ሕጎች	N	
+425	አንፃር	N	
+425	ፍላጎቶቹ	N	<UNK-Sቹ>
+425	እንዴት	ADV	
+425	ተደርገው	V	
+425	ሊስተናገዱ	VP	<UNK-Sዱ>
+425	እንደሚችሉ	VP	
+425	ቀድሞ	ADJ	
+425	መመልከት	VN	<UNK-Pመ-Sት>
+425	አለበት	V	
+425	።	PUNC	
+426	ስዕል	NP	<UNK-Sል>
+426	የምስለው	VREL	<UNK-Pየ-Sው>
+426	የምኖረው	VREL	<UNK-Pየ-Sው>
+426	በምታይው	NP	<UNK-Pበ-Sው>
+426	ጎስቋላ	N	<UNK-Sላ>
+426	ቤት	N	
+426	ነው	AUX	
+426	።	PUNC	
+427	የሻምበል	NP	<UNK-Pየ-Sል>
+427	መታፈሪያ	N	<UNK-Pመ-Sያ>
+427	ከተማ	N	
+427	ስለዚህ	PRONP	
+427	የነዚህን	NP	<UNK-Pየ-Sን>
+427	ፍጡራን	N	<UNK-Sን>
+427	አኗኗር	N	
+427	ወይም	CONJ	
+427	ባህል	N	
+427	ሳናውቅ	NP	<UNK-Sቅ>
+427	ህግ	N	
+427	ማውጣት	VN	
+427	አንችልም	V	<UNK-Pአ-Sም>
+427	የሚል	VREL	
+427	ክርክር	N	
+427	ተነሳ	V	<UNK-Sሳ>
+427	።	PUNC	
+428	እንደ	PREP	
+428	ኢትዮጵያ	N	
+428	በማደግ	NP	<UNK-Sግ>
+428	ላይ	PREP	
+428	ላሉ	VP	
+428	አገራት	N	<UNK-Pአ-Sት>
+428	በተለይ	ADV	
+428	ወጣቱ	N	
+428	የሕብረተሰብ	NP	
+428	ክፍል	N	
+428	የኢንተርፐሪነርሽፕ	NP	<UNK-Pየ>
+428	ስልጠና	N	
+428	የሚያገኝበት	VREL	
+428	ዕድል	N	
+428	ቢመቻች	N	<UNK-Sች>
+428	ሥራ	N	
+428	እንዴት	ADV	
+428	ማግኘት	VN	
+428	እንዳለባቸው	VP	
+428	መልስ	N	
+428	ያስገኝላቸዋል	V	<UNK-Pያ-Sል>
+428	።	PUNC	
+429	እንደ	PREP	
+429	አቶ	ADJ	
+429	ተፈራ	N	
+429	ገለጻ	N	
+429	ይህን	PRON	
+429	ውጤት	N	
+429	ይበልጥ	V	
+429	የተሻለ	VREL	
+429	ደረጃ	N	
+429	ለማድረስና	VPC	
+429	ድርቅ	N	
+429	የሚያስከትላቸውን	NP	<UNK-Pየ-Sን>
+429	ችግሮች	N	
+429	በዘላቂነት	NP	
+429	ለመፍታት	NP	
+429	ኅብረተሰቡና	NC	<UNK-Sና>
+429	መንግሥት	N	
+429	የተፈጥሮ	NP	
+429	ሀብትን	N	
+429	በማልማት	NP	
+429	፣	PUNC	
+429	በመንከባከብና	NPC	<UNK-Pበ-Sና>
+429	የመስኖ	NP	
+429	ልማትን	N	
+429	በማስፋፋት	NP	
+429	የግብርና	NP	
+429	ምርትና	NC	
+429	ምርታማነት	N	
+429	ለማሳደግ	NP	
+429	የልማት	NP	
+429	አቅጣጫ	N	
+429	አድርገው	V	
+429	በመንቀሳቀስ	NP	
+429	ላይ	PREP	
+429	ናቸው	AUX	
+429	።	PUNC	
+430	በኢትዮጵያ	NP	
+430	የሚንቀሳቀሱት	VREL	<UNK-Pየ-Sት>
+430	35	NUMCR	
+430	አነስተኛ	ADJ	
+430	የብድርና	NPC	
+430	ቁጠባ	N	
+430	ተቋማት	N	
+430	አራት	NUMCR	
+430	ሚሊዮን	NUMCR	
+430	ያህል	UNC	
+430	ደንበኞች	N	
+430	እንዳፈሩ	VP	<UNK-Pእ-Sሩ>
+430	ሲገለጽ	N	<UNK-Pሲ>
+430	የ13	NUMP	
+430	ቢሊዮን	N	<UNK-Sን>
+430	ብር	N	
+430	ቁጠባ	N	
+430	ማንቀሳቀሳቸውንና	NC	<UNK-Pማ-Sና>
+430	የ18	NUMP	
+430	ቢሊዮን	N	<UNK-Sን>
+430	ብድር	N	
+430	መስጠታቸውን	VN	
+430	ብሔራዊ	ADJ	
+430	ባንክ	N	
+430	ይፋ	N	
+430	አድርጓል	V	
+430	።	PUNC	
+431	እንደኮሚሽነሯ	VP	<UNK-Pእ>
+431	ገለጻ	V	
+431	፤	PUNC	
+431	ቀደም	ADV	
+431	ሲል	VP	
+431	የተከናወኑት	VREL	<UNK-Pየ-Sት>
+431	መሠረተ	N	
+431	ልማት	N	
+431	ግንባታዎች	N	
+431	ለአገሮቹ	NP	<UNK-Pለ-Sቹ>
+431	ኢኮኖሚያዊና	ADJC	
+431	ማኅበራዊ	ADJ	
+431	ጠቃሜታ	N	<UNK-Sታ>
+431	በሚውል	VP	
+431	መልኩ	N	
+431	አልነበረም	V	
+431	።	PUNC	
+432	ተጠርጣሪ	ADJ	
+432	ተከሳሾቹ	N	
+432	ከላይ	PREP	
+432	የተገለጸውን	VREL	<UNK-Pየ-Sን>
+432	ገንዘብ	N	
+432	በሕገወጥ	VP	<UNK-Sጥ>
+432	መንገድ	N	
+432	የተገኘ	VREL	
+432	መሆኑን	VN	
+432	እያወቁ	V	<UNK-Sቁ>
+432	፣	PUNC	
+432	በሐሰተኛ	NP	<UNK-Sኛ>
+432	መንገድ	N	
+432	በስድስተኛ	ADJ	<UNK-Sኛ>
+432	ተከሳሽ	N	
+432	አቶ	ADJ	
+432	መሐመድ	N	
+432	ስም	N	
+432	በተከፈተ	VP	<UNK-Sተ>
+432	ሒሳብ	N	
+432	የተቀመጠውን	NP	<UNK-Pየ-Sን>
+432	ገንዘብ	N	
+432	ከተለያዩ	VP	
+432	አካውንቶች	N	<UNK-Pአ-Sች>
+432	የተላኩ	VP	
+432	በማስመሰልና	NPC	<UNK-Pበ-Sና>
+432	ወደተለያዩ	N	<UNK-Sዩ>
+432	የባንክ	NP	
+432	ሒሳቦች	N	<UNK-Sች>
+432	አዘዋውረናል	V	<UNK-Pአ-Sል>
+432	።	PUNC	
+433	ልዩነቱ	NP	<UNK-Sቱ>
+433	እኔ	N	<UNK-Sኔ>
+433	በማወቅ	V	<UNK-Sቅ>
+433	፣	PUNC	
+433	እናንተ	NP	<UNK-Sተ>
+433	ባለማወቅ	N	<UNK-Sቅ>
+433	መሆኑ	VN	
+433	ብቻ	ADV	
+433	ነው	AUX	
+433	።	PUNC	
+434	በደንብ	NP	<UNK-Sብ>
+434	ሳቁ	V	<UNK-Sቁ>
+434	፤	PUNC	
+434	ሌላም	NC	<UNK-Sም>
+434	ልንገራችሁ	AUX	<UNK-Pል>
+434	፤	PUNC	
+434	እኔ	N	<UNK-Sኔ>
+434	ስለደከመኝ	VP	<UNK-Sኝ>
+434	ነው	AUX	
+434	ያሳፈረኝ	VP	<UNK-Sኝ>
+434	እንጂ	CONJ	
+434	ሁለታችንም	N	<UNK-Sም>
+434	የምንሄደው	VREL	<UNK-Pየ-Sው>
+434	ሃያ	NUMCR	
+434	ሁለት	NUMCR	
+434	ነው	AUX	
+434	።	PUNC	
+435	ጠንካራ	ADJ	
+435	እምነትና	VPC	<UNK-Pእ-Sና>
+435	ነቅቶ	V	
+435	የመጠበቅ	VREL	<UNK-Pየ-Sቅ>
+435	ዝንባሌ	N	<UNK-Sሌ>
+435	በብራሰልሱ	VP	<UNK-Sሱ>
+435	የሰሞኑ	NP	<UNK-Sኑ>
+435	ስብሰባ	N	
+435	ይህ	PRON	
+435	የፕሬዚዳንቱ	NP	
+435	ጠንካራ	ADJ	
+435	አቋም	N	
+435	ይበልጥ	V	
+435	ተንፀባርቋል	V	<UNK-Pተ-Sል>
+435	።	PUNC	
+436	ኤርትራ	N	
+436	ሱሪያችንን	N	<UNK-Sን>
+436	አውልቀን	N	<UNK-Pአ-Sን>
+436	አገኘችን	N	<UNK-Pአ-Sን>
+436	ብለው	VP	
+436	ነበር	AUX	
+436	።	PUNC	
+437	ይሁንና	CONJ	
+437	አቶ	ADJ	
+437	ዓለም	N	
+437	እንዲህ	N	<UNK-Sህ>
+437	ያለውን	VREL	
+437	ትችትና	NC	<UNK-Sና>
+437	ሙግት	N	<UNK-Sት>
+437	ውድቅ	N	
+437	የሚያደርጉት	VREL	
+437	አገሪቱ	N	
+437	በዘንግ	NP	<UNK-Sግ>
+437	ይላክ	N	<UNK-Sክ>
+437	የነበረውን	VREL	
+437	አበባ	N	
+437	ቆጥራ	N	<UNK-Sራ>
+437	የምታረጋግጥበት	NP	<UNK-Pየ-Sት>
+437	፣	PUNC	
+437	ግልጽ	N	<UNK-Pግ>
+437	የሆነ	VREL	
+437	አሠራር	N	
+437	እንዳልነበራት	VP	<UNK-Pእ-Sት>
+437	በመከራከር	NP	<UNK-Pበ-Sር>
+437	ነው	AUX	
+437	።	PUNC	
+438	)	PUNC	<UNK-PUNCT>
+438	ስሙኝማ	NP	<UNK-Sማ>
+438	ግራ	N	
+438	እየገባን	N	<UNK-Pእ-Sን>
+438	ያለ	VREL	
+438	ነገር	N	
+438	አለ	V	
+438	።	PUNC	
+439	ወይም	CONJ	
+439	ነፍሱ	VP	<UNK-Sሱ>
+439	ምንም	PRON	
+439	አታገኝም	V	<UNK-Pአ-Sም>
+439	።	PUNC	
+440	ቅኖች	N	<UNK-Sች>
+440	በምድሪቱ	NP	<UNK-Pበ-Sቱ>
+440	ይቀመጣሉና	N	<UNK-Sና>
+440	፤	PUNC	
+440	ነቀፋ	N	<UNK-Sፋ>
+440	የሌለባቸውም	NPC	<UNK-Pየ-Sም>
+440	በእርሷ	NP	<UNK-Pበ>
+440	ላይ	PREP	
+440	ጸንተው	VP	<UNK-Sው>
+440	ይኖራሉ	AUX	
+440	።	PUNC	
+441	አንዱ	PRON	
+441	የጥሬ	NP	<UNK-Sሬ>
+441	ስጋ	N	
+441	አድናቂ	N	<UNK-Pአ>
+441	ያለውን	VREL	
+441	ሰምታችሁልኛል	V	<UNK-Sል>
+441	?	PUNC	<UNK-PUNCT>
+442	የፊፋው	NP	<UNK-Pየ-Sው>
+442	ፕሬዚዳንት	N	
+442	ጂያኒ	N	<UNK>
+442	ኢንፋንቲኒዮ	PREP	<UNK-Pኢ>
+442	ከወራት	VP	<UNK-Pከ-Sት>
+442	በፊት	NP	
+442	ሞሮኮ	N	<UNK-Pሞ>
+442	የዓለም	NP	
+442	ዋንጫን	N	<UNK-Sን>
+442	ለማዘጋጀት	NP	
+442	የሚያስችላት	VREL	<UNK-Pየ-Sት>
+442	አስፈላጊ	ADJ	
+442	መሰረተ	N	
+442	ልማት	N	
+442	እንዳላት	VP	
+442	መግለፃቸው	VN	
+442	ይታወሳል	V	
+442	።	PUNC	
+443	በባህሪያቸው	NP	
+443	ክስና	NC	<UNK-Sና>
+443	ወቀሳ	N	<UNK-Sሳ>
+443	፣	PUNC	
+443	ክርክርና	NC	<UNK-Sና>
+443	ሁካታ	N	<UNK-Sታ>
+443	እንዲሁም	PRONP	
+443	ሴረኛነትን	N	<UNK-Sን>
+443	እንደሚጠሉ	VP	<UNK-Pእ-Sሉ>
+443	አኩራፊነትና	NC	<UNK-Pአ-Sና>
+443	መራርነት	N	<UNK-Pመ-Sት>
+443	ያጠቋቸው	VREL	<UNK-Pያ-Sው>
+443	እንደነበር	VP	
+443	ያምናሉ	V	<UNK-Sሉ>
+443	።	PUNC	
+444	የኦልአፍሪካ	NP	<UNK-Sካ>
+444	ዶት	N	<UNK-Sት>
+444	ኮም	NC	<UNK-Sም>
+444	የፖለቲካ	NP	
+444	ፀሐፊው	N	
+444	ፍሪድ	N	<UNK-Sድ>
+444	ኦሎች	N	<UNK-Sች>
+444	የሶማሊያ	NP	
+444	ኢንቬስተር	N	<UNK-Sር>
+444	መጽሄት	N	
+444	ሞሃመድ	N	
+444	ቡቡን	N	<UNK-Sን>
+444	ዋቢ	N	
+444	በማድረግ	NP	
+444	እንዳስነበበው	V	<UNK-Pእ-Sው>
+444	፣	PUNC	
+444	አዲሱ	ADJ	
+444	የአገሪቱ	NP	
+444	ፕሬዚዳንት	N	
+444	በዚህ	PRONP	
+444	ረገድ	N	
+444	ጠንካራ	ADJ	
+444	ተግባር	N	
+444	ይፈፅማሉ	V	<UNK-Pይ-Sሉ>
+444	የሚል	VREL	
+444	እምነት	N	
+444	አለው	V	
+444	።	PUNC	
+445	እስካሁን	NP	
+445	ድረስ	PREP	
+445	በጎርፍ	NP	
+445	አደጋ	N	
+445	100	NUMCR	
+445	ያህል	UNC	
+445	ሰዎች	N	
+445	ሕይወታቸውን	N	<UNK-Sን>
+445	ማጣታቸውን	VN	<UNK-Pማ-Sን>
+445	የገለጹት	VREL	
+445	አቶ	ADJ	
+445	ጌታቸው	N	
+445	፣	PUNC	
+445	አደጋው	N	
+445	ከዚህ	PRONP	
+445	የባሰ	NP	<UNK-Sሰ>
+445	ጉዳት	N	
+445	እንዳያስከትልና	VPC	<UNK-Pእ-Sና>
+445	በአደጋው	NP	
+445	የተጎዱ	VREL	
+445	ወገኖችን	N	
+445	ለማገዝ	VP	
+445	የተጀመረው	VREL	
+445	ጥረት	N	
+445	ይጠናከራል	V	<UNK-Pይ-Sል>
+445	ብለዋል	V	
+445	።	PUNC	
+446	እስክበሰብስ	N	<UNK-Pእ-Sስ>
+446	ድረስ	PREP	
+446	እዚሁ	VP	<UNK-Pእ>
+446	እኖራለሁ	VP	<UNK-Pእ>
+446	እንጂ	CONJ	
+446	አለና	NC	<UNK-Pአ-Sና>
+446	ፒፓውን	N	<UNK-Sን>
+446	ለኩሶ	NP	<UNK-Sሶ>
+446	ጭሱን	N	<UNK-Sን>
+446	ሽቅብ	N	<UNK-Sብ>
+446	ይለቅ	VP	<UNK-Sቅ>
+446	ጀመር	V	<UNK-Sር>
+446	።	PUNC	
+447	አለ	V	
+447	ከፓፓንድሩስ	NP	<UNK-Sስ>
+447	ሰራተኞች	N	
+447	አንዱ	NUMCR	
+447	፣	PUNC	
+447	እነ	ADJP	<UNK-Sነ>
+447	በሻህ	N	
+447	ከሄዱ	VP	<UNK-Sዱ>
+447	በሁዋላ	V	<UNK-Sላ>
+447	።	PUNC	
+448	ይሁንና	CONJ	
+448	ኢሳ	N	<UNK-Sሳ>
+448	ከጊዜ	NP	
+448	በኋላ	PREP	
+448	ከአንድ	NUMP	
+448	የያህዌ	NP	<UNK-Pየ>
+448	ምሥክር	N	
+448	ጋር	PREP	
+448	ተገናኘ	V	<UNK-Pተ>
+448	።	PUNC	
+449	መሪው	N	
+449	ባሸናፊነት	VP	<UNK-Pባ-Sት>
+449	ስሜት	N	
+449	፤	PUNC	
+449	በዚህ	PRONP	
+449	መሠረትም	NC	
+449	ገንዘቡ	N	
+449	ለላኪው	VP	<UNK-Pለ-Sው>
+449	ወዳጅ	N	
+449	ይደርሰዋል	V	<UNK-Pይ-Sል>
+449	።	PUNC	
+450	አንድዬ	N	<UNK-Pአ>
+450	አሁን	ADV	
+450	አንቺ	N	<UNK-Pአ>
+450	ምንሸ	N	<UNK-Pም>
+450	አቅመ	VP	<UNK-Sመ>
+450	ቢስ	N	<UNK-Sስ>
+450	ይመስላል	V	<UNK-Pይ-Sል>
+450	ያማረብሽ	NP	<UNK-Sሽ>
+450	ነው	AUX	
+450	የምትመስዪው	V	<UNK-Pየ-Sው>
+450	።	PUNC	
+451	ሽማግሌዎች	N	
+451	የጉባኤውን	NP	<UNK-Pየ-Sን>
+451	ንጽሕና	NC	<UNK-Sና>
+451	መጠበቅ	VN	
+451	አለባቸው	V	
+451	።	PUNC	
+452	በቀብር	NP	<UNK-Pበ-Sር>
+452	ሥርዓታቸውም	N	<UNK-Pስ-Sም>
+452	ላይ	PREP	
+452	የንግድ	NP	
+452	ኅብረተሰቡ	N	
+452	መሪዎችና	NC	
+452	የንግድ	NP	
+452	ምክር	N	
+452	ቤቶች	N	
+452	ጽሕፈት	N	
+452	ቤት	N	
+452	ላፊዎች	N	<UNK-Sች>
+452	በመገኘት	NP	
+452	ሐዘናቸውን	N	<UNK-Sን>
+452	ገልጸዋል	V	
+452	።	PUNC	
+453	ሌላው	PRON	
+453	ቀርቶ	N	<UNK-Sቶ>
+453	የአፍሪካ	NP	
+453	ኅበረት	N	<UNK-Sት>
+453	ማቋቋሚያ	N	
+453	ሰነድ	N	
+453	ከዓመታት	NP	<UNK-Pከ-Sት>
+453	በኋላ	PREP	
+453	እንዲሻሻል	VP	
+453	ተደርጎ	V	
+453	፣	PUNC	
+453	ከ54	NUMP	<UNK-NUM-AFFIX>
+453	አገሮች	N	
+453	ውስጥ	PREP	
+453	ያፀደቁት	VREL	<UNK-Pያ-Sት>
+453	28	NUMCR	
+453	ብቻ	ADV	
+453	ናቸው	AUX	
+453	።	PUNC	
+454	የሮም	NP	<UNK-Pየ-Sም>
+454	ዜግነቱ	N	<UNK-Sቱ>
+454	ያስገኘለትን	VREL	<UNK-Pያ-Sን>
+454	መብት	N	
+454	የተጠቀመባቸውን	VREL	<UNK-Pየ-Sን>
+454	ሦስት	NUMCR	
+454	አጋጣሚዎች	N	<UNK-Pአ-Sች>
+454	መጽሐፍ	NP	<UNK-Sፍ>
+454	ቅዱስ	N	
+454	ላይ	PREP	
+454	እናነባለን	V	<UNK-Pእ-Sን>
+454	፦	PUNC	<UNK-PUNCT>
+454	(	PUNC	<UNK-PUNCT>
+454	1	NUMCR	
+454	)	PUNC	<UNK-PUNCT>
+454	የፊልጵስዩስ	NP	<UNK-Pየ-Sስ>
+454	አስተዳዳሪዎች	N	
+454	እሱን	N	<UNK-Pእ-Sን>
+454	በመግረፋቸው	VP	<UNK-Pበ-Sው>
+454	የመብት	NP	
+454	ጥሰት	N	<UNK-Sት>
+454	እንደፈጸሙበት	VP	<UNK-Pእ-Sት>
+454	ነግሯቸዋል	V	<UNK-Sል>
+454	።	PUNC	
+455	ይሁን	CONJ	
+455	እንጂ	CONJ	
+455	በእርግዝና	NP	<UNK-Pበ-Sና>
+455	እና	CONJ	
+455	በወሊድ	NP	<UNK-Sድ>
+455	ወቅት	N	
+455	እንዲሁም	PRONP	
+455	ሕፃኑ	NP	<UNK-Sኑ>
+455	ከተወለደ	N	<UNK-Sደ>
+455	በኋላ	PREP	
+455	ባለው	VP	
+455	ጊዜ	N	
+455	ጥሩ	ADJ	
+455	የሕክምና	NP	
+455	ክትትል	N	
+455	ማግኘት	VN	
+455	ሞትን	N	<UNK-Sን>
+455	ጨምሮ	V	
+455	በርካታ	ADJ	
+455	የጤና	NP	
+455	ችግሮችን	N	
+455	ለማስቀረት	NP	
+455	ሊረዳ	N	<UNK-Sዳ>
+455	ይችላል	V	
+455	።	PUNC	
+456	የጋናን	NP	<UNK-Pየ-Sን>
+456	መንግስታዊና	ADJC	
+456	የሲቪል	ADJP	
+456	ተቋማት	N	
+456	እንዳሉ	VP	
+456	በፓርቲው	NP	<UNK-Pበ-Sው>
+456	ቁጥጥር	N	
+456	ስር	PREP	
+456	ለማድረግ	NP	
+456	የጀመሩትን	VREL	
+456	እንቅስቃሴ	N	
+456	በጦር	NP	<UNK-Pበ-Sር>
+456	ሃይሉ	N	
+456	ላይም	PREP	
+456	ለመፈፀም	VP	
+456	በማሰብ	NP	
+456	፣	PUNC	
+456	የጦር	NP	
+456	ሀይሉን	N	
+456	ዋና	ADJ	
+456	ዋና	ADJ	
+456	ተቋማት	N	
+456	በፓርቲው	NP	<UNK-Pበ-Sው>
+456	ካድሬዎች	N	
+456	ለማስያዝና	NPC	<UNK-Pለ-Sና>
+456	የፓርቲውን	NP	<UNK-Pየ-Sን>
+456	ሰላዮችም	NC	<UNK-Sም>
+456	በጦር	NP	<UNK-Pበ-Sር>
+456	ሀይሉ	N	
+456	ውስጥ	PREP	
+456	አስርገው	N	<UNK-Pአ-Sው>
+456	ለማስገባት	NP	
+456	ተንቀሳቀሱ	V	<UNK-Sሱ>
+456	።	PUNC	
+457	ከመግለጫው	NP	
+457	በኋላ	PREP	
+457	በእንጦጦ	NP	<UNK-Pበ>
+457	እየጠፋ	N	<UNK-Sፋ>
+457	ስላለው	VP	
+457	ታሪክና	NC	<UNK-Sና>
+457	ቅርስ	N	
+457	በማንሳት	VP	<UNK-Pበ-Sት>
+457	ሚኒስትሯ	PREPC	<UNK-Pሚ>
+457	ለግለሰቦች	NP	<UNK-Pለ-Sች>
+457	ስለተሰጠው	VP	<UNK-Pስ-Sው>
+457	ታሪካዊ	ADJ	
+457	ቤት	N	
+457	ያውቁ	VP	<UNK-Sቁ>
+457	እንደሆነ	VP	
+457	ጠየቅኋቸው	V	<UNK-Sው>
+457	።	PUNC	
+458	መቼም	N	<UNK-Pመ-Sም>
+458	ቢሆን	VP	
+458	አምላክን	N	<UNK-Pአ-Sን>
+458	ያየው	VREL	<UNK-Pያ-Sው>
+458	ማንም	VN	<UNK-Pማ-Sም>
+458	የለም	V	
+458	።	PUNC	
+459	ሕገ	ADJ	<UNK-Pህ>
+459	መንግስቱ	N	
+459	በአንድ	NUMP	
+459	ሀገር	N	
+459	ውስጥ	PREP	
+459	አንድ	NUMCR	
+459	የፖለቲካና	NPC	<UNK-Pየ-Sና>
+459	ኢኮኖሚያዊ	ADJ	
+459	ማህበረሰብን	N	<UNK-Pማ-Sን>
+459	ለመፍጠር	NP	
+459	የሚያስችል	VREL	
+459	የሉዓላዊነታችን	NP	<UNK-Pየ-Sን>
+459	መገለጫ	N	<UNK-Pመ>
+459	ሰነድ	N	
+459	ነው	AUX	
+459	።	PUNC	
+460	ስለ	PREP	
+460	አገር	N	
+460	ምሥረታና	NC	<UNK-Sና>
+460	ስለ	PREP	
+460	ኪነት	N	<UNK-Sት>
+460	አስተዋጽዖእንደ	VP	<UNK-Sደ>
+460	ብዙ	ADJ	
+460	የዓለም	NP	
+460	አገራት	N	<UNK-Pአ-Sት>
+460	ይህቺ	PRON	<UNK-Pይ>
+460	አገር	N	
+460	የተመሠረተችው	VREL	<UNK-Pየ-Sው>
+460	በግዛት	NP	<UNK-Pበ-Sት>
+460	ማስፋፋት	VN	
+460	ነው	V	
+460	።	PUNC	
+461	በምድብ	NP	<UNK-Sብ>
+461	ማጣሪያው	N	<UNK-Sው>
+461	ከውድድሩ	VP	<UNK-Sሩ>
+461	ብንሰናበትም	N	<UNK-Sም>
+461	ባደረግናቸው	VP	<UNK-Pባ-Sው>
+461	ሁለት	NUMCR	
+461	የምድብ	NP	<UNK-Sብ>
+461	ጨዋታዎች	N	<UNK-Sች>
+461	በሚገባ	VP	
+461	ራሳችንን	N	<UNK-Sን>
+461	መፈተሽ	NP	<UNK-Sሽ>
+461	ችለናል	N	<UNK-Sል>
+461	የሚለው	VREL	
+461	ሀብቴ	N	
+461	፣	PUNC	
+461	ውድድሩ	N	
+461	ክለቡ	VP	<UNK-Sቡ>
+461	በፕሪሚየር	NP	<UNK-Pበ-Sር>
+461	ሊጉ	VP	<UNK-Sጉ>
+461	ለሚኖረው	NP	<UNK-Pለ-Sው>
+461	ተሳትፎ	N	
+461	አስቀድሞ	ADV	
+461	ዝግጅት	N	
+461	ለማድረግ	NP	
+461	ክፍተቱን	N	<UNK-Sን>
+461	በሚገባ	VP	
+461	መመልከት	VN	<UNK-Pመ-Sት>
+461	እንዳስቻለው	VP	<UNK-Pእ-Sው>
+461	ነው	AUX	
+461	የሚናገረው	V	<UNK-Pየ-Sው>
+461	።	PUNC	
+462	እንደሱ	PRONP	<UNK-Sሱ>
+462	ማለትዋ	N	<UNK-Sዋ>
+462	አይደለም	AUX	
+462	አልሁህኮ	V	<UNK-Pአ>
+462	!	PUNC	
+463	35	NUMCR	
+463	የምድር	NP	<UNK-Pየ-Sር>
+463	ነዋሪዎች	N	
+463	ሁሉ	PRON	
+463	እንደ	PREP	
+463	ኢምንት	VP	<UNK-Pኢ-Sት>
+463	ይቆጠራሉ	V	<UNK-Pይ-Sሉ>
+463	፤	PUNC	
+463	በሰማያት	NP	<UNK-Pበ-Sት>
+463	ሠራዊትና	NC	<UNK-Sና>
+463	በምድር	NP	<UNK-Pበ-Sር>
+463	ነዋሪዎች	N	
+463	ላይ	PREP	
+463	እንደ	PREP	
+463	ፈቃዱ	N	
+463	ያደርጋል	V	
+463	።	PUNC	
+464	ሮም	N	<UNK-Sም>
+464	3	NUMCR	
+464	23	NUMCR	
+464	24	NUMCR	
+464	የሚደገፍ	NP	<UNK-Sፍ>
+464	ተግባር	N	
+464	ነው	AUX	
+464	፤	PUNC	
+464	ብለዋል	V	
+464	አቶ	ADJ	
+464	ግርማ	N	
+464	።	PUNC	
+465	የዚህን	NP	<UNK-Pየ-Sን>
+465	ጊዜ	N	
+465	የምሄደው	VREL	<UNK-Pየ-Sው>
+465	በባቡር	NP	<UNK-Pበ-Sር>
+465	ሳይሆን	VP	
+465	በሰው	NP	
+465	ታዝዬ	N	<UNK-Pታ>
+465	ይሆናል	V	
+465	።	PUNC	
+466	ይህን	PRON	
+466	ሁኔታ	N	
+466	ለመለወጥ	VP	
+466	በአገሪቱ	NP	
+466	ውስጥ	PREP	
+466	በተባበሩት	VP	
+466	መንግሥታት	N	
+466	ድርጅት	N	
+466	አማካኝነት	N	
+466	የአገሪቱ	NP	
+466	ተቀናቃኝ	N	<UNK-Sኝ>
+466	ይሎች	N	<UNK-Sች>
+466	የአንድነት	NP	
+466	መንግሥት	N	
+466	ለመመሥረት	NP	
+466	ከሚያስችል	N	<UNK-Sል>
+466	ስምምነት	N	
+466	ላይ	PREP	
+466	እንዲደርሱ	VP	<UNK-Sሱ>
+466	የሚደረገው	VREL	
+466	ጥረት	N	
+466	ተጠናክሮ	V	
+466	መቀጠል	VN	
+466	እንዳለበት	VP	
+466	ከስምምነት	NP	
+466	ላይ	PREP	
+466	ተደርሷል	V	<UNK-Pተ-Sል>
+466	።	PUNC	
+467	በሁሉም	PRONP	
+467	ወረዳዎችና	NC	
+467	ከተሞች	N	
+467	የወጣቶች	NP	
+467	ኮንፈረንስ	N	
+467	መካሄዱን	VN	
+467	የተናገሩት	VREL	
+467	አቶ	ADJ	
+467	ለአከ	NP	<UNK-Pለ>
+467	በኮንፈረንሱ	NP	
+467	ላይ	PREP	
+467	ወጣቶች	N	
+467	ራሳቸው	PRON	
+467	የተለያዩ	VREL	
+467	አማራጭ	N	
+467	መንገዶችን	N	
+467	እንዲያስቀምጡ	VP	<UNK-Sጡ>
+467	እድል	N	
+467	ተሰጥቷቸዋል	V	
+467	ብለዋል	V	
+467	።	PUNC	
+468	የኢትዮጵያ	NP	
+468	የካራቴ	NP	<UNK-Pየ>
+468	ስፖርት	N	
+468	ታሪክ	N	
+468	ሲነሳ	VP	
+468	ስማቸው	N	
+468	ቀድሞ	ADJ	
+468	የሚነሳው	VREL	<UNK-Pየ-Sው>
+468	እና	CONJ	
+468	የአምስተኛ	ADJ	<UNK-Sኛ>
+468	ዳን	N	<UNK-Sን>
+468	ባለቤት	N	
+468	የሆኑት	VREL	
+468	ዶክተር	ADJ	
+468	ኤልያስ	N	<UNK-Sስ>
+468	አቢሻክራ	N	<UNK-Sራ>
+468	በፓናል	NP	<UNK-Pበ-Sል>
+468	ውይይቱ	N	
+468	ላይ	PREP	
+468	ተሳትፈዋል	V	
+468	።	PUNC	
+469	ያው	NP	<UNK-Pያ-Sው>
+469	ጨዋታውን	N	<UNK-Sን>
+469	የማስተላልፈው	VREL	<UNK-Pየ-Sው>
+469	በስልክ	N	<UNK-Sክ>
+469	እንደመሆኑ	VP	
+469	፣	PUNC	
+469	በአንድ	NUMP	
+469	ጨዋታ	N	<UNK-Sታ>
+469	እስከ	PREP	
+469	200	NUMCR	
+469	ብር	N	
+469	ካርድ	N	
+469	እሞላለሁ	V	<UNK-Pእ>
+469	።	PUNC	
+470	የተወጠሩ	NP	<UNK-Pየ-Sሩ>
+470	ጡንቻዎችን	N	<UNK-Sን>
+470	ማዝናናት	V	<UNK-Sት>
+470	።	PUNC	
+471	ይኼኔ	NP	<UNK-Sኔ>
+471	የራሴን	VREL	<UNK-Pየ-Sን>
+471	ቢዝነስ	N	
+471	ብጀምር	N	<UNK-Sር>
+471	ኮ	N	<UNK-Pኮ>
+471	ህይወቴን	N	<UNK-Sን>
+471	በተሻለ	VP	
+471	መንገድ	N	
+471	መምራት	VN	<UNK-Pመ-Sት>
+471	፣	PUNC	
+471	ለወገኖቼ	NP	<UNK-Pለ>
+471	የሥራ	NP	
+471	ዕድል	N	
+471	መፍጠርና	NC	
+471	ለአገር	NP	
+471	ኢኮኖሚ	N	
+471	አስተዋጽኦ	N	<UNK-Pአ>
+471	ላደርግ	N	<UNK-Sግ>
+471	እችላለሁ	VP	<UNK-Pእ>
+471	በማለት	VN	
+471	አሰቡ	V	<UNK-Sቡ>
+471	።	PUNC	
+472	እናም	VP	<UNK-Pእ-Sም>
+472	እርሱ	VP	<UNK-Sሱ>
+472	ራሱም	NC	<UNK-Sም>
+472	ጌታችን	N	<UNK-Sን>
+472	መድ	N	<UNK-Sድ>
+472	ኒታችን	N	<UNK-Sን>
+472	ኢየሱስ	N	
+472	ክርስቶስ	N	<UNK-Sስ>
+472	ከአይሁድ	N	<UNK-Sድ>
+472	ወገን	N	
+472	ነው	AUX	
+472	።	PUNC	
+473	የሰነዱ	NP	
+473	ዋነኛ	ADJ	
+473	አላማም	N	
+473	፤	PUNC	
+473	የሁለቱን	NUMP	
+473	ኮሪያዎች	N	<UNK-Sች>
+473	ሰላማዊ	ADJ	
+473	ውህደት	N	
+473	የሚመለከት	VREL	
+473	እንደሆነ	VP	
+473	አወጁ	V	<UNK-Pአ>
+473	።	PUNC	
+474	የመጀመሪያው	NP	
+474	እ	VP	<UNK-Pእ>
+474	ኤ	N	<UNK-Pኤ>
+474	አ	N	<UNK-Pአ>
+474	በ1997	NUMP	
+474	በሃንጋሪና	NPC	<UNK-Pበ-Sና>
+474	በስሎቬኒያ	NP	<UNK-Sያ>
+474	መካከል	PREP	
+474	የነበረው	VREL	
+474	ክርክር	N	
+474	ሲሆን	VP	
+474	፣	PUNC	
+474	ሁለተኛው	NUMOR	
+474	እ	N	<UNK-Pእ>
+474	ኤ	N	<UNK-Pኤ>
+474	አ	N	<UNK-Pአ>
+474	በ2010	NUMP	<UNK-NUM-AFFIX>
+474	በአርጀንቲናና	NPC	<UNK-Pበ-Sና>
+474	በኡራጓይ	NP	<UNK-Sይ>
+474	መካከል	PREP	
+474	የነበረው	VREL	
+474	ክርክር	N	
+474	ነው	AUX	
+474	።	PUNC	
+475	የቁጥር	NP	<UNK-Pየ-Sር>
+475	ብዛቱ	N	<UNK-Sቱ>
+475	ምንም	PRON	
+475	ለውጥ	N	
+475	አያስከትልም	N	<UNK-Pአ-Sም>
+475	ቢባል	N	<UNK-Sል>
+475	እንኳ	CONJ	
+475	አምስት	NUMCR	
+475	መቶዎቹ	N	<UNK-Sቹ>
+475	ሥዕሎች	N	
+475	የተሰቀሉበት	VREL	<UNK-Pየ-Sት>
+475	ሁኔታ	N	
+475	ለውጥ	N	
+475	ያመጣል	VREL	
+475	ባይ	N	<UNK-Sይ>
+475	ነኝ	V	<UNK-Sኝ>
+475	።	PUNC	
+476	በዚህ	PRONP	
+476	ዘመን	N	
+476	ብዙ	ADJ	
+476	ግፍ	N	
+476	ተፈጽሟል	V	<UNK-Pተ-Sል>
+476	።	PUNC	
+477	ምሳሌ	NP	<UNK-Sሌ>
+477	21	NUMCR	
+477	17	NUMCR	
+477	የእርሳቸው	VREL	<UNK-Pየ-Sው>
+477	ዘመን	N	
+477	ትክክለኛ	ADJ	
+477	የህዝብ	NP	
+477	ውግንና	NC	<UNK-Sና>
+477	የነበረበትና	NPC	<UNK-Pየ-Sና>
+477	ህዝባዊነት	N	<UNK-Sት>
+477	የነገሰበት	VREL	<UNK-Pየ-Sት>
+477	ነበር	AUX	
+477	ማለት	VN	
+477	ይቻላል	V	
+477	።	PUNC	
+478	በከፊል	ADJP	
+478	ልክ	N	<UNK-Sክ>
+478	አይደለም	V	
+478	።	PUNC	
+479	ቴሌፎን	N	<UNK-Sን>
+479	ይደወልና	NC	<UNK-Sና>
+479	ቁልፉን	N	<UNK-Sን>
+479	ከመኪናዋ	NP	<UNK-Sዋ>
+479	ጋር	PREP	
+479	ተው	V	
+479	ይባላል	V	<UNK-Pይ-Sል>
+479	።	PUNC	
+480	የግል	NP	
+480	ባለሀብቶች	N	
+480	በራሳቸው	PRONP	
+480	አቅም	N	
+480	ማድረግ	VN	
+480	የማይችሉትን	VREL	<UNK-Pየ-Sን>
+480	መንግስት	N	
+480	በተደራጀ	VREL	
+480	ሁኔታ	N	
+480	ይህን	PRON	
+480	ክፍተት	N	
+480	ለመሸፈንም	VP	<UNK-Pለ-Sም>
+480	አቅዷል	V	
+480	።	PUNC	
+481	ሻምበል	N	
+481	ይለጊዮርጊስ	V	<UNK-Sስ>
+481	፦	PUNC	<UNK-PUNCT>
+481	ባለፉት	VP	
+481	ዓመታት	N	
+481	በገበሬው	NP	<UNK-Pበ-Sው>
+481	መሬትና	NC	
+481	ጉልበቱ	N	<UNK-Sቱ>
+481	ላይ	PREP	
+481	በተሰራው	VP	<UNK-Pበ-Sው>
+481	ስራ	N	
+481	ወደ	PREP	
+481	ዘመናዊ	ADJ	
+481	ግብርና	N	
+481	ለመሸጋገር	NP	<UNK-Pለ-Sር>
+481	የሚያስችል	VREL	
+481	አቅም	N	
+481	ፈጥሯል	V	<UNK-Sል>
+481	።	PUNC	
+482	በየትኛውም	NPC	<UNK-Pበ-Sም>
+482	የስራ	NP	
+482	መስክ	N	
+482	ስኬታማ	ADJ	
+482	ለመሆን	VP	
+482	መቻል	VN	<UNK-Pመ-Sል>
+482	የራስን	VREL	<UNK-Pየ-Sን>
+482	ጥረት	N	
+482	የሚጠይቅ	VREL	
+482	ቢሆንም	VP	
+482	የእኔ	NP	<UNK-Sኔ>
+482	አሰልጣኝ	N	
+482	ደግሞ	CONJ	
+482	ሁልግዜም	N	<UNK-Sም>
+482	አሁን	ADV	
+482	ያገኘሁትን	VREL	<UNK-Pያ-Sን>
+482	ስኬት	VP	<UNK-Pስ-Sት>
+482	ማምጣት	VN	
+482	እንደምችል	VP	<UNK-Pእ-Sል>
+482	ይነግረኝ	N	<UNK-Sኝ>
+482	እና	CONJ	
+482	ጥሩ	ADJ	
+482	ልምምድ	N	<UNK-Sድ>
+482	ያሰራኝ	VP	<UNK-Sኝ>
+482	ነበር	AUX	
+482	።	PUNC	
+483	የሴቶችን	NP	
+483	መብት	N	
+483	አስከብሪያለሁ	N	<UNK-Pአ>
+483	ብሎ	VP	
+483	ወሬ	NP	<UNK-Sሬ>
+483	ከሚነዛ	NP	<UNK-Pከ>
+483	መንግስት	N	
+483	ይህ	PRON	
+483	አሳፋሪ	NP	<UNK-Sሪ>
+483	ስራ	N	
+483	ነው	AUX	
+483	።	PUNC	
+484	ብሩሕ	ADJ	
+484	ቀናትን	N	<UNK-Sን>
+484	እመኝላችኋለሁ	V	<UNK-Pእ>
+484	።	PUNC	
+485	አብዛኞቹ	ADJ	
+485	ገዳማት	N	
+485	/	PUNC	
+485	/	PUNC	
+485	አብያተ	NP	<UNK-Sተ>
+485	ክርስቲያናት	N	<UNK-Sት>
+485	/	PUNC	
+485	/	PUNC	
+485	በደን	NP	
+485	በተከበበ	NP	<UNK-Pበ>
+485	ቦታ	N	
+485	እንደሚገኙ	VP	
+485	ይታወቃል	V	
+485	።	PUNC	
+486	በአገራችን	NP	
+486	95	NUMCR	
+486	95	NUMCR	
+486	በመቶ	NUMP	
+486	የሚሆነው	VREL	
+486	ምርትም	N	<UNK-Sም>
+486	በተነጣጠለና	NPC	<UNK-Pበ-Sና>
+486	በግል	NP	
+486	የማመረት	VREL	<UNK-Pየ-Sት>
+486	ነው	AUX	
+486	።	PUNC	
+487	ግን	CONJ	
+487	አርቲስቶችዬ	N	<UNK-Pአ>
+487	የአለም	NP	
+487	ደቻሳ	N	<UNK-Sሳ>
+487	ቤተሰቦች	N	
+487	ችግር	N	
+487	ላይ	PREP	
+487	መሆናቸውን	VN	
+487	ተሰምቷል	V	
+487	።	PUNC	
+488	ግን	CONJ	
+488	የባሰ	N	<UNK-Sሰ>
+488	አታምጣ	VP	<UNK-Sጣ>
+488	ማለት	V	
+488	ነው	AUX	
+488	!	PUNC	
+489	ሬዲዮ	N	
+489	ጣቢያዎች	N	
+489	ከከተማና	NPC	<UNK-Pከ-Sና>
+489	ከበረሃው	NP	<UNK-Pከ-Sው>
+489	ከምን	PRON	
+489	ጊዜም	NC	
+489	የበለጠ	ADJ	
+489	የሚያስተጋቡት	VREL	<UNK-Pየ-Sት>
+489	ይህንኑ	PRON	
+489	ነው	AUX	
+489	።	PUNC	
+490	ሰው	N	
+490	ብቻ	ADV	
+490	ሳይሆን	VP	
+490	የዓላማም	NP	<UNK-Pየ-Sም>
+490	ምንነት	N	
+490	የሚፈተንበት	VREL	<UNK-Pየ-Sት>
+490	እሳት	N	
+490	።	PUNC	
+491	ሰላም	N	
+491	ለአንተ	VP	<UNK-Sተ>
+491	ይሁን	V	
+491	ብሎ	AUX	
+491	ሳመው	V	<UNK-Sው>
+491	።	PUNC	
+492	ይህ	PRON	
+492	ሰው	N	
+492	(	PUNC	<UNK-PUNCT>
+492	(	PUNC	<UNK-PUNCT>
+492	ፓ	N	<UNK-Pፓ>
+492	/	PUNC	
+492	/	PUNC	
+492	ር	N	<UNK-Sር>
+492	ዳዊት	N	
+492	)	PUNC	<UNK-PUNCT>
+492	)	PUNC	<UNK-PUNCT>
+492	በእግዚአብሔር	NP	<UNK-Pበ-Sር>
+492	የተቀባ	V	<UNK-Sባ>
+492	፤	PUNC	
+492	የተለቀለቀ	VP	<UNK-Sቀ>
+492	መንፈሳዊ	ADJ	
+492	ሰው	N	
+492	ነው	AUX	
+492	፤	PUNC	
+492	ስለዚህ	PRONP	
+492	ጌታ	N	<UNK-Sታ>
+492	በቀባው	NP	<UNK-Pበ-Sው>
+492	ላይ	PREP	
+492	እጅህን	VP	<UNK-Pእ-Sን>
+492	አታንሳ	V	<UNK-Sሳ>
+492	፤	PUNC	
+492	ተብዬ	N	<UNK-Pተ>
+492	ተኮነንኩ	V	<UNK-Sኩ>
+492	።	PUNC	
+493	የቤት	NP	
+493	ውጭ	N	
+493	ውድድሮች	N	
+493	የሚጀመሩበት	VREL	<UNK-Pየ-Sት>
+493	ግዜ	N	<UNK-Pግ>
+493	ገና	ADV	
+493	እንደመሆኑ	VP	
+493	በቅርቡ	NP	
+493	ውድድር	N	
+493	አይኖረኝም	V	<UNK-Pአ-Sም>
+493	።	PUNC	
+494	ክረምቱ	N	<UNK-Sቱ>
+494	ሲያልፍ	VN	<UNK-Sፍ>
+494	ይመጣሉ	V	<UNK-Pይ-Sሉ>
+494	።	PUNC	
+495	ይሁን	CONJ	
+495	እንጂ	CONJ	
+495	ማዕከላዊው	N	<UNK-Sው>
+495	የቤተ	VP	<UNK-Sተ>
+495	ክርስቲያን	N	<UNK-Sን>
+495	አስተዳደር	N	
+495	የቤተ	VP	<UNK-Sተ>
+495	ክርስቲያኗን	N	<UNK-Sን>
+495	በምዕራቡ	VP	<UNK-Sቡ>
+495	ዓለም	N	
+495	መስፋፋት	VN	
+495	አስፈላጊነት	N	
+495	አምኖ	N	<UNK-Pአ>
+495	ለተግባራዊነቱ	NP	
+495	ቢንቀሳቀስም	VPC	<UNK-Pቢ-Sም>
+495	እነዚህ	PRON	
+495	አብያተ	NP	<UNK-Sተ>
+495	ክርስቲያናት	N	<UNK-Sት>
+495	ይተዳደሩባቸው	N	<UNK-Sው>
+495	ዘንድ	PREP	
+495	የውጭውን	VREL	<UNK-Pየ-Sን>
+495	ዓለም	N	
+495	ነባራዊ	ADJ	<UNK-Sዊ>
+495	ሁኔታ	N	
+495	ያገናዘቡ	VP	<UNK-Sቡ>
+495	ልዩ	ADJ	
+495	ልዩ	ADJ	
+495	መመሪያዎችን	N	
+495	አውጥቶ	VP	
+495	አልሰጠም	V	<UNK-Pአ-Sም>
+495	።	PUNC	
+496	ከላይ	NP	
+496	ለተባሉትም	NP	<UNK-Pለ-Sም>
+496	ሆነ	CONJ	
+496	ላልተባሉት	N	<UNK-Sት>
+496	ጉዳዮች	N	
+496	ተግባራዊነት	N	
+496	እያንዳንዱን	N	<UNK-Pእ-Sን>
+496	የግንኙነት	VREL	<UNK-Pየ-Sት>
+496	እንቅስቃሴ	N	
+496	በግልጽ	NP	<UNK-Pበ>
+496	የሚያመላክት	VREL	
+496	አጠቃላይና	ADJC	<UNK-Pአ-Sና>
+496	ዝርዝር	ADJ	
+496	መመሪያ	N	
+496	ሊዘጋጅ	VP	<UNK-Sጅ>
+496	ያስፈልጋል	V	
+496	።	PUNC	
+497	አሁን	ADV	
+497	ባለንበት	VP	<UNK-Pባ-Sት>
+497	የመረጃ	NP	
+497	ጊዜ	N	
+497	ምስጋና	N	
+497	ለድህረ	VP	<UNK-Sረ>
+497	ገጽ	N	<UNK-Pገ>
+497	ይግባውና	NC	<UNK-Sና>
+497	ከአንዱ	NUMP	
+497	መንደር	N	
+497	ሹክ	NP	<UNK-Sክ>
+497	የሚባል	VREL	<UNK-Pየ-Sል>
+497	ወሬ	N	<UNK-Sሬ>
+497	ከሌላኛው	VP	<UNK-Pከ-Sው>
+497	የዓለም	NP	
+497	ጥግ	N	<UNK-Sግ>
+497	ለመድረስ	N	<UNK-Sስ>
+497	አፍታ	N	<UNK-Sታ>
+497	አይወስድበትም	V	<UNK-Pአ-Sም>
+497	።	PUNC	
+498	ምክንያቱ	N	<UNK-Sቱ>
+498	ደግሞ	CONJ	
+498	በህትመት	NP	<UNK-Pበ-Sት>
+498	ኢንዱስትሪው	VP	<UNK-Pኢ-Sው>
+498	የሚታየው	VREL	
+498	ዋጋ	N	
+498	ፀሐፊዎችን	N	<UNK-Sን>
+498	የሚያጎብዝ	VN	<UNK-Sዝ>
+498	አለመሆኑ	V	<UNK-Sኑ>
+498	ነው	AUX	
+498	።	PUNC	
+499	በዚህ	PRONP	
+499	ጽሑፍ	NP	<UNK-Sፍ>
+499	አዘጋጅ	N	
+499	እምነትም	VP	<UNK-Pእ-Sም>
+499	፣	PUNC	
+499	በኽውከት	NP	<UNK-Pበ-Sት>
+499	ላይ	PREP	
+499	የተመሰረተ	VREL	
+499	ጽንፈኝነት	N	<UNK-Sት>
+499	ይወገድ	N	<UNK-Sድ>
+499	ዘንድ	PREP	
+499	ወላጆችና	NC	<UNK-Sና>
+499	የእምነት	NP	
+499	ትምህርት	N	
+499	ቤቶች	N	
+499	የሚሰጧቸው	VREL	<UNK-Pየ-Sው>
+499	ትምህርቶች	N	
+499	ከጽንፈኝነት	NP	<UNK-Pከ-Sት>
+499	ጋር	PREP	
+499	በተያያዘ	VP	
+499	መልኩ	N	
+499	የሚነሱ	VREL	
+499	ሐሳቦችን	N	
+499	አውቀው	V	
+499	ማስተማር	VN	
+499	ይጠበቅባቸዋል	V	
+499	።	PUNC	
+500	የዓለም	NP	
+500	የንግድ	NP	
+500	ድርጅት	N	
+500	የአገልግሎት	NP	
+500	ዘርፉን	N	
+500	በአሁኑ	NP	
+500	ወቅት	N	
+500	ወደ	PREP	
+500	ግል	ADJ	
+500	ይዞታ	N	
+500	ባይዘዋወርም	VP	<UNK-Pባ-Sም>
+500	ወይም	CONJ	
+500	ለውጭ	NP	
+500	ባለሀብቶች	N	
+500	ክፍት	N	
+500	ባይሆንም	VP	
+500	መንግሥት	N	
+500	መቼ	N	<UNK-Pመ>
+500	ለመክፈት	NP	
+500	እንደሚፈልግ	N	<UNK-Sግ>
+500	እንዲያሳውቅ	VP	<UNK-Pእ-Sቅ>
+500	መጠየቁን	VN	
+500	ሚኒስትሩ	N	
+500	ተናግረዋል	V	
+500	።	PUNC	
+501	ተመሳሳይ	ADJ	
+501	ሱቅና	NC	<UNK-Sና>
+501	የንግድ	NP	
+501	ዓይነት	N	
+501	ያላቸውን	VREL	
+501	ጎረቤት	N	
+501	ነጋዴዎች	N	
+501	አንዱን	N	
+501	በዜሮ	V	<UNK-Sሮ>
+501	፣	PUNC	
+501	ሌላውን	N	<UNK-Sን>
+501	በአስር	NUMP	
+501	ሺዎች	N	<UNK-Sች>
+501	ታክስ	N	<UNK-Sስ>
+501	እንዲከፍል	VP	<UNK-Pእ-Sል>
+501	አድርገዋል	V	
+501	።	PUNC	
+502	ለአንዲት	NP	<UNK-Pለ-Sት>
+502	ትንሽ	N	<UNK-Sሽ>
+502	መኪና	N	
+502	ግን	CONJ	
+502	እንዲህ	N	<UNK-Sህ>
+502	ያለውን	VREL	
+502	ጭነት	N	
+502	ለአጭር	NP	<UNK-Pለ-Sር>
+502	ርቀት	N	
+502	እንኳ	CONJ	
+502	መጎተት	N	<UNK-Pመ-Sት>
+502	ሞተሯን	N	<UNK-Sን>
+502	ይጎዳዋል	V	<UNK-Pይ-Sል>
+502	።	PUNC	
+503	ምዕራፍ	N	
+503	18	NUMCR	
+503	18	NUMCR	
+503	፦	PUNC	<UNK-PUNCT>
+503	በትምህርት	NP	
+503	ቤት	N	
+503	የሚያጋጥመኝን	NP	<UNK-Pየ-Sን>
+503	ጭንቀት	N	<UNK-Sት>
+503	መቋቋም	VN	
+503	የምችለው	VREL	<UNK-Pየ-Sው>
+503	እንዴት	PRON	
+503	ነው	AUX	
+503	?	PUNC	<UNK-PUNCT>
+504	የኢትዮጵያ	NP	
+504	ባላሃብቶች	N	<UNK-Sች>
+504	ከጥቂቱ	NP	<UNK-Pከ-Sቱ>
+504	በስተቀር	PREP	
+504	ወደ	PREP	
+504	ቢዝነስ	N	
+504	ውስጥ	PREP	
+504	ሲገቡ	VP	<UNK-Sቡ>
+504	ህዝብን	N	
+504	ለመጥቀም	NPC	<UNK-Pለ-Sም>
+504	የህዝብን	NP	
+504	ኑሮ	N	
+504	ለማሻሻል	NP	
+504	ሳይሆን	VP	
+504	በቀላሉ	NP	
+504	ትርፋማ	ADJ	
+504	ሆኖ	AUX	
+504	ሚሊዮነር	N	<UNK-Sር>
+504	መሆን	VN	
+504	የሚችሉበትን	VREL	<UNK-Pየ-Sን>
+504	መንገድ	N	
+504	በቀላሉ	ADJP	
+504	ገንዘብ	N	
+504	ማግኘት	VN	
+504	ወደሚችሉበት	N	<UNK-Sት>
+504	ያቶኩራሉ	V	<UNK-Sሉ>
+504	።	PUNC	
+505	በኋላ	NP	
+505	ውርድ	N	<UNK-Sድ>
+505	ከራሴ	NP	<UNK-Pከ>
+505	።	PUNC	
+506	ይህንን	PRON	
+506	መረጃ	N	
+506	፤	PUNC	
+506	ያገኘሁት	NP	<UNK-Pያ-Sት>
+506	ደግሞ	CONJ	
+506	ራሳቸው	PRON	
+506	ዶ	V	<UNK-Sዶ>
+506	/	PUNC	
+506	/	PUNC	
+506	ሩ	NP	<UNK-Sሩ>
+506	የተናገሩትን	VREL	<UNK-Pየ-Sን>
+506	በማጤን	NP	<UNK-Pበ-Sን>
+506	ነው	AUX	
+506	።	PUNC	
+507	ሁለተኛው	NUMOR	
+507	ደግሞ	CONJ	
+507	፤	PUNC	
+507	ኢሕአዴግ	NP	<UNK-Sግ>
+507	፤	PUNC	
+507	ውስጡ	VP	<UNK-Sጡ>
+507	እየነቀዘ	V	<UNK-Pእ>
+507	፤	PUNC	
+507	ወደ	PREP	
+507	አንድ	NUMCR	
+507	ፓርቲነት	N	<UNK-Sት>
+507	ከማደግ	VP	<UNK-Sግ>
+507	ይልቅ	V	
+507	፤	PUNC	
+507	በየድርጅቶቹ	NP	<UNK-Pበ-Sቹ>
+507	መጎነታተል	VN	<UNK-Pመ-Sል>
+507	እየተወጣጠረ	V	<UNK-Sረ>
+507	፤	PUNC	
+507	ከውስጥ	NP	<UNK-Sጥ>
+507	መርቅዞ	N	<UNK-Pመ>
+507	ወደ	PREP	
+507	መበታተኑ	VP	<UNK-Sኑ>
+507	በመሄድ	NP	
+507	ላይ	PREP	
+507	ያለ	VREL	
+507	መሆኑ	VN	
+507	ነው	V	
+507	።	PUNC	
+508	ስለዚህ	PRONP	
+508	እኒህ	N	<UNK-Sህ>
+508	ተፎካካሪ	ADJ	
+508	ድርጅቶች	N	
+508	የጥቅም	NP	
+508	ግጭት	N	
+508	ነው	AUX	
+508	በመካከላቸው	PREP	
+508	የተረፈው	VREL	<UNK-Pየ-Sው>
+508	።	PUNC	
+509	ይሄው	N	<UNK-Sው>
+509	ድርጊት	N	
+509	ነው	AUX	
+509	እስከዛሬ	NP	<UNK-Sሬ>
+509	የቀጠለው	VREL	<UNK-Pየ-Sው>
+509	፣	PUNC	
+509	ዛሬም	NP	
+509	ያለውና	VPC	
+509	ወደፊትም	NPC	
+509	የማይቆም	NP	<UNK-Pየ-Sም>
+509	የሚመስለው	VREL	<UNK-Pየ-Sው>
+509	።	PUNC	
+510	እዚህ	PRONP	<UNK-Sህ>
+510	በአሜሪካ	NP	
+510	፤	PUNC	
+510	በመኖሪያ	NP	
+510	ቤቴ	N	<UNK-Pቤ>
+510	ውስጥ	PREP	
+510	የነበረውን	VREL	
+510	የራዲዮ	NP	<UNK-Pየ>
+510	ስቱዲዮ	N	
+510	፤	PUNC	
+510	ነቅዬ	N	<UNK-Pነ>
+510	ወደ	PREP	
+510	አስመራ	N	
+510	አዛወርኩት	V	<UNK-Pአ-Sት>
+510	።	PUNC	
+511	ይህን	PRON	
+511	በተመለከተ	VP	
+511	መጋቢት	N	
+511	21	NUMCR	
+511	21	NUMCR	
+511	/	PUNC	
+511	/	PUNC	
+511	2007	NUMCR	<UNK-NUM>
+511	2007	NUMCR	<UNK-NUM>
+511	ዓ	N	<UNK-Pአ>
+511	ም	N	<UNK-Sም>
+511	የቅማንትን	VREL	<UNK-Pየ-Sን>
+511	የክልል	NP	
+511	አስተዳደር	N	
+511	በሦስት	NUMP	
+511	መንጎዶች	N	<UNK-Pመ-Sች>
+511	ባሉበት	VP	
+511	መጣጥፋቸው	N	<UNK-Pመ-Sው>
+511	ላይ	PREP	
+511	በግልጽ	NP	<UNK-Pበ>
+511	እንዲህ	N	<UNK-Sህ>
+511	ይሉናል	V	<UNK-Pይ-Sል>
+511	።	PUNC	
+512	ቅማንት	N	<UNK-Sት>
+512	ጥንታዊ	ADJ	<UNK-Sዊ>
+512	ኢትዮጵያዊ	N	
+512	መሆኑን	VN	
+512	ሙሉ	ADJ	
+512	በሙሉ	ADJP	
+512	በመደምሰስ	NP	<UNK-Pበ-Sስ>
+512	የቅማንት	VREL	<UNK-Pየ-Sት>
+512	ህዝብን	N	
+512	የውስጥ	NP	
+512	አስተዳደር	N	
+512	ጥያቄ	N	
+512	የሚያይዙትና	NPC	<UNK-Pየ-Sና>
+512	የሚያዩት	NP	<UNK-Pየ-Sት>
+512	ከትግራይ	NP	
+512	የቦታ	NP	
+512	መስፋፋት	VN	
+512	ድብቅ	NP	<UNK-Sቅ>
+512	ዓላማ	N	
+512	ጋር	PREP	
+512	ያቆራኙታል	V	<UNK-Pያ-Sል>
+512	።	PUNC	
+513	የዛሬን	NP	<UNK-Pየ-Sን>
+513	አያድርገውና	NC	<UNK-Pአ-Sና>
+513	እኝህ	N	<UNK-Sህ>
+513	ግለሰብ	N	
+513	ጎንደር	N	
+513	ውስጥ	PREP	
+513	ሲያድጉ	VP	<UNK-Sጉ>
+513	ቢያንስ	N	<UNK-Sስ>
+513	በ	PREP	
+513	24	NUMCR	
+513	24	NUMCR	
+513	ሠዓት	N	
+513	ውስጥ	PREP	
+513	ቅማንትን	N	<UNK-Sን>
+513	የሚያንቋሽሽ	N	<UNK-Sሽ>
+513	ፀያፍ	NP	<UNK-Sፍ>
+513	ቃል	N	
+513	ወይ	N	<UNK-Sይ>
+513	ራሳቸው	PRON	
+513	ይሉታለ	VP	<UNK-Sለ>
+513	አለያ	N	<UNK-Sያ>
+513	ከቤተሰቦቻቸው	VP	<UNK-Pከ-Sው>
+513	ወይም	CONJ	
+513	ከጎረቤታቸው	NP	<UNK-Pከ-Sው>
+513	ሲነገር	N	<UNK-Sር>
+513	ሲሰሙ	VP	<UNK-Sሙ>
+513	እንዳደጉ	VP	<UNK-Sጉ>
+513	የሚዘነጉት	VREL	<UNK-Pየ-Sት>
+513	አይመስለኝም	V	<UNK-Pአ-Sም>
+513	።	PUNC	
+514	የሚገርመው	NP	<UNK-Pየ-Sው>
+514	ግን	CONJ	
+514	ዛሬም	NP	
+514	የኢትዮጵያን	NP	
+514	አንድነት	N	
+514	በ	PREP	
+514	1960	NUMCR	<UNK-NUM>
+514	1960	NUMCR	<UNK-NUM>
+514	ዎች	N	<UNK-Sች>
+514	በነበረው	VP	
+514	አስተሳሰብ	N	
+514	ለማስቀጠል	NP	
+514	ታች	N	<UNK-Sች>
+514	ላይ	PREP	
+514	ማለታቸው	VP	<UNK-Sው>
+514	ነው	AUX	
+514	።	PUNC	
+515	በሚያስገረም	NP	<UNK-Pበ-Sም>
+515	ሁኔታ	N	
+515	ፖለቲካው	N	<UNK-Sው>
+515	ደርቷል	VP	<UNK-Sል>
+515	የዲሞክራሲ	NP	<UNK-Pየ>
+515	አየር	N	
+515	ከተማዋን	N	
+515	አውዷል	V	<UNK-Pአ-Sል>
+515	።	PUNC	
+516	አቶ	ADJ	
+516	መለስ	N	
+516	በሕይወት	NP	
+516	በነበሩ	VP	
+516	ጊዜ	N	
+516	የሚገባውን	VREL	
+516	ክብር	N	
+516	ባይሰጡትም	V	<UNK-Pባ-Sም>
+516	፣	PUNC	
+516	ካድሬዎችንና	NC	<UNK-Sና>
+516	የደህንነት	NP	
+516	አባላትን	N	
+516	እያሰማሩ	VP	<UNK-Pእ-Sሩ>
+516	ቢያስጨንቁትም	VP	<UNK-Pቢ-Sም>
+516	፣	PUNC	
+516	ቢያፍኑትም	VP	<UNK-Pቢ-Sም>
+516	፣	PUNC	
+516	በርሳቸው	NP	<UNK-Pበ-Sው>
+516	ላይ	PREP	
+516	እንደ	PREP	
+516	ግለሰብ	N	
+516	ጥላቻ	N	<UNK-Sቻ>
+516	የለውም	V	<UNK-Pየ-Sም>
+516	።	PUNC	
+517	በተለይም	ADV	
+517	የላቦራቶሪ	NP	
+517	ውጤታቸው	N	<UNK-Sው>
+517	ፖዘቲቭ	N	<UNK>
+517	መባሉ	V	<UNK-Sሉ>
+517	።	PUNC	
+518	ከ	PREP	
+518	200	NUMCR	
+518	200	NUMCR	
+518	ዶላር	N	
+518	ጋር	PREP	
+518	የታሸገ	VREL	<UNK-Pየ>
+518	ደብዳቤ	N	
+518	እጄ	VP	<UNK-Pእ>
+518	ላይ	PREP	
+518	ይገኛል	V	
+518	።	PUNC	
+519	ስዕሉ	NP	<UNK-Sሉ>
+519	ግን	CONJ	
+519	ሙዚየሙ	NP	<UNK-Sሙ>
+519	ከሴትዮዋ	N	<UNK-Sዋ>
+519	ጋር	PREP	
+519	ባደረገው	VP	
+519	ስምምነት	N	
+519	ሊሸጥ	VP	<UNK-Sጥ>
+519	ከቀረበበት	NP	<UNK-Pከ-Sት>
+519	ጨረታ	N	
+519	እንዲወጣ	VP	
+519	የተደረገ	VREL	
+519	ሲሆን	AUX	
+519	፣	PUNC	
+519	በቀጣይም	NPC	
+519	ኳይ	NP	<UNK-Sይ>
+519	ብራንሊ	N	<UNK-Pብ>
+519	ውስጥ	PREP	
+519	በሚገኘው	VP	
+519	የስዕል	NP	<UNK-Pየ-Sል>
+519	ማዕከል	N	
+519	ውስጥ	PREP	
+519	ከሚገኙት	VP	
+519	የሌሎች	PRONP	
+519	11	NUMCR	
+519	11	NUMCR	
+519	ቅዱሳን	ADJ	
+519	ስዕሎች	N	
+519	ጋር	PREP	
+519	እንዲቀላቀል	VP	<UNK-Pእ-Sል>
+519	የሚደረግ	VREL	
+519	መሆኑ	VN	
+519	ተገልጧል	V	<UNK-Pተ-Sል>
+519	።	PUNC	
+520	እንዲሁም	PRONP	
+520	አንዳንድ	PRON	
+520	ህገወጥ	NP	<UNK-Sጥ>
+520	ነጋዴዎች	N	
+520	በኤግዚቢሽንና	NPC	<UNK-Pበ-Sና>
+520	በርክት	NP	<UNK-Pበ-Sት>
+520	ያሉ	VREL	
+520	ሸማቾች	N	<UNK-Sች>
+520	በሚገኙባቸው	VP	
+520	አካባቢዎች	N	
+520	ላይ	PREP	
+520	የመጠቀሚያ	NP	
+520	ጊዜያቸው	N	
+520	ያለፈባቸውንና	VPC	<UNK-Pያ-Sና>
+520	ከባዕድ	NP	<UNK-Sድ>
+520	ነገር	N	
+520	ጋር	PREP	
+520	የተደባለቁ	VP	<UNK-Sቁ>
+520	ምርቶች	N	
+520	የሚያቅርበቡት	VREL	<UNK-Pየ-Sት>
+520	ሁኔታ	N	
+520	ታይቷል	V	<UNK-Sል>
+520	።	PUNC	
+521	ፖሊስ	N	
+521	የምርመራ	NP	<UNK-Pየ-Sራ>
+521	ጊዜ	N	
+521	እንደሚያስፈልገው	VP	
+521	በመጠየቁ	VP	<UNK-Sቁ>
+521	በእስር	NP	
+521	እንዲቆዩ	VP	
+521	የተደረጉት	NP	<UNK-Pየ-Sት>
+521	ጸሐፊዎችና	NC	<UNK-Sና>
+521	ጋዜጠኞች	N	
+521	ከህግ	NP	
+521	ባለሙያ	N	
+521	ወይም	CONJ	
+521	ከቤተሰብ	NP	<UNK-Sብ>
+521	ጋር	PREP	
+521	እንዲገናኙ	VP	<UNK-Sኙ>
+521	አልተፈቀደላቸውም	N	<UNK-Pአ-Sም>
+521	ተብሏል	V	<UNK-Pተ-Sል>
+521	።	PUNC	
+522	በአሁኑ	NP	
+522	ወቅት	N	
+522	ከሁለት	NUMP	
+522	ሺ	NUMCR	
+522	500	NUMCR	
+522	500	NUMCR	
+522	እስከ	PREP	
+522	ሦስት	NUMCR	
+522	ሺ	NUMCR	
+522	የሚገመቱ	NP	<UNK-Pየ-Sቱ>
+522	እንግሊዛውያን	N	<UNK-Pእ-Sን>
+522	ቱሪስቶች	N	
+522	ቱኒዚያ	NP	<UNK-Sያ>
+522	ውስጥ	PREP	
+522	እንደሚገኙ	VP	
+522	ተገምቷል	V	<UNK-Pተ-Sል>
+522	።	PUNC	
+523	ብዙም	N	<UNK-Sም>
+523	ሳይቆይ	NP	<UNK-Sይ>
+523	ልጅህ	N	<UNK-Sህ>
+523	ለብዙ	ADJP	
+523	ዓመታት	N	
+523	በቀጣይነት	NP	
+523	መመሪያ	N	
+523	ማግኘት	VN	
+523	እንደሚያስፈልገው	VP	
+523	ስትገነዘብ	NP	<UNK-Sብ>
+523	ሁኔታው	N	
+523	በጣም	ADJ	
+523	አሳስቦህ	N	<UNK-Sህ>
+523	ይሆናል	V	
+523	።	PUNC	
+524	ከዮናስ	NP	<UNK-Sስ>
+524	ጋር	PREP	
+524	በመርከቧ	NP	<UNK-Pበ>
+524	ተሳፍረው	N	<UNK-Pተ-Sው>
+524	የነበሩት	VREL	
+524	ነጋድያንም	N	<UNK-Sም>
+524	ያላቸውን	VREL	
+524	ሀብት	N	
+524	ወደ	PREP	
+524	ባህሩ	VP	<UNK-Sሩ>
+524	መጣል	VN	<UNK-Pመ-Sል>
+524	ሲጀምሩ	VP	
+524	ነቢዩ	VP	<UNK-Sዩ>
+524	ዮናስ	N	
+524	በእኔ	NP	<UNK-Sኔ>
+524	ምክንያት	N	
+524	የመጣ	VP	<UNK-Sጣ>
+524	ስለሆነ	VP	
+524	ንብረታችሁን	N	<UNK-Sን>
+524	ሳይሆን	VP	
+524	እኔን	N	<UNK-Pእ-Sን>
+524	ወደ	PREP	
+524	ባህር	N	
+524	ጣሉኝ	VP	<UNK-Sኝ>
+524	ብሎ	V	
+524	ተማጸናቸው	V	<UNK-Pተ-Sው>
+524	።	PUNC	
+525	ኢራን	N	<UNK-Sን>
+525	በበኩሉዋ	N	<UNK-Sዋ>
+525	ተዋጊ	V	<UNK-Pተ>
+525	መርከቦቿን	VN	<UNK-Pመ-Sን>
+525	ወደ	PREP	
+525	አካባቢው	N	
+525	ልካለች	V	<UNK-Sች>
+525	።	PUNC	
+526	ከእስር	NP	
+526	ስንፈታ	N	<UNK-Sታ>
+526	፣	PUNC	
+526	ልጃችን	N	<UNK-Sን>
+526	አንድ	NUMCR	
+526	ዓመት	N	
+526	ሊሆነው	VP	<UNK-Pሊ-Sው>
+526	የአንድ	NUMP	
+526	ወር	N	
+526	ዕድሜ	N	
+526	ሲቀረው	V	<UNK-Sው>
+526	ነበር	AUX	
+526	ዳግም	N	
+526	የተገናኘነው	V	<UNK-Pየ-Sው>
+526	።	PUNC	
+527	የዚህም	NP	<UNK-Pየ-Sም>
+527	ምክንያቱ	N	<UNK-Sቱ>
+527	፣	PUNC	
+527	ልጄን	N	<UNK-Sን>
+527	በብቸኝነት	VP	<UNK-Pበ-Sት>
+527	ለማሳደግ	NP	
+527	የምሮጠው	VREL	<UNK-Pየ-Sው>
+527	የህይወት	NP	
+527	ሩጫ	N	
+527	በመጠኑም	VP	
+527	ቢሆን	VP	
+527	ገድቦኛል	V	<UNK-Sል>
+527	።	PUNC	
+528	ከሀገርህ	PRONP	<UNK-Sህ>
+528	ርቀህ	N	<UNK-Sህ>
+528	ዜጎች	N	
+528	ላይ	PREP	
+528	የሚደርሰውን	VREL	
+528	ጭቆና	NC	<UNK-Sና>
+528	ማድመጥ	N	<UNK-Sጥ>
+528	በጣም	ADV	
+528	ያማል	V	<UNK-Pያ-Sል>
+528	።	PUNC	
+529	ታላቁ	NP	<UNK-Sቁ>
+529	መሪያችን	VN	<UNK-Pመ-Sን>
+529	በከፍተኛ	ADJP	
+529	ደረጃ	N	
+529	ቅድሚያ	N	
+529	ሰጥተውት	N	<UNK-Sት>
+529	የነበረው	VREL	
+529	የዚህን	NP	<UNK-Pየ-Sን>
+529	የግንባታ	NP	
+529	ፕሮጀክት	N	
+529	እውን	N	
+529	ከማድረግ	NP	
+529	ላይ	PREP	
+529	ነው	AUX	
+529	ግድቡን	N	<UNK-Sን>
+529	ለማጠናቀቅ	NP	
+529	በእኛ	ADJ	<UNK-Sኛ>
+529	ቁጥጥር	N	
+529	ስር	PREP	
+529	ያለውን	VREL	
+529	ማንኛውንም	ADJ	
+529	ዓይነት	N	
+529	ይል	V	<UNK-Pይ-Sል>
+529	እንጠቀማለን	V	<UNK-Pእ-Sን>
+529	፣	PUNC	
+529	ይህንንም	PRONC	
+529	በማድረግ	NP	
+529	እንዲያውም	CONJ	
+529	ፕሮጀክቱን	N	
+529	እንዲጠናቀቅ	VP	<UNK-Pእ-Sቅ>
+529	ከተቀመጠለት	VP	<UNK-Pከ-Sት>
+529	የጊዜ	NP	
+529	ሰሌዳ	N	
+529	በፊት	PREP	
+529	ለማጠናቀቅ	NP	
+529	ጥረት	N	
+529	እናደርጋለን	V	<UNK-Pእ-Sን>
+529	።	PUNC	
+530	ቀጥታ	ADJ	
+530	በሆነ	VP	
+530	መልኩ	N	
+530	የገንዘብ	NP	
+530	መዋጮ	N	<UNK-Pመ>
+530	እና	CONJ	
+530	ድርሻ	N	
+530	ሳይኖራቸው	N	<UNK-Sው>
+530	የግንባታ	NP	
+530	ስራው	N	
+530	ቢካሄድ	N	<UNK-Sድ>
+530	የሰጠው	VREL	
+530	ውሳኔ	N	
+530	በመጨረሻው	NP	<UNK-Pበ-Sው>
+530	ሰዓት	N	
+530	አንድም	NUMC	
+530	የግድቡን	NP	<UNK-Pየ-Sን>
+530	ፕሮጀክት	N	
+530	እርግፍ	VN	<UNK-Sፍ>
+530	አድርጎ	V	
+530	መተው	VN	<UNK-Pመ-Sው>
+530	ወይም	CONJ	
+530	ደግሞ	ADV	
+530	መዋጣት	VN	<UNK-Pመ-Sት>
+530	ያለበትን	VREL	
+530	ገንዘብ	N	
+530	ማሰባሰብ	VN	
+530	የግድ	N	
+530	እንደሆነ	VP	
+530	መለስ	N	
+530	ከጥርጣሬ	NP	<UNK-Sሬ>
+530	በላይ	PREP	
+530	በሚገባ	VP	
+530	ያውቀው	VREL	<UNK-Pያ-Sው>
+530	ነበር	AUX	
+530	።	PUNC	
+531	የወያኔ	NP	<UNK-Sኔ>
+531	ወሮበላ	N	<UNK-Sላ>
+531	የዘራፊ	NP	<UNK-Pየ>
+531	ቡድን	N	
+531	ስብስብ	NP	<UNK-Sብ>
+531	ከገንዘብ	N	<UNK-Sብ>
+531	፣	PUNC	
+531	ከውሸት	NP	<UNK-Pከ-Sት>
+531	፣	PUNC	
+531	ከጊዜ	NP	
+531	እና	CONJ	
+531	ከመልካም	NP	<UNK-Pከ-Sም>
+531	ዕድል	N	
+531	ውጭ	N	
+531	ሆነዋል	V	
+531	።	PUNC	
+532	በሕገ	NP	
+532	መንግሥቱ	N	
+532	አንቀጽ	N	<UNK-Pአ>
+532	19	NUMCR	
+532	19	NUMCR	
+532	(	PUNC	<UNK-PUNCT>
+532	(	PUNC	<UNK-PUNCT>
+532	1	NUMCR	
+532	1	NUMCR	
+532	)	PUNC	<UNK-PUNCT>
+532	)	PUNC	<UNK-PUNCT>
+532	ላይ	PREP	
+532	፣	PUNC	
+532	ወንጀል	N	
+532	ፈጽመዋል	N	<UNK-Sል>
+532	በመባል	VP	
+532	የተያዙ	VREL	
+532	ሰዎች	N	
+532	የቀረበባቸው	VREL	<UNK-Pየ-Sው>
+532	ክስና	NC	<UNK-Sና>
+532	ምክንያቶቹ	N	<UNK-Sቹ>
+532	በዝርዝር	NP	
+532	ወዲያውኑ	N	<UNK-Sኑ>
+532	በሚገባቸው	NP	<UNK-Pበ-Sው>
+532	ቋንቋ	N	
+532	እንዲነገራቸው	VP	<UNK-Pእ-Sው>
+532	ያስፈልጋል	V	
+532	።	PUNC	
+533	ይመስለኛል	ADJ	<UNK-Pይ-Sል>
+533	እኔ	N	<UNK-Sኔ>
+533	የዳንኤልን	NP	<UNK-Pየ-Sን>
+533	ጽሑፎች	N	<UNK-Sች>
+533	ስላላነበብኩ	NP	<UNK-Sኩ>
+533	እንጅ	N	<UNK-Sጅ>
+533	እርግጠኛ	ADJ	<UNK-Sኛ>
+533	ነኝ	N	<UNK-Sኝ>
+533	ከዚያም	PRONP	
+533	በፊት	PREP	
+533	ከዚያም	PRONP	
+533	በኋላ	PREP	
+533	ባሉ	VP	
+533	ጽሑፎቹና	NC	<UNK-Sና>
+533	ቃለ	N	
+533	መጠይቆቹ	N	<UNK-Sቹ>
+533	ሌሎች	PRON	
+533	ተመሳሳይ	ADJ	
+533	ነውረኛና	NC	<UNK-Sና>
+533	መሠሪ	NP	<UNK-Sሪ>
+533	ድርጊቶቹን	N	<UNK-Sን>
+533	ሊገልጡ	VP	<UNK-Sጡ>
+533	የሚችሉ	VREL	
+533	ጽሑፎችም	NC	<UNK-Sም>
+533	ሆኑ	PRON	
+533	ንግግሮች	N	<UNK-Sች>
+533	ይኖራሉ	V	
+533	።	PUNC	
+534	ጤነኝነቱን	N	<UNK-Sን>
+534	ሁሉ	PRON	
+534	በእጅጉ	NP	
+534	እንድንጠራጠር	VP	<UNK-Pእ-Sር>
+534	የሚያደርግ	VREL	
+534	ድፍረት	N	<UNK-Sት>
+534	በቤተክርስቲያንና	NPC	<UNK-Pበ-Sና>
+534	በሀገር	NP	
+534	ላይ	PREP	
+534	በደል	N	
+534	ፈጽሟል	V	<UNK-Sል>
+534	።	PUNC	
+535	ሞኝ	NP	<UNK-Sኝ>
+535	ሆንኩ	N	<UNK-Sኩ>
+535	መሰለኝ	VP	<UNK-Sኝ>
+535	ዋናው	ADJ	
+535	ሥራ	N	
+535	የሚሠራው	VREL	<UNK-Pየ-Sው>
+535	የት	PRON	
+535	ሆነና	N	<UNK-Sና>
+535	?	PUNC	<UNK-PUNCT>
+536	የተበተኑ	NP	<UNK-Sኑ>
+536	ሀይሎችን	N	
+536	በጋራ	NP	
+536	አላማቸው	N	<UNK-Pአ-Sው>
+536	ስር	PREP	
+536	አሰባሰበ	N	<UNK-Pአ>
+536	እያሰባሰበም	VP	<UNK-Pእ-Sም>
+536	ነው	AUX	
+536	።	PUNC	
+537	ለሁለት	NUMP	
+537	ዓመታት	N	
+537	ያህል	UNC	
+537	በለንደን	NP	
+537	ትምህርት	N	
+537	ላይ	PREP	
+537	ነበርኩ	V	<UNK-Sኩ>
+537	።	PUNC	
+538	ስለተቃዋሚ	NP	<UNK-Sሚ>
+538	ፓርቲዎች	N	
+538	ችግር	N	
+538	በተመሳሳይ	ADJP	
+538	እናወራለን	N	<UNK-Pእ-Sን>
+538	።	PUNC	
+539	ለምን	NP	<UNK-Pለ-Sን>
+539	እንደዚህ	N	<UNK-Sህ>
+539	ሆንን	N	<UNK-Sን>
+539	ብዬ	N	<UNK-Pብ>
+539	ለመጠየቅ	NP	
+539	ስሞክር	N	<UNK-Sር>
+539	በዋናነት	NP	
+539	መሠረታዊ	ADJ	
+539	ችግር	N	
+539	ሆኖ	V	
+539	ያገኘሁት	VREL	<UNK-Pያ-Sት>
+539	ይኼ	N	<UNK-Pይ>
+539	ከ	PREP	
+539	1950	NUMCR	<UNK-NUM>
+539	1950	NUMCR	<UNK-NUM>
+539	ዎቹ	N	<UNK-Sቹ>
+539	መጨረሻ	VN	
+539	ጀምሮ	V	
+539	ያለፍንበት	VREL	<UNK-Pያ-Sት>
+539	የግራ	NP	<UNK-Pየ-Sራ>
+539	ፖለቲካ	N	
+539	አስተሳሰብ	N	
+539	ያመጣብንን	VREL	<UNK-Pያ-Sን>
+539	ጣጣ	VP	<UNK-Sጣ>
+539	ነው	AUX	
+539	።	PUNC	
+540	እንደዚያ	NP	<UNK-Sያ>
+540	ዓይነት	N	
+540	አንዳንድ	PRON	
+540	ሰዎች	N	
+540	ይኖራሉ	V	
+540	።	PUNC	
+541	ውጭ	N	
+541	አገር	N	
+541	ያሉ	VREL	
+541	ሚዲያዎችም	NC	<UNK-Sም>
+541	የእነዚህ	N	<UNK-Sህ>
+541	የፖለቲካ	NP	
+541	ድርጅቶች	N	
+541	መጠቀሚያ	VN	<UNK-Pመ-Sያ>
+541	ናቸው	V	
+541	።	PUNC	
+542	የእኔን	NP	<UNK-Pየ-Sን>
+542	ሕይወት	N	
+542	በምን	PRONP	
+542	መልኩ	N	
+542	ሊለውጠው	VP	<UNK-Pሊ-Sው>
+542	አስቧል	V	<UNK-Pአ-Sል>
+542	?	PUNC	<UNK-PUNCT>
+543	በምርጫ	NP	
+543	2002	NUMCR	
+543	2002	NUMCR	
+543	ክርክር	N	
+543	ማነው	N	<UNK-Sው>
+543	ያሸነፈው	VREL	<UNK-Pያ-Sው>
+543	የሚለውን	VREL	
+543	ለመለካት	NP	<UNK-Pለ-Sት>
+543	አንዳንድ	PRON	
+543	ድርጅቶች	N	
+543	ሞክረዋል	V	<UNK-Sል>
+543	።	PUNC	
+544	ስለዚህ	PRONP	
+544	ራሱን	PRON	
+544	ከልማታዊ	ADJP	<UNK-Sዊ>
+544	መንግሥት	N	
+544	ጋር	PREP	
+544	ማያያዝ	VP	<UNK-Sዝ>
+544	ፈለገ	N	<UNK-Pፈ>
+544	።	PUNC	
+545	ነገር	N	
+545	ግን	CONJ	
+545	ያን	VREL	<UNK-Pያ-Sን>
+545	ጉዳይ	N	
+545	ስትፈጽም	N	<UNK-Pስ-Sም>
+545	የኅብረተሰቡን	NP	<UNK-Pየ-Sን>
+545	ተቀባይነት	N	
+545	ማግኘት	VN	
+545	አለብህ	N	<UNK-Sህ>
+545	።	PUNC	
+546	ሕዝቡ	N	
+546	በሙሉ	ADJP	
+546	ልቡ	NP	<UNK-Sቡ>
+546	እምነት	N	
+546	ኖሮት	VP	
+546	ሥርዓቱ	N	<UNK-Sቱ>
+546	የሚያራምደውን	NP	<UNK-Pየ-Sን>
+546	አቋም	N	
+546	ለአገርና	NPC	<UNK-Pለ-Sና>
+546	ለሕዝቡ	NP	
+546	የሚጠቅም	VREL	<UNK-Pየ-Sም>
+546	ነው	AUX	
+546	ብሎ	V	
+546	እንዳይሳተፍ	VN	<UNK-Sፍ>
+546	ያደርገዋል	V	
+546	።	PUNC	
+547	ገዥውን	N	<UNK-Sን>
+547	ፓርቲ	N	
+547	፣	PUNC	
+547	ተቃዋሚ	ADJ	
+547	ፓርቲዎችንና	NC	<UNK-Sና>
+547	ኅብረተሰቡን	N	
+547	እንዴት	ADV	
+547	እንዋጋው	VP	<UNK-Pእ-Sው>
+547	የሚለው	V	
+547	የተለየው	VREL	<UNK-Pየ-Sው>
+547	ያኔ	N	<UNK-Sኔ>
+547	ነው	AUX	
+547	።	PUNC	
+548	አቶ	ADJ	
+548	ልደቱ	N	<UNK-Sቱ>
+548	አንድ	NUMCR	
+548	ሰው	N	
+548	በምርጫ	NP	
+548	ሲሸነፍ	N	<UNK-Sፍ>
+548	ተስፋ	N	
+548	የሚቆርጥ	VP	<UNK-Sጥ>
+548	ከሆነ	VP	
+548	ትክክል	ADJ	
+548	አይደለም	AUX	
+548	።	PUNC	
+549	የኢትዮጵያ	NP	
+549	ብሄርተኝነትም	NC	<UNK-Sም>
+549	ዙሪያውን	N	<UNK-Sን>
+549	በከበቡት	VP	<UNK-Pበ-Sት>
+549	የኦሮም	V	<UNK-Pየ-Sም>
+549	፣	PUNC	
+549	የጉራጌ	NP	
+549	፣	PUNC	
+549	የአማራ	NP	
+549	ገበሬዎች	N	<UNK-Sች>
+549	እየታገዘ	V	<UNK-Pእ>
+549	፣	PUNC	
+549	ከሸገር	NP	<UNK-Pከ-Sር>
+549	በሚፈልቀው	NP	<UNK-Pበ-Sው>
+549	የመላ	N	<UNK-Sላ>
+549	ኢትዮጵያውያን	N	
+549	ባህላዊ	ADJ	
+549	መስተጋብርና	NC	<UNK-Pመ-Sና>
+549	ፍቅር	N	
+549	እየተመራ	V	<UNK-Sራ>
+549	፣	PUNC	
+549	የኢትዮጵያን	NP	
+549	ቀጣይነት	N	
+549	ያረጋግጣል	VREL	<UNK-Pያ-Sል>
+549	ብዬ	N	<UNK-Pብ>
+549	አስባለሁ	V	<UNK-Pአ>
+549	።	PUNC	
+550	አመራሮቹ	N	<UNK-Sቹ>
+550	ዛሬም	NC	
+550	ለሦስተኛ	NUMP	
+550	ጊዜ	N	
+550	ብይኑ	VP	<UNK-Sኑ>
+550	ተሰምቶ	V	<UNK-Sቶ>
+550	እንዳለቀ	VP	<UNK-Sቀ>
+550	በተቃውሞ	NP	<UNK-Sሞ>
+550	በማጨብጨብ	N	<UNK-Sብ>
+550	ለሦስተኛ	NUMP	
+550	ጊዜ	N	
+550	ችሎቱን	N	
+550	ደፍረዋል	V	<UNK-Sል>
+550	።	PUNC	
+551	10	NUMCR	
+551	10	NUMCR	
+551	በመሆኑም	CONJ	
+551	የገዢነትና	NPC	<UNK-Pየ-Sና>
+551	የሥልጣን	NP	
+551	ሁሉ	PRON	
+551	ራስ	PRON	
+551	በሆነው	VP	
+551	በእሱ	VP	<UNK-Sሱ>
+551	አማካኝነት	N	
+551	ሁሉንም	ADJ	
+551	ነገር	N	
+551	አግኝታችኋል	V	<UNK-Pአ-Sል>
+551	።	PUNC	
+552	ተጫዋቾቹ	N	<UNK-Sቹ>
+552	የተለያዩ	VREL	
+552	ፋውንዴሽኖችን	N	<UNK-Sን>
+552	በማቋቋምም	NP	<UNK-Pበ-Sም>
+552	ጭምር	N	
+552	እርዳታቸውን	VP	<UNK-Pእ-Sን>
+552	ይሰጣሉ	V	
+552	።	PUNC	
+553	ለእግረኞችም	NP	<UNK-Pለ-Sም>
+553	አትናገሩብኝ	V	<UNK-Sኝ>
+553	፤	PUNC	
+553	እሺ	VP	<UNK-Pእ>
+553	ነው	AUX	
+553	መልሳችሁ	V	<UNK-Pመ>
+553	።	PUNC	
+554	አንዳንዴ	N	<UNK-Pአ>
+554	ሃሳብ	N	
+554	ውስጥ	PREP	
+554	ይሆኑና	NC	<UNK-Sና>
+554	አስፋልቱ	N	<UNK-Sቱ>
+554	መካከል	PREP	
+554	ላይ	PREP	
+554	መገኘታቸውን	VN	
+554	ይዘነጉታል	V	<UNK-Pይ-Sል>
+554	ወይም	CONJ	
+554	ከግርግራቸው	NP	<UNK-Pከ-Sው>
+554	መካከል	PREP	
+554	ለማምለጥ	VP	
+554	ወደ	PREP	
+554	አስፋልታችሁ	N	<UNK-Pአ>
+554	ይገባሉ	V	
+554	።	PUNC	
+555	8	NUMCR	
+555	8	NUMCR	
+555	ስለዚህ	CONJ	
+555	ተገቢ	ADJ	
+555	የሆነውን	VREL	
+555	ነገር	N	
+555	እንድታደርግ	NP	<UNK-Sግ>
+555	አንተን	N	<UNK-Pአ-Sን>
+555	ለማዘዝ	NP	<UNK-Sዝ>
+555	ከክርስቶስ	N	<UNK-Sስ>
+555	ጋር	PREP	
+555	በተያያዘ	VP	
+555	ሙሉ	ADJ	
+555	ነፃነት	N	
+555	ቢኖረኝም	VP	<UNK-Pቢ-Sም>
+555	፣	PUNC	
+555	9	NUMCR	
+555	9	NUMCR	
+555	እኔ	N	<UNK-Sኔ>
+555	ጳውሎስ	N	
+555	አረጋዊና	NC	<UNK-Pአ-Sና>
+555	አሁን	N	
+555	ደግሞ	CONJ	
+555	ለክርስቶስ	NP	<UNK-Sስ>
+555	ኢየሱስ	N	
+555	ስል	VP	<UNK-Sል>
+555	እስረኛ	ADJ	<UNK-Sኛ>
+555	እንደመሆኔ	N	<UNK-Sኔ>
+555	መጠን	N	
+555	ፍቅርን	N	<UNK-Sን>
+555	መሠረት	N	
+555	በማድረግ	NP	
+555	እለምንሃለሁ	V	<UNK-Pእ>
+555	።	PUNC	
+556	ይሄም	N	<UNK-Sም>
+556	ለንግድ	NP	
+556	ሚዛኑ	N	<UNK-Sኑ>
+556	ጉድለት	N	
+556	መስፋት	VN	<UNK-Pመ-Sት>
+556	ምክንያት	N	
+556	ይሆናል	V	
+556	።	PUNC	
+557	ከሦስት	NUMP	
+557	ዓመት	N	
+557	ወዲህ	PREP	
+557	ዓለም	N	
+557	አቀፍ	N	
+557	የወርቅ	NP	
+557	ዋጋ	N	
+557	መቀዛቀዝ	NP	<UNK-Sዝ>
+557	ገቢው	N	
+557	የተጠበቀውን	VREL	
+557	ያህል	V	
+557	እንዳይሆን	VP	
+557	አድርጎታል	V	
+557	።	PUNC	
+558	8	NUMCR	
+558	8	NUMCR	
+558	እነሱም	N	<UNK-Pእ-Sም>
+558	ከእስራኤል	VP	<UNK-Sል>
+558	ነገዶች	N	<UNK-Sች>
+558	መካከል	PREP	
+558	በምጽጳ	NP	<UNK-Pበ>
+558	በይሖዋ	N	<UNK-Sዋ>
+558	ፊት	N	
+558	ለመቅረብ	NP	<UNK-Sብ>
+558	ያልወጣው	VREL	<UNK-Pያ-Sው>
+558	የትኛው	VREL	<UNK-Pየ-Sው>
+558	ነው	AUX	
+558	?	PUNC	<UNK-PUNCT>
+559	ይህ	PRON	
+559	ደግሞ	ADV	
+559	ዘላቂ	ADJ	
+559	ሆኖ	AUX	
+559	አይቀጥልም	V	<UNK-Pአ-Sም>
+559	።	PUNC	
+560	እስከዛሬ	NP	<UNK-Sሬ>
+560	ሰላማዊ	ADJ	
+560	ትግል	N	
+560	ተደርጓል	V	
+560	ወይ	NP	<UNK-Sይ>
+560	?	PUNC	<UNK-PUNCT>
+561	በአሁኑ	NP	
+561	ወቅት	N	
+561	በታሰበው	NP	<UNK-Pበ-Sው>
+561	ሽግግር	N	
+561	ባለንብረቶቹን	N	<UNK-Sን>
+561	የጉዳዩ	VP	<UNK-Sዩ>
+561	ባለቤትና	NC	<UNK-Pባ-Sና>
+561	ዋንኛ	ADJ	<UNK-Sኛ>
+561	ተዋናይ	N	<UNK-Sይ>
+561	እንዲሆኑ	VP	
+561	ያደረገውም	NC	<UNK-Sም>
+561	ለዚህ	PRON	
+561	ነው	AUX	
+561	።	PUNC	
+562	በትራፊክ	NP	<UNK-Sክ>
+562	ሳምንት	N	
+562	ውይይት	N	
+562	ላይ	PREP	
+562	እንደተገለፀው	VP	
+562	በአጠቃላይ	ADV	
+562	በአምስት	NUMP	
+562	አመታት	N	
+562	በተከሰተው	VP	
+562	አደጋ	N	
+562	6	NUMCR	
+562	6	NUMCR	
+562	ሺ	NUMCR	
+562	668	NUMCR	<UNK-NUM>
+562	668	NUMCR	<UNK-NUM>
+562	ሰዎች	N	
+562	ህይዋታቸውን	N	<UNK-Sን>
+562	አጠዋል	V	<UNK-Pአ-Sል>
+562	።	PUNC	
+563	ከጉባኤያችን	NP	<UNK-Pከ-Sን>
+563	አባላት	N	
+563	ጋር	PREP	
+563	ስትገናኝ	VP	<UNK-Sኝ>
+563	ስለ	PREP	
+563	እነሱ	VP	<UNK-Sሱ>
+563	ይበልጥ	ADJ	
+563	ለማወቅ	NP	
+563	ሞክር	N	<UNK-Sር>
+563	።	PUNC	
+564	ወደ	PREP	
+564	ጨዋታው	VP	<UNK-Sው>
+564	ስንገባ	NP	<UNK-Sባ>
+564	አርቢትሩ	N	<UNK-Sሩ>
+564	የጨዋታውን	NP	<UNK-Pየ-Sን>
+564	ማስጀመሪያ	N	<UNK-Pማ-Sያ>
+564	ፊሽካ	N	<UNK-Sካ>
+564	ካሰሙ	VP	<UNK-Sሙ>
+564	አንስቶ	V	
+564	የባለሜዳዎቹ	NP	<UNK-Pየ-Sቹ>
+564	አልጄሪያዊያን	N	<UNK-Pአ-Sን>
+564	ወረራ	N	
+564	እጅግ	ADV	
+564	አስደናቂ	V	<UNK-Pአ>
+564	ነበር	AUX	
+564	።	PUNC	
+565	37	NUMCR	
+565	37	NUMCR	
+565	እሱም	NC	<UNK-Pእ-Sም>
+565	ምሕረት	N	
+565	በማሳየት	NP	
+565	የረዳው	VREL	<UNK-Pየ-Sው>
+565	ነው	AUX	
+565	አለ	V	
+565	።	PUNC	
+566	የመጨረሻው	VREL	
+566	የሳምንቱ	NP	<UNK-Pየ-Sቱ>
+566	የፕሪሚየር	NP	<UNK-Pየ-Sር>
+566	ሊግ	N	<UNK-Sግ>
+566	ጨዋታ	NP	<UNK-Sታ>
+566	ምሽት	N	
+566	1	NUMCR	
+566	1	NUMCR	
+566	ሰዓት	N	
+566	ከ	PREP	
+566	15	NUMCR	
+566	15	NUMCR	
+566	ደቂቃ	N	
+566	ላይ	PREP	
+566	በአንፊልዱ	VP	<UNK-Sዱ>
+566	ሊቨርፑል	N	<UNK-Sል>
+566	እና	CONJ	
+566	ሳውዛምፕተን	N	<UNK-Sን>
+566	የሚካሄድ	VREL	
+566	ይሆናል	V	
+566	።	PUNC	
+567	መጽሐፍ	NP	<UNK-Sፍ>
+567	ቅዱስ	ADJ	
+567	በዚያ	N	<UNK-Sያ>
+567	ክልል	N	
+567	ስላለው	VP	
+567	የአየር	NP	
+567	ጠባይ	N	<UNK-Sይ>
+567	ምን	PRON	
+567	እንደሚል	VP	
+567	እስቲ	N	<UNK-Sቲ>
+567	እንመልከት	V	<UNK-Pእ-Sት>
+567	።	PUNC	
+568	ይህም	PRON	
+568	መልካም	ADJ	
+568	ስም	N	
+568	ከመልካም	NP	<UNK-Pከ-Sም>
+568	ሽቱ	N	<UNK-Sቱ>
+568	ይበልጣል	V	<UNK-Pይ-Sል>
+568	፤	PUNC	
+568	ከልደትም	NPC	<UNK-Pከ-Sም>
+568	ቀን	N	
+568	የሞት	NP	
+568	ቀን	N	
+568	ይሻላል	V	<UNK-Pይ-Sል>
+568	የሚሉትን	VP	
+568	የንጉሥ	NP	<UNK-Pየ-Sስ>
+568	ሰሎሞን	N	<UNK-Sን>
+568	ቃላት	N	<UNK-Sት>
+568	ያስታውሰናል	V	<UNK-Pያ-Sል>
+568	።	PUNC	
+569	ይሄንን	N	<UNK-Sን>
+569	ጥርጣሬ	N	
+569	ደግሞ	CONJ	
+569	ሰዎች	N	
+569	ለሚፈልጉት	NP	<UNK-Pለ-Sት>
+569	አላማ	N	
+569	ሊያውሉት	VP	<UNK-Pሊ-Sት>
+569	ይችላሉ	V	
+569	።	PUNC	
+570	ሆኖም	VC	
+570	፣	PUNC	
+570	በዛሬው	NP	
+570	የፍርድ	NP	
+570	ቤት	N	
+570	ውሳኔ	N	
+570	፣	PUNC	
+570	የምስክሮች	NP	<UNK-Pየ-Sች>
+570	ቃል	N	
+570	ይደመጥ	VP	<UNK-Sጥ>
+570	በመባሉ	VP	<UNK-Sሉ>
+570	ምከንያት	V	<UNK-Sት>
+570	፣	PUNC	
+570	የአቃቤ	NP	<UNK-Pየ>
+570	ሕግ	N	
+570	ምስክሮች	N	<UNK-Sች>
+570	ለመስማት	VP	<UNK-Pለ-Sት>
+570	ለየካቲት	NP	<UNK-Pለ-Sት>
+570	24	NUMCR	
+570	24	NUMCR	
+570	ቀን	N	
+570	2007	NUMCR	<UNK-NUM>
+570	2007	NUMCR	<UNK-NUM>
+570	ዓ	N	<UNK-Pአ>
+570	ም	NC	<UNK-Sም>
+570	ተለወጭ	NP	<UNK-Sጭ>
+570	ቀጠሮ	N	
+570	ተሰጥቷል	V	
+570	።	PUNC	
+571	ሕጉ	N	
+571	ለአንዱ	VP	<UNK-Sዱ>
+571	ጽድቅ	VP	<UNK-Sቅ>
+571	ለአንዱ	NP	<UNK-Sዱ>
+571	ኩነኔ	N	<UNK-Sኔ>
+571	መሆን	VN	
+571	የለበትምና	VPC	<UNK-Pየ-Sና>
+571	!	PUNC	
+572	አንድነት	N	
+572	የተሰጣቸው	VREL	
+572	የእነ	NP	<UNK-Sነ>
+572	ትግስቱ	N	<UNK-Sቱ>
+572	ቡድን	N	
+572	፣	PUNC	
+572	እንዲሁም	PRONP	
+572	መኢአድ	N	<UNK-Sድ>
+572	የተሰጣቸው	VREL	
+572	የእነ	NP	<UNK-Sነ>
+572	አበባው	N	
+572	መሃሪ	NP	<UNK-Sሪ>
+572	ቡድን	N	
+572	በአሁኑ	NP	
+572	ወቅት	N	
+572	ሁለቱንም	NUMP	
+572	ፓርቲዎች	N	
+572	ወክሎ	N	<UNK-Sሎ>
+572	ጽ	V	<UNK>
+572	/	PUNC	
+572	/	PUNC	
+572	ቤት	N	
+572	ከሚገኘው	VP	
+572	የፓርቲ	NP	<UNK-Sቲ>
+572	አመራር	N	
+572	ጋር	PREP	
+572	አለመግባባት	NP	
+572	በመፍጠራቸው	VP	<UNK-Pበ-Sው>
+572	በውጭ	NP	
+572	የሚገኙ	VREL	
+572	መሆናቸው	VN	
+572	ይታወቃል	V	
+572	።	PUNC	
+573	በሌላ	PRONP	
+573	በኩል	PREP	
+573	ደግሞ	CONJ	
+573	በደቡብ	NP	
+573	ደቡብ	N	
+573	ትብብር	N	
+573	ከፍተኛ	ADJ	
+573	ደረጃ	N	
+573	በተካሄደው	VP	
+573	ውይይት	N	
+573	ፐሬዚዳንት	N	<UNK-Sት>
+573	ሺ	NUMCR	
+573	ጂንፒንግ	N	<UNK-Sግ>
+573	እንደገለጹት	VP	
+573	ስድስት	NUMCR	
+573	አንድ	NUMCR	
+573	በመቶ	NUMP	
+573	በሚባለው	NP	
+573	እቅድ	N	
+573	ለአዳጊ	NP	<UNK-Pለ>
+573	ሀገራት	N	<UNK-Sት>
+573	በተለያዩ	VP	
+573	ፕሮግራሞች	N	
+573	ድጋፍ	N	
+573	ይሰጣል	V	
+573	።	PUNC	
+574	ቤተልሔም	N	<UNK-Sም>
+574	ሶል	VP	<UNK-Sል>
+574	ሬበልስ	N	<UNK-Sስ>
+574	ብላ	VP	
+574	የሰየመችውን	VREL	<UNK-Pየ-Sን>
+574	የጫማ	NP	
+574	ምርት	N	
+574	ከ	PREP	
+574	10	NUMCR	
+574	10	NUMCR	
+574	ዓመት	N	
+574	በፊት	PREP	
+574	የጀመረች	VREL	<UNK-Pየ-Sች>
+574	ሲሆን	AUX	
+574	፤	PUNC	
+574	በዓለም	NP	
+574	ውስጥ	PREP	
+574	የታወቀ	VP	<UNK-Sቀ>
+574	ስም	N	
+574	ያገኘውን	VREL	
+574	ጫማዋን	N	<UNK-Sን>
+574	የምታመርተው	VREL	<UNK-Pየ-Sው>
+574	ካገለገሉ	NP	<UNK-Sሉ>
+574	እና	CONJ	
+574	ካረጁ	VP	<UNK-Pካ>
+574	የተሽከርካሪ	NP	
+574	ጎማዎች	N	<UNK-Sች>
+574	ነው	AUX	
+574	።	PUNC	
+575	የጎሳ	NP	
+575	ግጭቱ	N	<UNK-Sቱ>
+575	ከክልሎች	NP	
+575	የመሬት	NP	
+575	ግጭት	N	
+575	አልፎ	VP	
+575	እስከ	PREP	
+575	መንደር	N	
+575	የከብቶች	NP	
+575	መሰማርያ	N	<UNK-Pመ-Sያ>
+575	ሜዳ	N	
+575	ድረስ	PREP	
+575	ኢትዮጵያውያን	N	
+575	ተጋጩ	V	<UNK-Pተ>
+575	።	PUNC	
+576	ስልጣን	N	
+576	የሚይዝ	VN	<UNK-Sዝ>
+576	ይል	V	<UNK-Pይ-Sል>
+576	አዲስ	ADJ	
+576	አበባን	N	<UNK-Pአ-Sን>
+576	ብቻ	ADV	
+576	ይዞ	VP	
+576	ይቀመጣል	V	<UNK-Pይ-Sል>
+576	እንዴ	PUNC	
+576	?	PUNC	<UNK-PUNCT>
+577	አሁን	ADV	
+577	ጥያቄው	VP	<UNK-Sው>
+577	የአንድነት	NP	
+577	ይሎች	N	<UNK-Sች>
+577	ኢትዮጵያዊ	N	
+577	ታሪክ	N	
+577	፣	PUNC	
+577	እምነት	N	
+577	እና	CONJ	
+577	ፍልስፍና	N	<UNK-Sና>
+577	የያዘ	VP	
+577	ጥበብ	N	
+577	የተላበሰ	VP	<UNK-Sሰ>
+577	ራዕይ	N	
+577	ይዘው	V	
+577	መውጣት	VN	
+577	እና	CONJ	
+577	ሕዝቡን	N	
+577	ከአዙሪት	VP	<UNK-Pከ-Sት>
+577	ዲሞክራሲ	N	
+577	ከሚል	VP	<UNK-Sል>
+577	ዲስኩር	N	<UNK-Sር>
+577	ማላቀቅ	VN	
+577	ነው	V	
+577	።	PUNC	
+578	ከሁሉም	PRONP	
+578	ደግሞ	PREP	
+578	ሰውና	NC	<UNK-Sና>
+578	መላዕክትን	N	<UNK-Pመ-Sን>
+578	ለምስጋና	NPC	<UNK-Pለ-Sና>
+578	ፈጥሯቸዋል	V	<UNK-Sል>
+578	።	PUNC	
+579	ወደ	PREP	
+579	እናንተ	VP	<UNK-Sተ>
+579	ይመጣሉ	V	<UNK-Pይ-Sሉ>
+579	፤	PUNC	
+579	መንገዳቸውንና	NC	<UNK-Pመ-Sና>
+579	ሥራቸውንም	N	<UNK-Pስ-Sም>
+579	በምታዩበት	NP	<UNK-Pበ-Sት>
+579	ጊዜ	N	
+579	በኢየሩሳሌም	NP	
+579	ላይ	PREP	
+579	ካመጣሁት	N	<UNK-Sት>
+579	ጥፋት	V	<UNK-Sት>
+579	፣	PUNC	
+579	በእሷም	NP	<UNK-Pበ-Sም>
+579	ላይ	PREP	
+579	ካደረስኩት	N	<UNK-Sት>
+579	ነገር	N	
+579	ሁሉ	PRON	
+579	በእርግጥ	VP	<UNK-Sጥ>
+579	ትጽናናላችሁ	V	<UNK-Pት>
+579	።	PUNC	
+580	ይህ	PRON	
+580	የተቀደሰ	UNC	<UNK-Sሰ>
+580	ጉባኤ	N	
+580	ነው	AUX	
+580	።	PUNC	
+581	በዚህ	PRONP	
+581	ወቅት	N	
+581	ፍላጎት	N	
+581	ያላቸውን	VREL	
+581	ሰዎች	N	
+581	ወደ	PREP	
+581	ስብሰባዎች	N	
+581	የማመላልስበት	VREL	<UNK-Pየ-Sት>
+581	አንድ	NUMCR	
+581	አሮጌ	ADJ	
+581	መኪና	N	
+581	ነበረኝ	V	<UNK-Sኝ>
+581	።	PUNC	
+582	ይህ	PRON	
+582	አሰቃቂ	N	<UNK-Pአ>
+582	መርዶ	NP	<UNK-Sዶ>
+582	ልብን	N	<UNK-Sን>
+582	የሚሰብር	VREL	<UNK-Pየ-Sር>
+582	ነው	AUX	
+582	።	PUNC	
+583	ሀላፊነታቸውን	N	
+583	በብርቱ	NP	<UNK-Pበ-Sቱ>
+583	ይወጡ	VP	<UNK-Sጡ>
+583	የነበሩ	VREL	
+583	ጋዜጦች	N	
+583	እና	CONJ	
+583	መጵሄቶች	N	<UNK-Pመ-Sች>
+583	ዛሬ	ADV	
+583	በስራ	NP	
+583	ላይ	PREP	
+583	የሉም	V	<UNK-Pየ-Sም>
+583	)	PUNC	<UNK-PUNCT>
+583	)	PUNC	<UNK-PUNCT>
+583	ዛሬስ	N	<UNK-Sስ>
+583	እኔም	VP	<UNK-Pእ-Sም>
+583	እፍረት	VP	<UNK-Pእ-Sት>
+583	በዝቶብኝ	NP	<UNK-Sኝ>
+583	አንቆ	N	<UNK-Pአ>
+583	ሊደፋኝ	VP	<UNK-Sኝ>
+583	ደርሶዋል	V	<UNK-Sል>
+583	።	PUNC	
+584	ያውም	N	<UNK-Sም>
+584	እንዲያውም	CONJ	
+584	በራዲዮ	NP	<UNK-Pበ>
+584	ፋና	N	
+584	፣	PUNC	
+584	በኢቲቪ	NP	<UNK-Pበ>
+584	ና	CONJ	
+584	በኅትመት	NP	<UNK-Pበ-Sት>
+584	ሚድያዎች	N	<UNK-Sች>
+584	ሁሉ	PRON	
+584	ተነግሯል	V	<UNK-Pተ-Sል>
+584	።	PUNC	
+585	የተዋህዶ	NP	<UNK-Sዶ>
+585	ቤተክርስቲያን	N	
+585	አማኞችንም	N	<UNK-Pአ-Sም>
+585	እንዲሁ	V	<UNK-Pእ>
+585	።	PUNC	
+586	ተው	V	
+586	እንጂ	CONJ	
+586	እንዲህ	NP	<UNK-Sህ>
+586	አይነት	N	
+586	ኢትዮጵያዊ	N	
+586	ባህል	N	
+586	የለንም	V	<UNK-Pየ-Sም>
+586	።	PUNC	
+587	እኔ	NP	<UNK-Sኔ>
+587	ግን	CONJ	
+587	ከዛም	NP	<UNK-Pከ-Sም>
+587	በላይ	PREP	
+587	አሰብኩ	VP	<UNK-Sኩ>
+587	ሆቴሉ	VP	<UNK-Sሉ>
+587	የቀነኒሳ	N	<UNK-Sሳ>
+587	መሆኑ	VN	
+587	ብቻ	ADV	
+587	ሳይሆን	AUX	
+587	፤	PUNC	
+587	ማንኛውም	PRON	
+587	በዚህ	PRONP	
+587	ቤት	N	
+587	ውስጥ	PREP	
+587	ያሉትን	VREL	
+587	ስራዎች	N	
+587	ሀላፊነት	N	
+587	ወሳጁ	N	<UNK-Pወ>
+587	ራሱ	PRON	
+587	መሆኑን	VN	
+587	።	PUNC	
+588	መላው	ADJ	
+588	የኢትዮጵያ	NP	
+588	ብሔሮች	N	<UNK-Sች>
+588	፣	PUNC	
+588	ብሔረሰቦችና	NC	
+588	ሕዝቦች	N	
+588	የአዲስ	NP	<UNK-Pየ-Sስ>
+588	ሀገር	N	
+588	ግንባታ	N	
+588	ጥረት	N	
+588	ከጀመሩ	VP	
+588	ሁለት	NUMCR	
+588	አስርት	N	<UNK-Pአ-Sት>
+588	ዓመታትን	N	
+588	አሳልፈዋል	V	<UNK-Pአ-Sል>
+588	።	PUNC	
+589	ምክንያቱም	N	<UNK-Sም>
+589	የህዝብ	NP	
+589	የራሱ	PRONP	
+589	ስልኮች	N	
+589	ስለሆኑ	NP	<UNK-Sኑ>
+589	ስልኮቹ	N	
+589	ቢጐዱ	VP	<UNK-Sዱ>
+589	በቀጥታ	NP	
+589	የሚጐዳው	VREL	<UNK-Pየ-Sው>
+589	የአካባቢው	NP	
+589	ነዋሪ	N	
+589	ህዝብ	N	
+589	በመሆኑ	VP	
+589	ሁሉም	PRON	
+589	ሰው	N	
+589	የየራሱን	NP	<UNK-Pየ-Sን>
+589	አካባቢ	N	
+589	ስልኮች	N	
+589	ደህንነት	N	
+589	ይጠብቃል	VP	
+589	።	PUNC	
+590	ይህንን	PRON	
+590	ችግር	N	
+590	ለመፍታትም	NPC	
+590	አሁን	N	
+590	ያለውን	VREL	
+590	ሕግ	N	
+590	በማሻሻል	NP	
+590	አስገዳጅ	N	<UNK-Sጅ>
+590	ሕግ	N	
+590	ለማውጣት	NP	
+590	ተወስኖ	N	<UNK-Pተ>
+590	በዝግጅት	NP	
+590	ላይ	PREP	
+590	መሆኑን	VN	
+590	ተናግረዋል	V	
+590	።	PUNC	
+591	ሽፋኑ	N	
+591	፦	PUNC	<UNK-PUNCT>
+591	የመንግሥቱ	NP	<UNK-Pየ-Sቱ>
+591	አስፋፊዎች	N	<UNK-Pአ-Sች>
+591	በኢራፕ	NP	<UNK-Pበ>
+591	ሲሰብኩ	V	<UNK-Sኩ>
+591	።	PUNC	
+592	በሀረር	NP	
+592	እየደረሰ	V	
+592	ያለውን	VREL	
+592	አደጋ	N	
+592	በቸልታ	N	<UNK-Sታ>
+592	እንደማይመለከተው	VP	<UNK-Pእ-Sው>
+592	ያስጠነቀቀበትን	VREL	<UNK-Pያ-Sን>
+592	መግለጫ	N	
+592	ያንብቡ	V	<UNK-Sቡ>
+592	።	PUNC	
+593	አዎ	N	<UNK-Pአ>
+593	፣	PUNC	
+593	እላችኋለሁ	V	<UNK-Pእ>
+593	፣	PUNC	
+593	ይህ	PRON	
+593	ትውልድ	N	
+593	ይጠየቅበታል	V	<UNK-Pይ-Sል>
+593	።	PUNC	
+594	በቀጣይ	ADV	
+594	በስፋት	NP	
+594	ይሰጣል	V	
+594	።	PUNC	
+595	ገበያ	N	
+595	የፖለቲካን	NP	<UNK-Pየ-Sን>
+595	ያህን	VREL	<UNK-Pያ-Sን>
+595	በሰዎች	NP	<UNK-Pበ-Sች>
+595	ራስ	PRON	
+595	ወዳድ	N	
+595	መሆን	VN	
+595	ላይ	PREP	
+595	የተመሰረተ	VP	
+595	አይደለም	V	
+595	ወይም	CONJ	
+595	ራስ	PRON	
+595	ወዳድ	N	
+595	መሆንን	VN	<UNK-Pመ-Sን>
+595	በቅድመ	ADJP	
+595	ሁኔታነት	N	<UNK-Sት>
+595	አይጠይቅም	V	<UNK-Pአ-Sም>
+595	።	PUNC	
+596	)	PUNC	<UNK-PUNCT>
+596	)	PUNC	<UNK-PUNCT>
+596	ማስተዋልና	NC	<UNK-Pማ-Sና>
+596	ጥበብ	N	
+596	የሚገኝበት	VREL	
+596	ከሁሉ	VP	<UNK-Sሉ>
+596	የተሻለ	VREL	
+596	ምንጭ	N	
+596	የአምላክ	NP	<UNK-Sክ>
+596	ቃል	N	
+596	ነው	AUX	
+596	።	PUNC	
+597	ይህ	PRON	
+597	ደግሞ	ADV	
+597	ያበሳጨኛል	V	<UNK-Pያ-Sል>
+597	፤	PUNC	
+597	እኔ	NP	<UNK-Sኔ>
+597	የምፈልገው	VREL	<UNK-Pየ-Sው>
+597	አብሮኝ	NP	<UNK-Sኝ>
+597	ሻይ	N	<UNK-Sይ>
+597	እየጠጣ	VP	<UNK-Sጣ>
+597	ስሜቴን	N	<UNK-Pስ-Sን>
+597	እንዲጋራ	N	<UNK-Sራ>
+597	ብቻ	ADV	
+597	ነው	AUX	
+597	።	PUNC	
+598	በቤተ	NP	<UNK-Sተ>
+598	ክርስቲያኗ	ADJC	<UNK-Pክ>
+598	ዘመናዊ	ADJ	
+598	ሙዚየም	N	
+598	ውስጥ	PREP	
+598	በርካታ	ADJ	
+598	ታሪካዊና	NC	<UNK-Sና>
+598	ጥንታዊ	ADJP	<UNK-Sዊ>
+598	ቅርሶችም	N	<UNK-Sም>
+598	ይገኛሉ	V	
+598	።	PUNC	
+599	3	NUMCR	
+599	3	NUMCR	
+599	ይህን	ADJ	
+599	ርዕስ	N	
+599	የምታነበው	VREL	<UNK-Pየ-Sው>
+599	ከትንሽ	NP	<UNK-Sሽ>
+599	ልጅ	N	
+599	ጋር	PREP	
+599	ከሆነ	VP	
+599	ይህ	PRON	
+599	ሰረዝ	NP	<UNK-Sዝ>
+599	ቆም	NC	<UNK-Sም>
+599	ብለህ	PRON	<UNK-Sህ>
+599	ልጁ	UNC	<UNK-Pል>
+599	ሐሳቡን	N	
+599	እንዲገልጽ	VP	<UNK-Pእ>
+599	እንድታበረታታው	VP	<UNK-Pእ-Sው>
+599	ለማስታወስ	N	<UNK-Sስ>
+599	ተብሎ	V	
+599	የተደረገ	VREL	
+599	ነው	AUX	
+599	።	PUNC	
+600	ከዚህም	PRONP	
+600	በተጨማሪ	NP	
+600	በዘርፉ	NP	
+600	እያደረገች	VP	
+600	ካለው	VP	
+600	ጥረትና	NC	<UNK-Sና>
+600	ከምታገኘው	NP	<UNK-Pከ-Sው>
+600	ስኬት	VP	<UNK-Pስ-Sት>
+600	በተጨማሪ	NP	
+600	የተለያዩ	VREL	
+600	አገሮች	N	
+600	ልምድና	NC	
+600	አካሄድ	N	
+600	በመቅሰም	NP	<UNK-Pበ-Sም>
+600	አሁን	N	
+600	እየሰራች	N	<UNK-Pእ-Sች>
+600	ያለውን	VREL	
+600	ሥራ	N	
+600	ፈጣን	ADJ	
+600	ለማድረግ	NP	
+600	እንደሚያግዛትም	VP	<UNK-Pእ-Sም>
+600	ጠቁመዋል	V	
+600	።	PUNC	
